@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1794598020 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1795818420 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Microsoft Tracker - blocks built-in trackers from devices, apps, and OSes!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 13 Nov 2026 19:27 UTC
-; Version: 2026.1113.1927.51
+; Last modified: 27 Nov 2026 22:27 UTC
+; Version: 2026.1127.2227.48
 ; Syntax: RPZ
-; Number of entries: 796
+; Number of entries: 822
 ;
 h4g3z1-native-winoffice.web.app CNAME .
 *.h4g3z1-native-winoffice.web.app CNAME .
@@ -108,6 +108,10 @@ pgtbr1-excel-telemetry-vip.officeapps.live.com CNAME .
 *.pgtbr1-excel-telemetry-vip.officeapps.live.com CNAME .
 pgtbr2-excel-telemetry-vip.officeapps.live.com CNAME .
 *.pgtbr2-excel-telemetry-vip.officeapps.live.com CNAME .
+pgtbr2-word-telemetry-vip.officeapps.live.com CNAME .
+*.pgtbr2-word-telemetry-vip.officeapps.live.com CNAME .
+pgtca1-excel-telemetry-vip.officeapps.live.com CNAME .
+*.pgtca1-excel-telemetry-vip.officeapps.live.com CNAME .
 pgteu1-excel-telemetry-vip.officeapps.live.com CNAME .
 *.pgteu1-excel-telemetry-vip.officeapps.live.com CNAME .
 pgteu1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
@@ -138,6 +142,8 @@ pgteu5-powerpoint-telemetry-vip.officeapps.live.com CNAME .
 *.pgteu5-powerpoint-telemetry-vip.officeapps.live.com CNAME .
 pgteu5-word-telemetry-vip.officeapps.live.com CNAME .
 *.pgteu5-word-telemetry-vip.officeapps.live.com CNAME .
+pgtsg1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
+*.pgtsg1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
 pgtus1-excel-telemetry-vip.officeapps.live.com CNAME .
 *.pgtus1-excel-telemetry-vip.officeapps.live.com CNAME .
 pgtus1-powerpoint-telemetry-vip.officeapps.live.com CNAME .
@@ -532,6 +538,12 @@ o.xbox.com CNAME .
 *.o.xbox.com CNAME .
 beacons.xboxlive.com CNAME .
 *.beacons.xboxlive.com CNAME .
+identity.nel.measure.office.net.intern.schreinereistumpf.de CNAME .
+*.identity.nel.measure.office.net.intern.schreinereistumpf.de CNAME .
+ecs.nel.measure.office.net.grt.edf.fr CNAME .
+*.ecs.nel.measure.office.net.grt.edf.fr CNAME .
+ecs.nel.measure.office.net.edf.fr CNAME .
+*.ecs.nel.measure.office.net.edf.fr CNAME .
 js.cdn.applicationinsights.io CNAME .
 *.js.cdn.applicationinsights.io CNAME .
 js0.cdn.applicationinsights.io CNAME .
@@ -570,6 +582,30 @@ location-microsoft-com.b-0005.b-msedge.net CNAME .
 *.location-microsoft-com.b-0005.b-msedge.net CNAME .
 measure.office.net.edgesuite.net CNAME .
 *.measure.office.net.edgesuite.net CNAME .
+js.monitor.azure.com.homeonair.net CNAME .
+*.js.monitor.azure.com.homeonair.net CNAME .
+c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net CNAME .
+*.c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net CNAME .
+config.fp.measure.office.com.homeonair.net CNAME .
+*.config.fp.measure.office.com.homeonair.net CNAME .
+upload.fp.measure.office.com.homeonair.net CNAME .
+*.upload.fp.measure.office.com.homeonair.net CNAME .
+upload2.fp.measure.office.com.homeonair.net CNAME .
+*.upload2.fp.measure.office.com.homeonair.net CNAME .
+ecs.nel.measure.office.net.homeonair.net CNAME .
+*.ecs.nel.measure.office.net.homeonair.net CNAME .
+excelonline.nel.measure.office.net.homeonair.net CNAME .
+*.excelonline.nel.measure.office.net.homeonair.net CNAME .
+exo.nel.measure.office.net.homeonair.net CNAME .
+*.exo.nel.measure.office.net.homeonair.net CNAME .
+m365cdn.nel.measure.office.net.homeonair.net CNAME .
+*.m365cdn.nel.measure.office.net.homeonair.net CNAME .
+onenoteonline.nel.measure.office.net.homeonair.net CNAME .
+*.onenoteonline.nel.measure.office.net.homeonair.net CNAME .
+spo.nel.measure.office.net.homeonair.net CNAME .
+*.spo.nel.measure.office.net.homeonair.net CNAME .
+teams.nel.measure.office.net.homeonair.net CNAME .
+*.teams.nel.measure.office.net.homeonair.net CNAME .
 location.live.net CNAME .
 *.location.live.net CNAME .
 gateway.bingviz.microsoftapp.net CNAME .
@@ -610,16 +646,12 @@ t-ring.msedge.net CNAME .
 *.t-ring.msedge.net CNAME .
 t-ring-fallback.msedge.net CNAME .
 *.t-ring-fallback.msedge.net CNAME .
-t-ring-fallback-s2.msedge.net CNAME .
-*.t-ring-fallback-s2.msedge.net CNAME .
 t-ring-fallbacks1.msedge.net CNAME .
 *.t-ring-fallbacks1.msedge.net CNAME .
 t-ring-s2.msedge.net CNAME .
 *.t-ring-s2.msedge.net CNAME .
 t-ring-trafficshield.msedge.net CNAME .
 *.t-ring-trafficshield.msedge.net CNAME .
-t-s2-ring.msedge.net CNAME .
-*.t-s2-ring.msedge.net CNAME .
 win10-trt.msedge.net CNAME .
 *.win10-trt.msedge.net CNAME .
 adsyndication.msn.com.nsatc.net CNAME .
@@ -666,8 +698,6 @@ glance-analytics.trafficmanager.net CNAME .
 *.glance-analytics.trafficmanager.net CNAME .
 hk-tracker.trafficmanager.net CNAME .
 *.hk-tracker.trafficmanager.net CNAME .
-icmskillevents.trafficmanager.net CNAME .
-*.icmskillevents.trafficmanager.net CNAME .
 inference-location-livenet.trafficmanager.net CNAME .
 *.inference-location-livenet.trafficmanager.net CNAME .
 ir-tracking.trafficmanager.net CNAME .
@@ -676,8 +706,6 @@ irreverselookuptm.trafficmanager.net CNAME .
 *.irreverselookuptm.trafficmanager.net CNAME .
 ism-telemetry.trafficmanager.net CNAME .
 *.ism-telemetry.trafficmanager.net CNAME .
-keyniusprod-events.trafficmanager.net CNAME .
-*.keyniusprod-events.trafficmanager.net CNAME .
 legacywatson.trafficmanager.net CNAME .
 *.legacywatson.trafficmanager.net CNAME .
 o365diagtelemetry.trafficmanager.net CNAME .
@@ -748,8 +776,6 @@ analytics-dev-simpad-events.servicebus.windows.net CNAME .
 *.analytics-dev-simpad-events.servicebus.windows.net CNAME .
 analyticsehnwe.servicebus.windows.net CNAME .
 *.analyticsehnwe.servicebus.windows.net CNAME .
-analyticsiot-prod-mobileapps-ehn.servicebus.windows.net CNAME .
-*.analyticsiot-prod-mobileapps-ehn.servicebus.windows.net CNAME .
 citrixanalyticseh.servicebus.windows.net CNAME .
 *.citrixanalyticseh.servicebus.windows.net CNAME .
 citrixanalyticseh-alias.servicebus.windows.net CNAME .
@@ -778,6 +804,8 @@ citrixtelemetryeheu.servicebus.windows.net CNAME .
 *.citrixtelemetryeheu.servicebus.windows.net CNAME .
 citrixtelemetryeheu-alias.servicebus.windows.net CNAME .
 *.citrixtelemetryeheu-alias.servicebus.windows.net CNAME .
+hme-live-loganalytics-namespace.servicebus.windows.net CNAME .
+*.hme-live-loganalytics-namespace.servicebus.windows.net CNAME .
 hme-uat-loganalytics-namespace.servicebus.windows.net CNAME .
 *.hme-uat-loganalytics-namespace.servicebus.windows.net CNAME .
 kg-legacy-analytics.servicebus.windows.net CNAME .
@@ -788,8 +816,6 @@ nexxtv-events.servicebus.windows.net CNAME .
 *.nexxtv-events.servicebus.windows.net CNAME .
 prd-qlik-telemetry.servicebus.windows.net CNAME .
 *.prd-qlik-telemetry.servicebus.windows.net CNAME .
-prod-eh-v1-analytics.servicebus.windows.net CNAME .
-*.prod-eh-v1-analytics.servicebus.windows.net CNAME .
 prod-eventhub-analytics.servicebus.windows.net CNAME .
 *.prod-eventhub-analytics.servicebus.windows.net CNAME .
 production-jobactivity-analytics.servicebus.windows.net CNAME .

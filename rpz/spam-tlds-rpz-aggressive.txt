@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1794733020 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796080680 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's The World's Most Abused TLDs - Aggressive
@@ -12,10 +12,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 1 day
-; Last modified: 15 Nov 2026 08:57 UTC
-; Version: 2026.1115.0857.31
+; Last modified: 30 Nov 2026 23:18 UTC
+; Version: 2026.1130.2318.57
 ; Syntax: RPZ
-; Number of latin TLDs: 294
+; Number of latin TLDs: 295
 ;
 *.actor CNAME .
 *.africa CNAME .
@@ -53,6 +53,7 @@ $TTL 3600
 *.cash CNAME .
 *.casino CNAME .
 *.cc CNAME .
+*.cc.cd CNAME .
 *.center CNAME .
 *.ceo CNAME .
 *.cf CNAME .

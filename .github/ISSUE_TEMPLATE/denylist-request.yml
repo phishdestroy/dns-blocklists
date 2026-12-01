@@ -44,6 +44,7 @@ body:
         - Threat Intelligence Feeds medium
         - Threat Intelligence Feeds mini
         - Threat Intelligence Feeds IPs
+        - DNS Rebind Protection
         - DoH/VPN/Tor/Proxy Bypass
         - DoH Bypass
         - DoH Bypass IPs
@@ -79,6 +80,7 @@ body:
         - Adult
         - Piracy
         - DoH/VPN/TOR/Proxy DNS bypass 
+        - DNS Rebind Protection
         - Other
     validations:
       required: true
@@ -131,7 +133,7 @@ body:
           required: true
         - label: I did not answer truthfully to any of the above checkboxes.
           required: false
-        
+          
   - type: checkboxes
     id: terms
     attributes:

@@ -7,10 +7,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 16 Nov 2026 09:00 UTC
-! Version: 2026.1116.0900.48
+! Last modified: 01 Dec 2026 08:24 UTC
+! Version: 2026.1201.0824.45
 ! Syntax: AdBlock
-! Number of entries: 292
+! Number of entries: 279
 !
 ||httpdns.music.163.com^
 ||doh.360.cn^
@@ -28,6 +28,7 @@
 ||httpsdns.baidu.com^
 ||httpdns.baidubce.com^
 ||httpdns.bcelive.com^
+||dns.bezmezhau.com^
 ||httpdns.bilivideo.com^
 ||dns.bitdefender.net^
 ||fra-dns.bitdefender.net^
@@ -35,9 +36,7 @@
 ||nvi-dns.bitdefender.net^
 ||ore-dns.bitdefender.net^
 ||tky-dns.bitdefender.net^
-||doh-ch.blahdns.com^
 ||doh-de.blahdns.com^
-||doh-fi.blahdns.com^
 ||doh-jp.blahdns.com^
 ||doh-sg.blahdns.com^
 ||dns.brahma.world^
@@ -63,6 +62,7 @@
 ||waterfox-ohttp-relay.fastly-edge.com^
 ||ns1.fdn.fr^
 ||doh.ffmuc.net^
+||doh.flashstart.com^
 ||dns.gamban.com^
 ||moph.go.th^
 ||dns.google.com^
@@ -75,11 +75,11 @@
 ||mask-canary.icloud.com^
 ||mask-h2.icloud.com^
 ||http-dns.imoim.net^
-||apidns.kwd.inkuai.com^
 ||httpdns.kwd.inkuai.com^
 ||dns.iqiyi.com^
 ||doh.iqiyi.com^
 ||dns.jd.com^
+||protective.joindns4.eu^
 ||unfiltered.joindns4.eu^
 ||opencdn.jomodns.com^
 ||hdns.ksyun.com^
@@ -91,7 +91,6 @@
 ||dns.aa.net.uk^
 ||ns.net.kg^
 ||httpdns.n.netease.com^
-||httpdns-sdk.n.netease.com^
 ||dns.nextdns.io^
 ||steering.nextdns.io^
 ||odvr.nic.cz^
@@ -101,9 +100,7 @@
 ||doh.opendns.com^
 ||familyshield.opendns.com^
 ||resolver1.opendns.com^
-||resolver1-fs.opendns.com^
 ||resolver2.opendns.com^
-||resolver2-fs.opendns.com^
 ||sandbox.opendns.com^
 ||httpdns.ocloud.oppomobile.com^
 ||httpdns.push.oppomobile.com^
@@ -119,15 +116,15 @@
 ||dns12.quad9.net^
 ||dns9.quad9.net^
 ||dnspub.restena.lu^
-||dns.rubyfish.cn^
 ||httpdns.n.shifen.com^
 ||doh-01.spectrum.com^
 ||doh-02.spectrum.com^
+||dns.stormycloud.org^
+||dns.surfsharkdns.com^
+||dns.switch.ch^
 ||ibksturm.synology.me^
 ||dns.t-ipnet.de^
-||httpdns.danuoyi.tbcache.com^
 ||homenet.telecomitalia.it^
-||dot.tiar.app^
 ||sdkconfig.tlivedns.com^
 ||dns.twnic.tw^
 ||dns.umbrella.com^
@@ -140,6 +137,8 @@
 ||doh2.gslb2.xfinity.com^
 ||doh.xfinity.com^
 ||common.dot.dns.yandex.net^
+||family.dot.dns.yandex.net^
+||safe.dot.dns.yandex.net^
 ||dns.yandex.ru^
 ||httpdns.yunxindns.com^
 ||httpdns.gslb.yy.com^
@@ -149,27 +148,24 @@
 ||123000123.xyz^
 ||1and1-dns.de^
 ||233py.com^
-||3dcosas.xyz^
 ||3dns.eu^
 ||3jjxxl.tech^
 ||8888.google^
+||adblockersite.com^
 ||adfreedns.top^
 ||adguard-dns.com^
 ||ahadns.net^
 ||alidns.com^
-||alleesph.online^
 ||andrewnw.xyz^
 ||applied-privacy.net^
+||atris.cyou^
 ||axaxa.fun^
-||b-ii.com^
 ||bancuh.com^
 ||bazooki-infra.dev^
 ||beacon.dog^
-||bestwon203.com^
 ||bluemood.me^
 ||bravedns.com^
 ||c-dns.com^
-||catchen121299.top^
 ||catdns.org^
 ||cfdjb.org^
 ||cleanbrowsing.org^
@@ -182,11 +178,14 @@
 ||cryptostorm.is^
 ||cryptroute.com^
 ||cubedns.com^
+||cynntex.fun^
+||deep-henchman-excuse.cfd^
 ||dingdangnao.com^
 ||dns.google^
 ||dns.pub^
 ||dns.sb^
 ||dns.watch^
+||dns0.eu^
 ||dns4me.net^
 ||dns8.org^
 ||dnsdoh.art^
@@ -194,10 +193,7 @@
 ||dnsforfamily.com^
 ||dnsforge.de^
 ||dnsguard.pub^
-||dnslow.me^
 ||dnspod.com^
-||dnswebvsn.com^
-||do-39574-tr.xyz^
 ||doh.beauty^
 ||doh.best^
 ||doh.buzz^
@@ -209,15 +205,12 @@
 ||domain.name^
 ||dot.pub^
 ||droyd.top^
-||edgy-dns.com^
+||easyhandshake.com^
 ||eth.link^
 ||getdnsapi.net^
-||gigatapbot.top^
 ||greatideasforlife.lol^
 ||gztech.me^
-||hfgx.shop^
 ||hitian.me^
-||hnsdoh.com^
 ||hshh.org^
 ||httpdns.pro^
 ||ib.systems^
@@ -229,21 +222,18 @@
 ||jcdns.fun^
 ||jimmyshjj.top^
 ||jkdns.me^
-||johneldenring.lol^
 ||kaiwu.xyz^
-||kavkaz.monster^
-||kx-97795-tr.xyz^
+||kilabit.info^
 ||lastentarvike.fi^
 ||ledns.eu^
 ||lelux.fi^
-||lesuo.top^
 ||lewsha.lol^
-||lifeisa.live^
 ||loadlow.me^
 ||lukscasino-479-tr.xyz^
 ||lukscasino-542-tr.xyz^
 ||lukscasino-929-tr.xyz^
-||maqgie.xyz^
+||mabuktogel.business^
+||mabuktogel.properties^
 ||masters-of-cloud.de^
 ||maxfong.cc^
 ||mendozasdelivery.com^
@@ -251,7 +241,6 @@
 ||moamao.shop^
 ||morbitzer.de^
 ||muxyuji.ru^
-||myatris.sbs^
 ||najiakeji.top^
 ||nicsezcheckfbi.gov^
 ||ns3.com^
@@ -274,22 +263,20 @@
 ||rockwell.website^
 ||rumpelsepp.org^
 ||safeservedns.com^
-||shalenkov.dev^
 ||sitdns.com^
 ||solaxy.live^
 ||strassmair.org^
 ||sunnygyl.com^
-||tecdrive.site^
 ||timedns.net^
 ||tri-dns.net^
 ||tributh.net^
 ||truta.org^
-||tuskythehusky.tech^
 ||ublockdns.com^
 ||unasw.eu^
 ||uncensoreddns.org^
 ||urology.wiki^
 ||v.recipes^
+||v0dka.ru^
 ||vorlif.org^
 ||vtcuong.site^
 ||wikimedia-dns.org^
@@ -297,9 +284,9 @@
 ||xbcpb668.com^
 ||xbox-dns.ru^
 ||xenergy.cc^
+||xholgm.top^
 ||xn--durhre-yxa.de^
 ||your-dns.run^
-||yovbak.com^
 ||yuvelirtut.website^
 ||zdn.ro^
 ||zougloub.eu^
