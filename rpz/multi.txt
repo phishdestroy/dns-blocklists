@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796112360 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796121300 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Multi NORMAL - all-round protection
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 01 Dec 2026 08:06 UTC
-; Version: 2026.1201.0806.44
+; Last modified: 01 Dec 2026 10:35 UTC
+; Version: 2026.1201.1035.36
 ; Syntax: RPZ
-; Number of entries: 360174
+; Number of entries: 360172
 ;
 smetrics.abbott CNAME .
 *.smetrics.abbott CNAME .
@@ -72853,8 +72853,6 @@ bianxian.com CNAME .
 *.bianxian.com CNAME .
 biasdo.com CNAME .
 *.biasdo.com CNAME .
-load.vzq.biathlonworld.com CNAME .
-*.load.vzq.biathlonworld.com CNAME .
 biaxalwoibe.com CNAME .
 *.biaxalwoibe.com CNAME .
 ssgtm.biaxol.com CNAME .
@@ -196647,8 +196645,6 @@ wabsyederly.com CNAME .
 *.wabsyederly.com CNAME .
 wac-azure.com CNAME .
 *.wac-azure.com CNAME .
-brew.wacaco.com CNAME .
-*.brew.wacaco.com CNAME .
 wachautoteile.com CNAME .
 *.wachautoteile.com CNAME .
 metrics.wacken.com CNAME .
@@ -279199,6 +279195,8 @@ analytics.myailover.net CNAME .
 *.analytics.myailover.net CNAME .
 myanalytic.net CNAME .
 *.myanalytic.net CNAME .
+mybestclick.net CNAME .
+*.mybestclick.net CNAME .
 stats17.mydevil.net CNAME .
 *.stats17.mydevil.net CNAME .
 stats57.mydevil.net CNAME .
@@ -301165,8 +301163,8 @@ stat2.rvvn.org CNAME .
 *.stat2.rvvn.org CNAME .
 v.rvvn.org CNAME .
 *.v.rvvn.org CNAME .
-discount.s3blog.org CNAME .
-*.discount.s3blog.org CNAME .
+s3blog.org CNAME .
+*.s3blog.org CNAME .
 sablyaizgovna.org CNAME .
 *.sablyaizgovna.org CNAME .
 metrics.sadhguru.org CNAME .

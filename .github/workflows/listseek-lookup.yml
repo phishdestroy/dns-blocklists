@@ -37,9 +37,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          sparse-checkout: .github/scripts
+          sparse-checkout: .github/workflows
           persist-credentials: false
-      - run: node .github/scripts/listseek-lookup.mjs
+      - run: node .github/workflows/listseek-lookup.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
           ISSUE_NUMBER: ${{ inputs.issue }}
