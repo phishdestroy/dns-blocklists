@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796110980 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796136420 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Fake - blocks scams, traps, and fake sites!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 01 Dec 2026 07:43 UTC
-; Version: 2026.1201.0743.50
+; Last modified: 01 Dec 2026 14:47 UTC
+; Version: 2026.1201.1447.58
 ; Syntax: RPZ
-; Number of entries: 21434
+; Number of entries: 21400
 ;
 ledger.com.ag CNAME .
 *.ledger.com.ag CNAME .
@@ -676,6 +676,8 @@ goodpolysk.best CNAME .
 *.goodpolysk.best CNAME .
 goodtitevs.best CNAME .
 *.goodtitevs.best CNAME .
+slovenvs.best CNAME .
+*.slovenvs.best CNAME .
 srylab.bio CNAME .
 *.srylab.bio CNAME .
 norxonline.biz CNAME .
@@ -1042,8 +1044,6 @@ skylinefx.co CNAME .
 *.skylinefx.co CNAME .
 solidinvest.co CNAME .
 *.solidinvest.co CNAME .
-startrade.co CNAME .
-*.startrade.co CNAME .
 steinhaus-berlin.co CNAME .
 *.steinhaus-berlin.co CNAME .
 svitla-vip.co CNAME .
@@ -1222,8 +1222,6 @@ agrarbedarfshop.com CNAME .
 *.agrarbedarfshop.com CNAME .
 agrarhaustier.com CNAME .
 *.agrarhaustier.com CNAME .
-agri-service83.com CNAME .
-*.agri-service83.com CNAME .
 agrial-culture.com CNAME .
 *.agrial-culture.com CNAME .
 agriandindusupply.com CNAME .
@@ -1250,8 +1248,6 @@ air-uposterreich.com CNAME .
 *.air-uposterreich.com CNAME .
 airtrvl.com CNAME .
 *.airtrvl.com CNAME .
-airyano.com CNAME .
-*.airyano.com CNAME .
 aitechinpharma.com CNAME .
 *.aitechinpharma.com CNAME .
 aix-investments.com CNAME .
@@ -2706,8 +2702,6 @@ candybeautyproducts.com CNAME .
 *.candybeautyproducts.com CNAME .
 canmidy.com CNAME .
 *.canmidy.com CNAME .
-canoefans.com CNAME .
-*.canoefans.com CNAME .
 cantinadautoress.com CNAME .
 *.cantinadautoress.com CNAME .
 capecoralsolarcleaning.com CNAME .
@@ -2726,8 +2720,6 @@ capitalpilots.com CNAME .
 *.capitalpilots.com CNAME .
 capitalpluspltd.com CNAME .
 *.capitalpluspltd.com CNAME .
-capitalreserveltd.com CNAME .
-*.capitalreserveltd.com CNAME .
 capitalsail.com CNAME .
 *.capitalsail.com CNAME .
 capitaltradefx.com CNAME .
@@ -3522,8 +3514,6 @@ diybuildsupplies.com CNAME .
 *.diybuildsupplies.com CNAME .
 dj-audio.com CNAME .
 *.dj-audio.com CNAME .
-dly-home.com CNAME .
-*.dly-home.com CNAME .
 dmrbremsbelag.com CNAME .
 *.dmrbremsbelag.com CNAME .
 dmsmax.com CNAME .
@@ -3604,8 +3594,6 @@ dreodeutschland-de.com CNAME .
 *.dreodeutschland-de.com CNAME .
 dresdem.com CNAME .
 *.dresdem.com CNAME .
-dressfat.com CNAME .
-*.dressfat.com CNAME .
 drezia.com CNAME .
 *.drezia.com CNAME .
 drheimer.com CNAME .
@@ -5266,8 +5254,6 @@ hauptapotheke.com CNAME .
 *.hauptapotheke.com CNAME .
 hauptmarkt.com CNAME .
 *.hauptmarkt.com CNAME .
-haus-naturholz.com CNAME .
-*.haus-naturholz.com CNAME .
 hausdampf.com CNAME .
 *.hausdampf.com CNAME .
 hauselektro24.com CNAME .
@@ -6730,8 +6716,6 @@ lkntransport.com CNAME .
 *.lkntransport.com CNAME .
 lkw-reifenpanne.com CNAME .
 *.lkw-reifenpanne.com CNAME .
-lkwpetru-shop.com CNAME .
-*.lkwpetru-shop.com CNAME .
 ll-sheins.com CNAME .
 *.ll-sheins.com CNAME .
 lmfmotoculture.com CNAME .
@@ -7828,8 +7812,6 @@ nestauralabglow.com CNAME .
 *.nestauralabglow.com CNAME .
 nestleix.com CNAME .
 *.nestleix.com CNAME .
-nestleovae.com CNAME .
-*.nestleovae.com CNAME .
 nestmylab.com CNAME .
 *.nestmylab.com CNAME .
 nestmypad.com CNAME .
@@ -8972,8 +8954,6 @@ reifen-dreyer.com CNAME .
 *.reifen-dreyer.com CNAME .
 reifenritter.com CNAME .
 *.reifenritter.com CNAME .
-reifenvaro.com CNAME .
-*.reifenvaro.com CNAME .
 reinholdrasenmaher.com CNAME .
 *.reinholdrasenmaher.com CNAME .
 reinholzexpress.com CNAME .
@@ -9996,8 +9976,6 @@ stockyis.com CNAME .
 *.stockyis.com CNAME .
 stoff-heim.com CNAME .
 *.stoff-heim.com CNAME .
-stoffbiotop.com CNAME .
-*.stoffbiotop.com CNAME .
 stoffweltenshop.com CNAME .
 *.stoffweltenshop.com CNAME .
 stoicdraussen.com CNAME .
@@ -10298,8 +10276,6 @@ tevafi.com CNAME .
 *.tevafi.com CNAME .
 tevafinland.com CNAME .
 *.tevafinland.com CNAME .
-teveogermany.com CNAME .
-*.teveogermany.com CNAME .
 teveoproducts.com CNAME .
 *.teveoproducts.com CNAME .
 textilesdaily.com CNAME .
@@ -10480,8 +10456,6 @@ todayonlineonly.com CNAME .
 *.todayonlineonly.com CNAME .
 todaytoneshop.com CNAME .
 *.todaytoneshop.com CNAME .
-todo-para-embarcaciones.com CNAME .
-*.todo-para-embarcaciones.com CNAME .
 togelhongkongpools1.com CNAME .
 *.togelhongkongpools1.com CNAME .
 token-invest.com CNAME .
@@ -11130,8 +11104,6 @@ vogeltranke.com CNAME .
 *.vogeltranke.com CNAME .
 voigtklimaanlage.com CNAME .
 *.voigtklimaanlage.com CNAME .
-volkskuchen.com CNAME .
-*.volkskuchen.com CNAME .
 volter-plus.com CNAME .
 *.volter-plus.com CNAME .
 vone-shop.com CNAME .
@@ -12578,8 +12550,6 @@ brennholz-quelle.de CNAME .
 *.brennholz-quelle.de CNAME .
 brennholz-wieslohn.de CNAME .
 *.brennholz-wieslohn.de CNAME .
-brennholz-ws.de CNAME .
-*.brennholz-ws.de CNAME .
 brennholzanhanger.de CNAME .
 *.brennholzanhanger.de CNAME .
 brennholzauswahl.de CNAME .
@@ -12598,6 +12568,8 @@ brennholzkontorscharf.de CNAME .
 *.brennholzkontorscharf.de CNAME .
 brennholzmeister.de CNAME .
 *.brennholzmeister.de CNAME .
+brennholzrupp.de CNAME .
+*.brennholzrupp.de CNAME .
 brennholzschommer.de CNAME .
 *.brennholzschommer.de CNAME .
 brennholzverkaufhoffmann.de CNAME .
@@ -13594,6 +13566,8 @@ fahrraddampfle.de CNAME .
 *.fahrraddampfle.de CNAME .
 fahrradexklusiv.de CNAME .
 *.fahrradexklusiv.de CNAME .
+fahrradhandel-ahrens.de CNAME .
+*.fahrradhandel-ahrens.de CNAME .
 fahrradhandel-alf.de CNAME .
 *.fahrradhandel-alf.de CNAME .
 fahrradhandel-daempfle.de CNAME .
@@ -14042,8 +14016,6 @@ shop.gertab.de CNAME .
 *.shop.gertab.de CNAME .
 gesamtgarten.de CNAME .
 *.gesamtgarten.de CNAME .
-gesundeswelpenhaus.de CNAME .
-*.gesundeswelpenhaus.de CNAME .
 getyourtickets.de CNAME .
 *.getyourtickets.de CNAME .
 nss.gevestor.de CNAME .
@@ -15900,8 +15872,6 @@ niederlandeshop.de CNAME .
 *.niederlandeshop.de CNAME .
 nightskyshop.de CNAME .
 *.nightskyshop.de CNAME .
-nimoil.de CNAME .
-*.nimoil.de CNAME .
 ninoplay.de CNAME .
 *.ninoplay.de CNAME .
 nl-fashion.de CNAME .
@@ -16370,8 +16340,6 @@ prodak.de CNAME .
 *.prodak.de CNAME .
 produceshop.de CNAME .
 *.produceshop.de CNAME .
-produkttests-sicherheitskamera.de CNAME .
-*.produkttests-sicherheitskamera.de CNAME .
 profibikes.de CNAME .
 *.profibikes.de CNAME .
 profitipp5.de CNAME .
@@ -16462,6 +16430,8 @@ radliebeshop.de CNAME .
 *.radliebeshop.de CNAME .
 radrudel.de CNAME .
 *.radrudel.de CNAME .
+radselect.de CNAME .
+*.radselect.de CNAME .
 radsport-viernheim.de CNAME .
 *.radsport-viernheim.de CNAME .
 radtrikotoutlet.de CNAME .
@@ -17208,8 +17178,6 @@ stresstherapy.de CNAME .
 *.stresstherapy.de CNAME .
 striegel-k-containers.de CNAME .
 *.striegel-k-containers.de CNAME .
-strittmatter-versicherung.de CNAME .
-*.strittmatter-versicherung.de CNAME .
 strobllandmaschinen.de CNAME .
 *.strobllandmaschinen.de CNAME .
 stromlieferantenwechseln.de CNAME .
@@ -18976,8 +18944,6 @@ tasteo.net CNAME .
 *.tasteo.net CNAME .
 tavorello.net CNAME .
 *.tavorello.net CNAME .
-technik-markt.net CNAME .
-*.technik-markt.net CNAME .
 thegoels.net CNAME .
 *.thegoels.net CNAME .
 theprivategroup.net CNAME .
@@ -20294,8 +20260,6 @@ myrrhrituals.shop CNAME .
 *.myrrhrituals.shop CNAME .
 myspiritualss.shop CNAME .
 *.myspiritualss.shop CNAME .
-mytrumerholz.shop CNAME .
-*.mytrumerholz.shop CNAME .
 nativeboutiques.shop CNAME .
 *.nativeboutiques.shop CNAME .
 naturenergie.shop CNAME .
@@ -20870,6 +20834,8 @@ adlsb6996.xleqvu.shop CNAME .
 *.adlsb6996.xleqvu.shop CNAME .
 xlzonrng.shop CNAME .
 *.xlzonrng.shop CNAME .
+xn--gartenmaschinen-arbeitsgerte-vnc.shop CNAME .
+*.xn--gartenmaschinen-arbeitsgerte-vnc.shop CNAME .
 xnjxhhys.shop CNAME .
 *.xnjxhhys.shop CNAME .
 xohgsxhm.shop CNAME .
