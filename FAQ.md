@@ -21,6 +21,7 @@ A practical guide to how these DNS blocklists get built, which version fits your
 15. [Getting help and reporting issues](#support)
 16. [Licensing and liability](#licensing)
     - [What does the GPL-3.0 mean for my use case?](#gplusecases)
+    - [Liability and deployment](#liability)
 17. [Glossary](#glossary)
 
 ---
@@ -328,7 +329,7 @@ The lists are rebuilt several times a day. Every source below serves the same li
 
 ## <a name="sources"></a> 11. Where does the data come from, and how are the lists built?
 
-These lists aren't copies of upstream blocklists. A source listed in [Sources](https://github.com/hagezi/dns-blocklists/blob/main/sources.md) is an input to the build, not something that gets pulled in whole or copied word for word into a tier.
+These lists aren't copies of upstream blocklists. A source listed in [Sources](sources.md) is an input to the build, not something that gets pulled in whole or copied word for word into a tier.
 
 The published lists are generated from a continuously maintained domain database. That database combines evaluated upstream input with independently collected domains, project-maintained domain sets, tier-specific additions, reviewed network-log findings, and confirmed community reports. This curation helps close gaps in upstream coverage, add domains that matter at DNS level, and balance blocking coverage against compatibility.
 
@@ -364,6 +365,8 @@ Here's the general process:
 
    Showing up in an external source isn't enough for inclusion. A domain's category, relevance, expected impact, and the intended tier decide whether it belongs in Light, Normal, Pro, Pro++, Ultimate, a separate list, or no published list at all.
 
+   This rating has been refined over many years and still is, and a lot of it is manual work. Sometimes a feed already sets the category or how aggressive a domain is, but much of it comes from experience: user reports, broken sites, and what turned out to be safe to block. Domains that are uncertain or hard to classify go into the aggressive tiers. They only move down to Pro or Normal once it's clear that blocking them there won't cause trouble, which is part of the regular maintenance and happens one domain at a time. That's also why Pro++ can block a whole domain while Pro only carries some of its subdomains, and why that difference can't simply be evened out automatically without making the lower tier more aggressive than it's meant to be.
+
    NRD and DGA data also help decide where a threat-related domain ends up. Some domains from the [TIF](README.md#tif) pool that show up in that data get picked up and carried into the regular tiers, so they're blocked even without TIF subscribed. That's part of why Normal, Pro, Pro++, and Ultimate already cover some TIF domains while never carrying the full feed, see [section 2](#whatshouldiuse). This happens domain by domain after review. The NRD and DGA lists themselves are never merged into a tier, which is why the [Inclusion Matrix](CHEATSHEET.md#inclusionmatrix) shows them as not included.
 
 5. **Build each tier deliberately.**
@@ -382,7 +385,7 @@ Here's the general process:
    Pro Mini, Pro++ Mini, and Ultimate Mini are size-optimized versions of their respective full tiers. The goal is a list that's as effective as possible with as few domains and rules as possible, so they contain only domains from the matching full tier that also appear in the supported Top 1M or Top 10M datasets. Light is already the compact version of Normal, built the same way, so it has no separate Mini variant. In all of them, categories that rarely rank in those datasets get much thinner. The fake shops and fake streaming sites from the [Fake](README.md#fake) list are the most obvious example: none of them make it into Light, and most of them drop out of Pro Mini, Pro++ Mini, and Ultimate Mini too. TIF Medium and TIF Mini are built differently. They don't use the ranking filter but a fixed selection of popular threat feeds, so they keep the full Fake list, see [section 5](#listrelationships).
 
 6. **Clean up and validate the output.**
-   Before publication, invalid, duplicate, and no-longer-appropriate entries are removed. Domains covered by allowlists or exclusions are left out of the relevant build output. Issue reports, community feedback, network-log reviews, and ongoing maintenance help identify false positives and coverage gaps.
+   Before publication, invalid, duplicate, and no-longer-appropriate entries are removed. Domains covered by allowlists or exclusions are left out of the relevant build output. Every tier has its own exclusion list for this, with the domains known to cause trouble at that level. It keeps known breakage out of a tier, but it never decides what else gets in, that's what the rating in step 4 is for. Issue reports, community feedback, network-log reviews, and ongoing maintenance help identify false positives and coverage gaps.
 
    The size-optimized variants also take over parent domains from their full version where that version blocks the whole domain, see [section 5](#parentoptimization).
 
@@ -495,6 +498,7 @@ The GPL-3.0 allows commercial use. Its conditions kick in when you pass the list
 - keep the lists, and any version you made from them, under the GPL-3.0
 - include a copy of the license
 - make clear where the lists come from and what you changed
+- not add any further restrictions on the lists, including through your own app, product, or customer terms
 
 Whether your setup counts as passing the lists on, for example in an app, a device, or a DNS service, isn't something this FAQ can answer for you. The [GPL-3.0 text](https://www.gnu.org/licenses/gpl-3.0.html) is what counts, and if you need certainty for a business use case, have your own legal team look at it.
 
@@ -502,12 +506,16 @@ A few more things worth knowing:
 
 - **No permission needed.** The GPL-3.0 already sets the terms. You don't have to ask first, and please don't send permission requests. They usually end up with the same answer: the license applies.
 - **No exceptions.** The lists contain input from third-party sources, so the maintainer can't grant extra rights or a non-GPL license for the lists as a whole.
-- **Credit is welcome.** A link to the repository is always nice, and it helps people find updates and report false positives.
-- **Keep it fresh.** If you ship copies of the lists, update them regularly. A stale copy goes out of date quickly.
+- **Upstream data has limits.** Sources whose terms didn't fit were removed, to the best of the maintainer's knowledge. Only the license each source states for itself was checked, though, not the lists that aggregators pull in, so there's no guarantee that every single entry is clean. The details are in [Sources](sources.md#licenses).
+- **Domain rankings and reputation data are a separate case.** The Top 1M/10M rankings only help decide which entries make it into a list, and the reputation data from Cloudflare Radar, Netcraft, and SpamHaus only decides which TLDs go on the Most Abused TLDs list. Their files, ranks, scores, and statistics are never published. Their own terms, like Cloudflare's non-commercial license, apply to how the build uses them. Licenses and details are in [Sources](sources.md#domain-rankings-and-reputation-data).
+- **Credit is welcome.** It isn't required beyond what the GPL-3.0 asks, but a link to the repository is always nice and helps people find updates and report false positives. Something like "Includes data from HaGeZi DNS Blocklists (https://github.com/hagezi/dns-blocklists), licensed under GPL-3.0" works fine.
+- **Keep it fresh, and go easy on the servers.** If you ship copies of the lists, update them at least with every release, more often if you can. Fetch them once on your side and hand them out from there, so not every user device downloads them on its own. Once a day is plenty for most setups, and [section 10](#mirrors) shows how often each source publishes.
+- **Send false positives upstream.** If your app or service uses the lists, point your users to the [issue tracker](https://github.com/hagezi/dns-blocklists/issues) for wrong blocks, or collect the reports and pass them on. That way the fix reaches everyone using the lists, see [section 15](#support).
+- **Show matches neutrally.** If your app tells users that a domain matched, say it's on a blocklist instead of calling the site malicious. The lists also contain plain analytics and telemetry domains, and false positives happen, see [Liability and deployment](#liability).
 
 This is a plain-language overview, not legal advice. The [Disclaimer section](README.md#disclaimer) and the GPL-3.0 text are the binding versions.
 
-### Liability and deployment
+### <a name="liability"></a> Liability and deployment
 
 The maintainer ("the Provider") publishes the lists as-is, with no warranty of accuracy, completeness, or fitness for any particular purpose, and no guarantee that every malicious domain is caught or that no legitimate domain ever gets blocked by mistake. You use them entirely at your own risk, and the Provider isn't liable for damages from use or misuse, except in cases of willful misconduct, gross negligence, or death/personal injury caused by negligence.
 
@@ -558,8 +566,8 @@ This glossary covers unfamiliar terms from this FAQ, the [Cheat Sheet](CHEATSHEE
 |:---|:---|
 | C2 server (command-and-control server) | A server attackers use to remotely control malware already running on infected devices. Threat Intelligence Feeds specifically target the domains these servers rely on. |
 | CAPTCHA | The "prove you're human" challenge some sites show before letting you through. Blocking location and IP trackers can make sites less certain about a visitor, which sometimes triggers extra CAPTCHAs, a known Ultimate side effect, see [section 2](#whatshouldiuse). |
-| Cisco Umbrella Top 1M | A ranking of the top 1 million most-visited domains, published by Cisco. It does double duty here: it's one of the eight ranking sources the build uses, and it's the basis for the roughly 10,000-page set the lists were tested against while they were developed, checking that pages, navigation, images, and videos still work correctly. That was a benchmark run, not something that repeats with every build. |
-| Cloudflare Radar / Netcraft / SpamHaus | Three threat-intelligence sources whose combined data feeds the Most Abused TLDs list: Cloudflare Radar tracks internet traffic and abuse trends, Netcraft specializes in phishing and fraud detection, and SpamHaus maintains reputation blocklists for spam and malware sources. Not to be confused with the "Cloudflare" entry under "Top 1M list": Cloudflare publishes that popularity ranking through Radar too, but it's a separate dataset and isn't used for the TLD list. |
+| Cisco Umbrella Top 1M | A ranking of the top 1 million domains by DNS query volume across Cisco's resolvers, published by Cisco. It does double duty here: it's one of the eight ranking sources the build uses, and it's the basis for the roughly 10,000-page set the lists were tested against while they were developed, checking that pages, navigation, images, and videos still work correctly. That was a benchmark run, not something that repeats with every build. |
+| Cloudflare Radar / Netcraft / SpamHaus | Three threat-intelligence sources whose combined data feeds the Most Abused TLDs list: Cloudflare Radar tracks internet traffic and abuse trends, Netcraft specializes in phishing and fraud detection, and SpamHaus maintains reputation blocklists for spam and malware sources. Only the TLD names end up in the list, their statistics are never published. Not to be confused with the "Cloudflare" entry under "Top 1M list": Cloudflare publishes that popularity ranking through Radar too, but it's a separate dataset and isn't used for the TLD list. |
 | CMP (Consent Management Platform/Provider) | The tech behind cookie consent pop-ups on websites, letting visitors choose what data a site can collect about them. Common examples include OneTrust, Cookiebot, and Usercentrics. |
 | CNAME cloaking | A trick where a tracker is reached through a harmless looking subdomain of the site you're visiting, which then points on to the tracker's real domain via a CNAME record. It's designed to look first-party so it slips past blocking that only checks the name you actually requested. The Blocklist Lookup follows these chains for you, see [section 13](#listlookup). |
 | CNAME optimization | A build step for the Multi tiers and their Mini variants that removes a domain from a list when it only points, via CNAME, to a target the same list already blocks, since blocking the target catches it anyway. It keeps the lists smaller, but it relies on the blocker following CNAME chains. Network-wide DNS filters usually do, most browser content blockers don't, see [section 12](#cname). |
@@ -709,7 +717,7 @@ This glossary covers unfamiliar terms from this FAQ, the [Cheat Sheet](CHEATSHEE
 | Telemetry / analytics | Usage and diagnostic data an app, site, or device sends back to its maker in the background. Closely related to metrics, and blocked from the Light tier upwards. |
 | TIF (Threat Intelligence Feeds) | A list built from security research sources that tracks domains actively known to be involved in malware, phishing, command-and-control servers, or other live threats. Worth adding on top of any tier, since none of the tiers include the full feed, see [section 2](#whatshouldiuse). Some TIF domains do get carried into the regular tiers during the build, which is why those tiers already cover part of the feed, see [section 11](#sources). |
 | TLD (Top-Level Domain) | The last segment of a domain name, like .com, .net, or a country code like .de. Some TLDs, like .top, .shop, or .gdn, get abused for spam or scams way more often than others. |
-| Top 1M list / Top 10M list | Rankings of the one million (or ten million) most-visited domains on the internet, used to identify domains with broad, observed use. Umbrella, Cloudflare, Tranco, Chrome, BuiltWith, Majestic, DomCop, and NetAPI each publish their own, and all eight feed into this project's build. Top 1M and Top 10M are usually named together as one combined ranking signal, see [section 11](#sources). The download links are in [Sources](sources.md#domain-rankings-and-reputation-data). |
+| Top 1M list / Top 10M list | Rankings of the one million (or ten million) most popular domains on the internet, each measured its own way, for example by DNS queries, browser visits, links, or technology spend. They're used to identify domains with broad, observed use. Umbrella, Cloudflare, Tranco, Chrome, BuiltWith, Majestic, DomCop, and NetAPI each publish their own, and the build uses all eight as a selection signal. Their files, ranks, and scores are never published. Top 1M and Top 10M are usually named together as one combined ranking signal, see [section 11](#sources). The download links and licenses are in [Sources](sources.md#domain-rankings-and-reputation-data). |
 | Tor | An anonymity network that routes traffic through several relays, which also routes it around your DNS filtering. That's why it's covered by the Bypass Full list alongside VPN and proxy services. |
 | Tracker | Any domain whose job is to watch what you do, whether it belongs to an ad network, an analytics provider, or a device manufacturer. Blocking them is the main privacy purpose of these lists, and how far that blocking goes is what separates the tiers. |
 | Tranco | A research-oriented ranking of the top million websites, built by averaging several other popularity rankings over a 30-day period, making it more stable and harder to manipulate than a single-source ranking. |
