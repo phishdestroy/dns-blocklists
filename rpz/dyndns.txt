@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796138340 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796296560 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's DynDNS - guards against dynamic DNS abuse!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 01 Dec 2026 15:19 UTC
-; Version: 2026.1201.1519.50
+; Last modified: 03 Dec 2026 11:16 UTC
+; Version: 2026.1203.1116.10
 ; Syntax: RPZ
-; Number of entries: 3886
+; Number of entries: 3888
 ;
 120v.ac CNAME .
 *.120v.ac CNAME .
@@ -464,6 +464,8 @@ autumnhillsapts.com CNAME .
 *.autumnhillsapts.com CNAME .
 avandns.com CNAME .
 *.avandns.com CNAME .
+avrupa-atakoy.com CNAME .
+*.avrupa-atakoy.com CNAME .
 avrupa-koru.com CNAME .
 *.avrupa-koru.com CNAME .
 avrupaatakoy.com CNAME .
@@ -2440,6 +2442,8 @@ noip.me CNAME .
 *.noip.me CNAME .
 oray.me CNAME .
 *.oray.me CNAME .
+remoteaccess.me CNAME .
+*.remoteaccess.me CNAME .
 serveto.me CNAME .
 *.serveto.me CNAME .
 skipurl.me CNAME .
@@ -2706,8 +2710,6 @@ from-la.net CNAME .
 *.from-la.net CNAME .
 from-ny.net CNAME .
 *.from-ny.net CNAME .
-ftp21.net CNAME .
-*.ftp21.net CNAME .
 gb.net CNAME .
 *.gb.net CNAME .
 gets-it.net CNAME .
