@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796309220 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796370420 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 03 Dec 2026 14:47 UTC
-; Version: 2026.1203.1447.23
+; Last modified: 04 Dec 2026 07:47 UTC
+; Version: 2026.1204.0747.42
 ; Syntax: RPZ
-; Number of entries: 19136
+; Number of entries: 19140
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -9497,6 +9497,8 @@ cutly.in CNAME .
 *.cutly.in CNAME .
 cutts.in CNAME .
 *.cutts.in CNAME .
+cyte.in CNAME .
+*.cyte.in CNAME .
 dainik-b.in CNAME .
 *.dainik-b.in CNAME .
 miniurl.dayanandgawade.in CNAME .
@@ -12511,6 +12513,8 @@ tuckers.link CNAME .
 *.tuckers.link CNAME .
 tunl.link CNAME .
 *.tunl.link CNAME .
+tweetable.link CNAME .
+*.tweetable.link CNAME .
 ubidata.link CNAME .
 *.ubidata.link CNAME .
 ubnt.link CNAME .
@@ -14051,6 +14055,8 @@ yogh.me CNAME .
 *.yogh.me CNAME .
 yoiz.me CNAME .
 *.yoiz.me CNAME .
+youfap.me CNAME .
+*.youfap.me CNAME .
 go.yusufipek.me CNAME .
 *.go.yusufipek.me CNAME .
 zapurl.me CNAME .
@@ -15395,8 +15401,6 @@ urlbit.online CNAME .
 *.urlbit.online CNAME .
 vibegaming.online CNAME .
 *.vibegaming.online CNAME .
-witly.online CNAME .
-*.witly.online CNAME .
 wplinks.online CNAME .
 *.wplinks.online CNAME .
 xboys.online CNAME .
@@ -15507,8 +15511,6 @@ findmylink.org CNAME .
 *.findmylink.org CNAME .
 folm.org CNAME .
 *.folm.org CNAME .
-gacortexas.org CNAME .
-*.gacortexas.org CNAME .
 gbod.org CNAME .
 *.gbod.org CNAME .
 givecharleston.org CNAME .
@@ -16189,6 +16191,8 @@ t111.pro CNAME .
 *.t111.pro CNAME .
 tinurl.pro CNAME .
 *.tinurl.pro CNAME .
+tinygo.pro CNAME .
+*.tinygo.pro CNAME .
 titly.pro CNAME .
 *.titly.pro CNAME .
 tnyurl.pro CNAME .
