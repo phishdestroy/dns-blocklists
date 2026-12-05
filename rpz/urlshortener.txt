@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796395620 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796457180 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 04 Dec 2026 14:47 UTC
-; Version: 2026.1204.1447.16
+; Last modified: 05 Dec 2026 07:53 UTC
+; Version: 2026.1205.0753.31
 ; Syntax: RPZ
-; Number of entries: 19136
+; Number of entries: 19130
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -817,6 +817,8 @@ go.scotsalbury.nsw.edu.au CNAME .
 *.go.scotsalbury.nsw.edu.au CNAME .
 weflex.net.au CNAME .
 *.weflex.net.au CNAME .
+newquote.au CNAME .
+*.newquote.au CNAME .
 npath.au CNAME .
 *.npath.au CNAME .
 gracepoint.org.au CNAME .
@@ -3071,6 +3073,8 @@ accutics.com CNAME .
 *.accutics.com CNAME .
 acessaurl.com CNAME .
 *.acessaurl.com CNAME .
+acquaintjokinglyscoring.com CNAME .
+*.acquaintjokinglyscoring.com CNAME .
 act.com CNAME .
 *.act.com CNAME .
 adbaw.com CNAME .
@@ -3881,8 +3885,6 @@ ddlsu.com CNAME .
 *.ddlsu.com CNAME .
 de2wa.com CNAME .
 *.de2wa.com CNAME .
-dealsfindersgroup.com CNAME .
-*.dealsfindersgroup.com CNAME .
 decenturl.com CNAME .
 *.decenturl.com CNAME .
 s.deemos.com CNAME .
@@ -4277,6 +4279,8 @@ g-linkly.com CNAME .
 *.g-linkly.com CNAME .
 gacortangandewa.com CNAME .
 *.gacortangandewa.com CNAME .
+gajukogyxywahu.com CNAME .
+*.gajukogyxywahu.com CNAME .
 gamegta.com CNAME .
 *.gamegta.com CNAME .
 gamerzchoices.com CNAME .
@@ -7863,8 +7867,6 @@ ukoeln.de CNAME .
 *.ukoeln.de CNAME .
 go.unibw.de CNAME .
 *.go.unibw.de CNAME .
-urlenco.de CNAME .
-*.urlenco.de CNAME .
 urls-short.de CNAME .
 *.urls-short.de CNAME .
 ux5.de CNAME .
@@ -8439,8 +8441,6 @@ amc.film CNAME .
 *.amc.film CNAME .
 5w.fit CNAME .
 *.5w.fit CNAME .
-buds.fit CNAME .
-*.buds.fit CNAME .
 gosmart.fit CNAME .
 *.gosmart.fit CNAME .
 twentyonepilots.fit CNAME .
@@ -13227,6 +13227,8 @@ biourl.me CNAME .
 *.biourl.me CNAME .
 bisakale.me CNAME .
 *.bisakale.me CNAME .
+blinkbio.me CNAME .
+*.blinkbio.me CNAME .
 blinko.me CNAME .
 *.blinko.me CNAME .
 bloat.me CNAME .
@@ -13803,8 +13805,6 @@ shmz.me CNAME .
 *.shmz.me CNAME .
 short-link.me CNAME .
 *.short-link.me CNAME .
-short-me.me CNAME .
-*.short-me.me CNAME .
 shortenedurl.me CNAME .
 *.shortenedurl.me CNAME .
 shortenfor.me CNAME .
@@ -14087,8 +14087,6 @@ enjaz.media CNAME .
 *.enjaz.media CNAME .
 nnd.media CNAME .
 *.nnd.media CNAME .
-s.rin.media CNAME .
-*.s.rin.media CNAME .
 seagate.media CNAME .
 *.seagate.media CNAME .
 theorist.media CNAME .
@@ -17221,8 +17219,6 @@ dogelexusin.store CNAME .
 *.dogelexusin.store CNAME .
 pedalhub.store CNAME .
 *.pedalhub.store CNAME .
-situsslotzeus.store CNAME .
-*.situsslotzeus.store CNAME .
 tj-bet88.store CNAME .
 *.tj-bet88.store CNAME .
 xlcsk.store CNAME .
@@ -18805,8 +18801,6 @@ agmd.win CNAME .
 *.agmd.win CNAME .
 cashurl.win CNAME .
 *.cashurl.win CNAME .
-dogelexus.win CNAME .
-*.dogelexus.win CNAME .
 gacoer.win CNAME .
 *.gacoer.win CNAME .
 hass.win CNAME .
