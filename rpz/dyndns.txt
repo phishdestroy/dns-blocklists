@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1796598900 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1796671020 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's DynDNS - guards against dynamic DNS abuse!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 06 Dec 2026 23:15 UTC
-; Version: 2026.1206.2315.36
+; Last modified: 07 Dec 2026 19:17 UTC
+; Version: 2026.1207.1917.34
 ; Syntax: RPZ
-; Number of entries: 3892
+; Number of entries: 3806
 ;
 120v.ac CNAME .
 *.120v.ac CNAME .
@@ -118,8 +118,6 @@ ftp1.biz CNAME .
 *.ftp1.biz CNAME .
 ftpserver.biz CNAME .
 *.ftpserver.biz CNAME .
-gr8domain.biz CNAME .
-*.gr8domain.biz CNAME .
 gr8name.biz CNAME .
 *.gr8name.biz CNAME .
 madhacker.biz CNAME .
@@ -388,8 +386,6 @@ vicp.co CNAME .
 *.416nvr.com CNAME .
 4dq.com CNAME .
 *.4dq.com CNAME .
-4irc.com CNAME .
-*.4irc.com CNAME .
 4khdcamera.com CNAME .
 *.4khdcamera.com CNAME .
 4mydomain.com CNAME .
@@ -408,8 +404,6 @@ vicp.co CNAME .
 *.911domain.com CNAME .
 abatek.com CNAME .
 *.abatek.com CNAME .
-abledns.com CNAME .
-*.abledns.com CNAME .
 abmetalmecanica.com CNAME .
 *.abmetalmecanica.com CNAME .
 abrdns.com CNAME .
@@ -428,8 +422,6 @@ americanunfinished.com CNAME .
 *.americanunfinished.com CNAME .
 amsprich.com CNAME .
 *.amsprich.com CNAME .
-anal-slavery.com CNAME .
-*.anal-slavery.com CNAME .
 anastasion.com CNAME .
 *.anastasion.com CNAME .
 aneisa.com CNAME .
@@ -466,8 +458,6 @@ avandns.com CNAME .
 *.avandns.com CNAME .
 avrupa-atakoy.com CNAME .
 *.avrupa-atakoy.com CNAME .
-avrupa-koru.com CNAME .
-*.avrupa-koru.com CNAME .
 avrupaatakoy.com CNAME .
 *.avrupaatakoy.com CNAME .
 b0ne.com CNAME .
@@ -544,8 +534,6 @@ codns.com CNAME .
 *.codns.com CNAME .
 compuinter.com CNAME .
 *.compuinter.com CNAME .
-comsui.com CNAME .
-*.comsui.com CNAME .
 comxa.com CNAME .
 *.comxa.com CNAME .
 con-ip.com CNAME .
@@ -574,8 +562,6 @@ darweb.com CNAME .
 *.darweb.com CNAME .
 daveengineer.com CNAME .
 *.daveengineer.com CNAME .
-davidsagar.com CNAME .
-*.davidsagar.com CNAME .
 ddns01.com CNAME .
 *.ddns01.com CNAME .
 ddns5.com CNAME .
@@ -646,8 +632,6 @@ dnsoray.com CNAME .
 *.dnsoray.com CNAME .
 dnsrd.com CNAME .
 *.dnsrd.com CNAME .
-dnyp.com CNAME .
-*.dnyp.com CNAME .
 doesntexist.com CNAME .
 *.doesntexist.com CNAME .
 donandvicki.com CNAME .
@@ -760,8 +744,6 @@ eiresol.com CNAME .
 *.eiresol.com CNAME .
 elangtama.com CNAME .
 *.elangtama.com CNAME .
-elaynah.com CNAME .
-*.elaynah.com CNAME .
 elchemi.com CNAME .
 *.elchemi.com CNAME .
 elineddns.com CNAME .
@@ -1226,8 +1208,6 @@ jkub.com CNAME .
 *.jkub.com CNAME .
 jonward.com CNAME .
 *.jonward.com CNAME .
-joo3.com CNAME .
-*.joo3.com CNAME .
 jump2me.com CNAME .
 *.jump2me.com CNAME .
 jumpingcrab.com CNAME .
@@ -1426,20 +1406,14 @@ no-ip.com CNAME .
 *.no-ip.com CNAME .
 noip.com CNAME .
 *.noip.com CNAME .
-noip-monitor.com CNAME .
-*.noip-monitor.com CNAME .
 noipdns.com CNAME .
 *.noipdns.com CNAME .
 noipfreedns.com CNAME .
 *.noipfreedns.com CNAME .
-noiptos.com CNAME .
-*.noiptos.com CNAME .
 now-dns.com CNAME .
 *.now-dns.com CNAME .
 nowddns.com CNAME .
 *.nowddns.com CNAME .
-nstratus.com CNAME .
-*.nstratus.com CNAME .
 nufszone.com CNAME .
 *.nufszone.com CNAME .
 ocry.com CNAME .
@@ -1588,8 +1562,6 @@ securitytactics.com CNAME .
 *.securitytactics.com CNAME .
 selfip.com CNAME .
 *.selfip.com CNAME .
-sellclassics.com CNAME .
-*.sellclassics.com CNAME .
 sells-for-less.com CNAME .
 *.sells-for-less.com CNAME .
 sells-for-u.com CNAME .
@@ -1680,8 +1652,6 @@ space-to-rent.com CNAME .
 *.space-to-rent.com CNAME .
 spam-buster.com CNAME .
 *.spam-buster.com CNAME .
-spottt.com CNAME .
-*.spottt.com CNAME .
 sql01.com CNAME .
 *.sql01.com CNAME .
 sqlconcepts.com CNAME .
@@ -1726,8 +1696,6 @@ texasdollies.com CNAME .
 *.texasdollies.com CNAME .
 tgssys.com CNAME .
 *.tgssys.com CNAME .
-thaieasydns.com CNAME .
-*.thaieasydns.com CNAME .
 thatip.com CNAME .
 *.thatip.com CNAME .
 the-button.com CNAME .
@@ -1814,8 +1782,6 @@ voeos.com CNAME .
 *.voeos.com CNAME .
 vothea.com CNAME .
 *.vothea.com CNAME .
-vpntraki.com CNAME .
-*.vpntraki.com CNAME .
 wakingmoon.com CNAME .
 *.wakingmoon.com CNAME .
 wapamp.com CNAME .
@@ -1846,8 +1812,6 @@ williambest.com CNAME .
 *.williambest.com CNAME .
 windmillstravel.com CNAME .
 *.windmillstravel.com CNAME .
-wmhelp.com CNAME .
-*.wmhelp.com CNAME .
 wolmerica.com CNAME .
 *.wolmerica.com CNAME .
 womenclothingtoday.com CNAME .
@@ -1904,14 +1868,10 @@ it.cx CNAME .
 *.it.cx CNAME .
 metadns.cx CNAME .
 *.metadns.cx CNAME .
-myhome.cx CNAME .
-*.myhome.cx CNAME .
 uni.cx CNAME .
 *.uni.cx CNAME .
 cpsnet.cz CNAME .
 *.cpsnet.cz CNAME .
-pdns.cz CNAME .
-*.pdns.cz CNAME .
 2fine.de CNAME .
 *.2fine.de CNAME .
 any64.de CNAME .
@@ -2054,8 +2014,6 @@ leitud.ee CNAME .
 *.10x.es CNAME .
 colegiotorrevilano.es CNAME .
 *.colegiotorrevilano.es CNAME .
-freebookspot.es CNAME .
-*.freebookspot.es CNAME .
 abuser.eu CNAME .
 *.abuser.eu CNAME .
 cloudns.eu CNAME .
@@ -2108,16 +2066,12 @@ wiki.gd CNAME .
 *.wiki.gd CNAME .
 work.gd CNAME .
 *.work.gd CNAME .
-info.gf CNAME .
-*.info.gf CNAME .
 cf.gs CNAME .
 *.cf.gs CNAME .
 inc.gs CNAME .
 *.inc.gs CNAME .
 jpe.gs CNAME .
 *.jpe.gs CNAME .
-atd.hk CNAME .
-*.atd.hk CNAME .
 eva.hk CNAME .
 *.eva.hk CNAME .
 ismoke.hk CNAME .
@@ -2158,8 +2112,6 @@ dream.org.il CNAME .
 *.dream.org.il CNAME .
 tzafrir.org.il CNAME .
 *.tzafrir.org.il CNAME .
-now.im CNAME .
-*.now.im CNAME .
 cloudns.in CNAME .
 *.cloudns.in CNAME .
 evils.in CNAME .
@@ -2280,8 +2232,6 @@ webhop.info CNAME .
 *.webhop.info CNAME .
 xxxy.info CNAME .
 *.xxxy.info CNAME .
-zelslonik.info CNAME .
-*.zelslonik.info CNAME .
 320.io CNAME .
 *.320.io CNAME .
 dedyn.io CNAME .
@@ -2574,8 +2524,6 @@ cloudwatch.net CNAME .
 *.cloudwatch.net CNAME .
 cloudxns.net CNAME .
 *.cloudxns.net CNAME .
-coccimiglio.net CNAME .
-*.coccimiglio.net CNAME .
 comexe.net CNAME .
 *.comexe.net CNAME .
 computersforpeace.net CNAME .
@@ -2716,8 +2664,6 @@ gets-it.net CNAME .
 *.gets-it.net CNAME .
 gicp.net CNAME .
 *.gicp.net CNAME .
-h0stname.net CNAME .
-*.h0stname.net CNAME .
 ham-radio-op.net CNAME .
 *.ham-radio-op.net CNAME .
 hbmc.net CNAME .
@@ -2888,8 +2834,6 @@ pihpc.net CNAME .
 *.pihpc.net CNAME .
 pihq.net CNAME .
 *.pihq.net CNAME .
-piii.net CNAME .
-*.piii.net CNAME .
 pishell.net CNAME .
 *.pishell.net CNAME .
 planetdns.net CNAME .
@@ -2956,8 +2900,6 @@ sunlogin.net CNAME .
 *.sunlogin.net CNAME .
 system-ns.net CNAME .
 *.system-ns.net CNAME .
-systes.net CNAME .
-*.systes.net CNAME .
 sytes.net CNAME .
 *.sytes.net CNAME .
 t28.net CNAME .
@@ -3016,8 +2958,6 @@ xicp.net CNAME .
 *.xicp.net CNAME .
 xpresit.net CNAME .
 *.xpresit.net CNAME .
-zaantek.net CNAME .
-*.zaantek.net CNAME .
 zanity.net CNAME .
 *.zanity.net CNAME .
 zicp.net CNAME .
@@ -3050,8 +2990,6 @@ mine.nu CNAME .
 *.mine.nu CNAME .
 remotecam.nu CNAME .
 *.remotecam.nu CNAME .
-rr.nu CNAME .
-*.rr.nu CNAME .
 shacknet.nu CNAME .
 *.shacknet.nu CNAME .
 cloudns.nz CNAME .
@@ -3282,8 +3220,6 @@ hopto.org CNAME .
 *.hopto.org CNAME .
 https443.org CNAME .
 *.https443.org CNAME .
-idigo.org CNAME .
-*.idigo.org CNAME .
 iego.org CNAME .
 *.iego.org CNAME .
 iownyour.org CNAME .
@@ -3292,8 +3228,6 @@ ip-dynamic.org CNAME .
 *.ip-dynamic.org CNAME .
 iptime.org CNAME .
 *.iptime.org CNAME .
-irc-chat.org CNAME .
-*.irc-chat.org CNAME .
 is-a-bruinsfan.org CNAME .
 *.is-a-bruinsfan.org CNAME .
 is-a-candidate.org CNAME .
@@ -3348,8 +3282,6 @@ linuxdigital.org CNAME .
 *.linuxdigital.org CNAME .
 macrofox.org CNAME .
 *.macrofox.org CNAME .
-mcsoft.org CNAME .
-*.mcsoft.org CNAME .
 merseine.org CNAME .
 *.merseine.org CNAME .
 mindhackers.org CNAME .
@@ -3380,8 +3312,6 @@ mypcanywhere.org CNAME .
 *.mypcanywhere.org CNAME .
 mypop3.org CNAME .
 *.mypop3.org CNAME .
-mysecuritycamera.org CNAME .
-*.mysecuritycamera.org CNAME .
 myserver.org CNAME .
 *.myserver.org CNAME .
 mywire.org CNAME .
@@ -3394,8 +3324,6 @@ noipdns.org CNAME .
 *.noipdns.org CNAME .
 now-dns.org CNAME .
 *.now-dns.org CNAME .
-ods.org CNAME .
-*.ods.org CNAME .
 onmypc.org CNAME .
 *.onmypc.org CNAME .
 oray.org CNAME .
@@ -3460,8 +3388,6 @@ sumibi.org CNAME .
 *.sumibi.org CNAME .
 tantrum.org CNAME .
 *.tantrum.org CNAME .
-theblacklist.org CNAME .
-*.theblacklist.org CNAME .
 themcmillans.org CNAME .
 *.themcmillans.org CNAME .
 thenest.org CNAME .
@@ -3500,8 +3426,6 @@ minecraft.pe CNAME .
 *.minecraft.pe CNAME .
 cloudns.ph CNAME .
 *.cloudns.ph CNAME .
-jpn.ph CNAME .
-*.jpn.ph CNAME .
 gigaportal.pl CNAME .
 *.gigaportal.pl CNAME .
 noip.pl CNAME .
@@ -3674,10 +3598,6 @@ root.sx CNAME .
 *.root.sx CNAME .
 dynu.systems CNAME .
 *.dynu.systems CNAME .
-ix.tc CNAME .
-*.ix.tc CNAME .
-nx.tc CNAME .
-*.nx.tc CNAME .
 freedns.tech CNAME .
 *.freedns.tech CNAME .
 na.tl CNAME .
@@ -3786,8 +3706,6 @@ limit.org.uk CNAME .
 *.limit.org.uk CNAME .
 dyndns.uno CNAME .
 *.dyndns.uno CNAME .
-1qw.us CNAME .
-*.1qw.us CNAME .
 4twenty.us CNAME .
 *.4twenty.us CNAME .
 6bc.us CNAME .
@@ -3848,8 +3766,6 @@ pointto.us CNAME .
 *.pointto.us CNAME .
 possessed.us CNAME .
 *.possessed.us CNAME .
-punked.us CNAME .
-*.punked.us CNAME .
 shacknet.us CNAME .
 *.shacknet.us CNAME .
 stuff-4-sale.us CNAME .
@@ -3892,8 +3808,6 @@ mypets.ws CNAME .
 *.mypets.ws CNAME .
 0000004.xyz CNAME .
 *.0000004.xyz CNAME .
-blogsite.xyz CNAME .
-*.blogsite.xyz CNAME .
 crafting.xyz CNAME .
 *.crafting.xyz CNAME .
 ddns-only.xyz CNAME .
