@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797086760 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797173160 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 12 Dec 2026 14:46 UTC
-; Version: 2026.1212.1446.57
+; Last modified: 13 Dec 2026 14:46 UTC
+; Version: 2026.1213.1446.54
 ; Syntax: RPZ
-; Number of entries: 18808
+; Number of entries: 18818
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -1625,6 +1625,8 @@ qrurl.cc CNAME .
 *.qrurl.cc CNAME .
 rdrt.cc CNAME .
 *.rdrt.cc CNAME .
+redvt.cc CNAME .
+*.redvt.cc CNAME .
 reline.cc CNAME .
 *.reline.cc CNAME .
 rethinktw.cc CNAME .
@@ -1693,6 +1695,8 @@ toui.cc CNAME .
 *.toui.cc CNAME .
 twurl.cc CNAME .
 *.twurl.cc CNAME .
+txtr.cc CNAME .
+*.txtr.cc CNAME .
 ub0.cc CNAME .
 *.ub0.cc CNAME .
 uich.cc CNAME .
@@ -6877,6 +6881,8 @@ url77xx.com CNAME .
 *.url77xx.com CNAME .
 url7x.com CNAME .
 *.url7x.com CNAME .
+urladda.com CNAME .
+*.urladda.com CNAME .
 urlah.com CNAME .
 *.urlah.com CNAME .
 urlao.com CNAME .
@@ -18151,6 +18157,8 @@ qutt.us CNAME .
 *.qutt.us CNAME .
 rdee.us CNAME .
 *.rdee.us CNAME .
+readfor.us CNAME .
+*.readfor.us CNAME .
 rec-law.us CNAME .
 *.rec-law.us CNAME .
 referer.us CNAME .
@@ -18465,6 +18473,8 @@ d.looks.wang CNAME .
 *.d.looks.wang CNAME .
 fb.watch CNAME .
 *.fb.watch CNAME .
+earnesst.website CNAME .
+*.earnesst.website CNAME .
 loginsaja.website CNAME .
 *.loginsaja.website CNAME .
 shortened.website CNAME .
