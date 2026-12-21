@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1797778020 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1797838320 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 20 Dec 2026 14:47 UTC
-; Version: 2026.1220.1447.39
+; Last modified: 21 Dec 2026 07:32 UTC
+; Version: 2026.1221.0732.26
 ; Syntax: RPZ
-; Number of entries: 18700
+; Number of entries: 18706
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -4581,8 +4581,6 @@ jaecoomy.com CNAME .
 *.jaecoomy.com CNAME .
 jaglil.com CNAME .
 *.jaglil.com CNAME .
-jalanpintas4d.com CNAME .
-*.jalanpintas4d.com CNAME .
 jayan-uvl.com CNAME .
 *.jayan-uvl.com CNAME .
 jbiv.com CNAME .
@@ -4947,6 +4945,8 @@ linksvid.com CNAME .
 *.linksvid.com CNAME .
 linktgd.com CNAME .
 *.linktgd.com CNAME .
+linktransform.com CNAME .
+*.linktransform.com CNAME .
 linkulb.com CNAME .
 *.linkulb.com CNAME .
 linkunshorten.com CNAME .
@@ -9577,6 +9577,8 @@ sinyi.in CNAME .
 *.sinyi.in CNAME .
 skro.in CNAME .
 *.skro.in CNAME .
+skru.in CNAME .
+*.skru.in CNAME .
 slas.in CNAME .
 *.slas.in CNAME .
 slimu.in CNAME .
@@ -16575,6 +16577,8 @@ fastslinks.site CNAME .
 *.fastslinks.site CNAME .
 gglink.site CNAME .
 *.gglink.site CNAME .
+hisweb.site CNAME .
+*.hisweb.site CNAME .
 infs.site CNAME .
 *.infs.site CNAME .
 islinks.site CNAME .
@@ -16867,6 +16871,8 @@ linkf.su CNAME .
 *.linkf.su CNAME .
 mex.su CNAME .
 *.mex.su CNAME .
+nolong.su CNAME .
+*.nolong.su CNAME .
 pli.su CNAME .
 *.pli.su CNAME .
 sfx.su CNAME .
