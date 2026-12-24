@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 24 Dec 2026 08:02 UTC
-# Version: 2026.1224.0802.40
+# Last modified: 24 Dec 2026 19:16 UTC
+# Version: 2026.1224.1916.16
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3587
+# Number of entries: 3585
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -826,7 +826,6 @@ local=/ns2.recursive.dnsbycomodo.com/
 local=/2.dnscrypt-cert.shield-2.dnsbycomodo.com/
 local=/abe01.dnscry.pt/
 local=/abn01.dnscry.pt/
-local=/adl01.dnscry.pt/
 local=/akl01.dnscry.pt/
 local=/ams01.dnscry.pt/
 local=/ams02.dnscry.pt/
@@ -913,7 +912,6 @@ local=/per01.dnscry.pt/
 local=/phx01.dnscry.pt/
 local=/prg01.dnscry.pt/
 local=/rdd01.dnscry.pt/
-local=/rix01.dnscry.pt/
 local=/sao01.dnscry.pt/
 local=/sea01.dnscry.pt/
 local=/sel02.dnscry.pt/
@@ -1425,7 +1423,6 @@ local=/dns.grqu.de/
 local=/vps.grussenmeyer.com/
 local=/dns.gsmseti.net/
 local=/dns.guard.io/
-local=/dns.guardmydns.com/
 local=/dns2.guidocioni.it/
 local=/homedns.gumeniuk.com/
 local=/dns.gupthabrothers.in/
@@ -2695,6 +2692,7 @@ local=/dns.stud.cloud/
 local=/la-doh.stuptech.com/
 local=/doh.sublime9.xyz/
 local=/doh.suche.org/
+local=/local.sufly.top/
 local=/dns.suhaila.dev/
 local=/resolver.sunet.se/
 local=/doh.sunoaki.net/
