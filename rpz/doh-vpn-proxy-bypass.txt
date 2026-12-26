@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798211820 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798272300 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 25 Dec 2026 15:17 UTC
-; Version: 2026.1225.1517.21
+; Last modified: 26 Dec 2026 08:05 UTC
+; Version: 2026.1226.0805.15
 ; Syntax: RPZ
-; Number of entries: 30844
+; Number of entries: 30802
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -1053,8 +1053,6 @@ aoxsave.cc CNAME .
 *.aoxsave.cc CNAME .
 aoxspeed.cc CNAME .
 *.aoxspeed.cc CNAME .
-aoxtech.cc CNAME .
-*.aoxtech.cc CNAME .
 arbvpesj.cc CNAME .
 *.arbvpesj.cc CNAME .
 dns.articrevised.cc CNAME .
@@ -3575,8 +3573,6 @@ aoxnetwork.com CNAME .
 *.aoxnetwork.com CNAME .
 aoxquest.com CNAME .
 *.aoxquest.com CNAME .
-aoxvnet.com CNAME .
-*.aoxvnet.com CNAME .
 aoxvpn.com CNAME .
 *.aoxvpn.com CNAME .
 aoxvpn666.com CNAME .
@@ -3605,8 +3601,6 @@ apolloskeep.com CNAME .
 *.apolloskeep.com CNAME .
 aportvpn.com CNAME .
 *.aportvpn.com CNAME .
-app-letsvpn.com CNAME .
-*.app-letsvpn.com CNAME .
 dns.apple.com CNAME .
 *.dns.apple.com CNAME .
 appleiosfree.com CNAME .
@@ -4383,10 +4377,6 @@ mathisli.fe.bostoncareercounselor.com CNAME .
 *.mathisli.fe.bostoncareercounselor.com CNAME .
 freedih.bostoncareercounselor.com CNAME .
 *.freedih.bostoncareercounselor.com CNAME .
-frittledb.bostoncareercounselor.com CNAME .
-*.frittledb.bostoncareercounselor.com CNAME .
-frittledsocool.bostoncareercounselor.com CNAME .
-*.frittledsocool.bostoncareercounselor.com CNAME .
 geometryislife.bostoncareercounselor.com CNAME .
 *.geometryislife.bostoncareercounselor.com CNAME .
 get.bostoncareercounselor.com CNAME .
@@ -4403,10 +4393,6 @@ geometry.islife.bostoncareercounselor.com CNAME .
 *.geometry.islife.bostoncareercounselor.com CNAME .
 science.islife.bostoncareercounselor.com CNAME .
 *.science.islife.bostoncareercounselor.com CNAME .
-learningaboutjob.bostoncareercounselor.com CNAME .
-*.learningaboutjob.bostoncareercounselor.com CNAME .
-library.bostoncareercounselor.com CNAME .
-*.library.bostoncareercounselor.com CNAME .
 geometryis.life.bostoncareercounselor.com CNAME .
 *.geometryis.life.bostoncareercounselor.com CNAME .
 login.bostoncareercounselor.com CNAME .
@@ -4421,8 +4407,6 @@ psecurly-by-void.bostoncareercounselor.com CNAME .
 *.psecurly-by-void.bostoncareercounselor.com CNAME .
 school.bostoncareercounselor.com CNAME .
 *.school.bostoncareercounselor.com CNAME .
-studystuff.bostoncareercounselor.com CNAME .
-*.studystuff.bostoncareercounselor.com CNAME .
 thatswhattheywantyoutothink.bostoncareercounselor.com CNAME .
 *.thatswhattheywantyoutothink.bostoncareercounselor.com CNAME .
 ma.thislife.bostoncareercounselor.com CNAME .
@@ -7153,6 +7137,8 @@ getblancvpn.com CNAME .
 *.getblancvpn.com CNAME .
 getcloak.com CNAME .
 *.getcloak.com CNAME .
+getdealsteal.com CNAME .
+*.getdealsteal.com CNAME .
 getflix.com CNAME .
 *.getflix.com CNAME .
 getfreeproxy.com CNAME .
@@ -10597,8 +10583,6 @@ draco.plan9-ns2.com CNAME .
 *.draco.plan9-ns2.com CNAME .
 planet-config.com CNAME .
 *.planet-config.com CNAME .
-planet-vpn-rus.com CNAME .
-*.planet-vpn-rus.com CNAME .
 planetconfig.com CNAME .
 *.planetconfig.com CNAME .
 planetfree-vpn.com CNAME .
@@ -10659,8 +10643,6 @@ pongbeeu.com CNAME .
 *.pongbeeu.com CNAME .
 poo3m.com CNAME .
 *.poo3m.com CNAME .
-porkssr.com CNAME .
-*.porkssr.com CNAME .
 dns.porteii.com CNAME .
 *.dns.porteii.com CNAME .
 dns2.porteii.com CNAME .
@@ -11669,6 +11651,8 @@ speedssh.com CNAME .
 *.speedssh.com CNAME .
 speedsvpn.com CNAME .
 *.speedsvpn.com CNAME .
+speedyth.com CNAME .
+*.speedyth.com CNAME .
 spicevpn.com CNAME .
 *.spicevpn.com CNAME .
 www-testus.spiderprx.com CNAME .
@@ -15135,8 +15119,6 @@ nordvpn.fi CNAME .
 *.nordvpn.fi CNAME .
 nwps.fi CNAME .
 *.nwps.fi CNAME .
-tor2web.fi CNAME .
-*.tor2web.fi CNAME .
 ns.trcnet.fi CNAME .
 *.ns.trcnet.fi CNAME .
 dns.truong.fi CNAME .
@@ -15333,8 +15315,6 @@ lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr CNAME .
 *.lfbn-gre-1-319-7.w90-112.abo.wanadoo.fr CNAME .
 dns.warrior.fr CNAME .
 *.dns.warrior.fr CNAME .
-wealthify.fr CNAME .
-*.wealthify.fr CNAME .
 wez.fr CNAME .
 *.wez.fr CNAME .
 adb-home.xaoimoon.fr CNAME .
@@ -15549,8 +15529,6 @@ airplanevpn.help CNAME .
 *.airplanevpn.help CNAME .
 amnezia-vpn.help CNAME .
 *.amnezia-vpn.help CNAME .
-amvpn.help CNAME .
-*.amvpn.help CNAME .
 archervpn.help CNAME .
 *.archervpn.help CNAME .
 archvpn.help CNAME .
@@ -15575,8 +15553,6 @@ byevpn.help CNAME .
 *.byevpn.help CNAME .
 chromeclass.help CNAME .
 *.chromeclass.help CNAME .
-coolervpn.help CNAME .
-*.coolervpn.help CNAME .
 dpivpn.help CNAME .
 *.dpivpn.help CNAME .
 durevvpn.help CNAME .
@@ -15629,8 +15605,6 @@ myproxy.help CNAME .
 *.myproxy.help CNAME .
 nahidontneed.help CNAME .
 *.nahidontneed.help CNAME .
-nekoray.help CNAME .
-*.nekoray.help CNAME .
 newvpn.help CNAME .
 *.newvpn.help CNAME .
 nookenvpn.help CNAME .
@@ -15765,8 +15739,6 @@ vpnunlimited.help CNAME .
 *.vpnunlimited.help CNAME .
 vvpn.help CNAME .
 *.vvpn.help CNAME .
-werevpn.help CNAME .
-*.werevpn.help CNAME .
 whitevpn.help CNAME .
 *.whitevpn.help CNAME .
 wivpn.help CNAME .
@@ -16781,8 +16753,6 @@ anyip.io CNAME .
 *.anyip.io CNAME .
 anyone.io CNAME .
 *.anyone.io CNAME .
-aoxlink.io CNAME .
-*.aoxlink.io CNAME .
 aoxvpn.io CNAME .
 *.aoxvpn.io CNAME .
 apivpn.io CNAME .
@@ -19177,10 +19147,6 @@ anonymox.net CNAME .
 *.anonymox.net CNAME .
 aoxlink.net CNAME .
 *.aoxlink.net CNAME .
-aoxnetwork.net CNAME .
-*.aoxnetwork.net CNAME .
-aoxshare.net CNAME .
-*.aoxshare.net CNAME .
 aoxspeed.net CNAME .
 *.aoxspeed.net CNAME .
 aoxvpn.net CNAME .
@@ -22325,8 +22291,6 @@ planet-vpn.net CNAME .
 *.planet-vpn.net CNAME .
 planet-vpn-free.net CNAME .
 *.planet-vpn-free.net CNAME .
-planet-vpn-rus.net CNAME .
-*.planet-vpn-rus.net CNAME .
 planet-vpnfree.net CNAME .
 *.planet-vpnfree.net CNAME .
 planetvpn-free.net CNAME .
@@ -26995,8 +26959,6 @@ yexmorio.ru CNAME .
 *.yexmorio.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -27181,8 +27143,6 @@ dota2top.shop CNAME .
 *.dota2top.shop CNAME .
 fkeyapi.shop CNAME .
 *.fkeyapi.shop CNAME .
-frogierecatontop.shop CNAME .
-*.frogierecatontop.shop CNAME .
 geminipro.shop CNAME .
 *.geminipro.shop CNAME .
 gooningforever.shop CNAME .
@@ -27289,8 +27249,6 @@ avovpn.site CNAME .
 *.avovpn.site CNAME .
 c7484e359297.site CNAME .
 *.c7484e359297.site CNAME .
-kaka3yd.cactostel.site CNAME .
-*.kaka3yd.cactostel.site CNAME .
 callies-online.site CNAME .
 *.callies-online.site CNAME .
 cdnaccelerate.site CNAME .
