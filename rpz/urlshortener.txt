@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798325220 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798356720 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 26 Dec 2026 22:47 UTC
-; Version: 2026.1226.2247.42
+; Last modified: 27 Dec 2026 07:32 UTC
+; Version: 2026.1227.0732.12
 ; Syntax: RPZ
-; Number of entries: 18728
+; Number of entries: 18736
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -625,8 +625,6 @@ yesb.app CNAME .
 *.yesb.app CNAME .
 san.aq CNAME .
 *.san.aq CNAME .
-annah.ar CNAME .
-*.annah.ar CNAME .
 brochure.wp.exo.com.ar CNAME .
 *.brochure.wp.exo.com.ar CNAME .
 mercedes.gob.ar CNAME .
@@ -4331,6 +4329,8 @@ gyntekbusiness.com CNAME .
 *.gyntekbusiness.com CNAME .
 h-ref.com CNAME .
 *.h-ref.com CNAME .
+h2mhridayff.com CNAME .
+*.h2mhridayff.com CNAME .
 links.h4stack.com CNAME .
 *.links.h4stack.com CNAME .
 h5bio.com CNAME .
@@ -5489,6 +5489,8 @@ pastidibantu.com CNAME .
 *.pastidibantu.com CNAME .
 pastidubai1.com CNAME .
 *.pastidubai1.com CNAME .
+pastidubai69.com CNAME .
+*.pastidubai69.com CNAME .
 pastiionline.com CNAME .
 *.pastiionline.com CNAME .
 pastikfc.com CNAME .
@@ -9335,6 +9337,8 @@ dolr.in CNAME .
 *.dolr.in CNAME .
 ppt.dpanda.in CNAME .
 *.ppt.dpanda.in CNAME .
+du-link.in CNAME .
+*.du-link.in CNAME .
 durl.in CNAME .
 *.durl.in CNAME .
 e2s.in CNAME .
@@ -11569,8 +11573,6 @@ saf.li CNAME .
 *.saf.li CNAME .
 salo.li CNAME .
 *.salo.li CNAME .
-seka.li CNAME .
-*.seka.li CNAME .
 shortcm.li CNAME .
 *.shortcm.li CNAME .
 shr.li CNAME .
@@ -12063,6 +12065,8 @@ nuestro.link CNAME .
 *.nuestro.link CNAME .
 nxss.link CNAME .
 *.nxss.link CNAME .
+obio.link CNAME .
+*.obio.link CNAME .
 ohmy.link CNAME .
 *.ohmy.link CNAME .
 ok.link CNAME .
@@ -13799,8 +13803,6 @@ zkrat.me CNAME .
 *.zkrat.me CNAME .
 zort.me CNAME .
 *.zort.me CNAME .
-zorts.me CNAME .
-*.zorts.me CNAME .
 ampifire.media CNAME .
 *.ampifire.media CNAME .
 l.daoust.media CNAME .
@@ -17573,6 +17575,8 @@ xn--9p4bqa88cp2m.t2m.top CNAME .
 *.xn--9p4bqa88cp2m.t2m.top CNAME .
 thlinks.top CNAME .
 *.thlinks.top CNAME .
+tomasz.top CNAME .
+*.tomasz.top CNAME .
 tori.top CNAME .
 *.tori.top CNAME .
 ttoo.top CNAME .
@@ -18421,6 +18425,8 @@ adil.win CNAME .
 *.adil.win CNAME .
 agmd.win CNAME .
 *.agmd.win CNAME .
+bet200.win CNAME .
+*.bet200.win CNAME .
 cashurl.win CNAME .
 *.cashurl.win CNAME .
 gacoer.win CNAME .
@@ -18649,6 +18655,8 @@ mylnks.xyz CNAME .
 *.mylnks.xyz CNAME .
 n7s.xyz CNAME .
 *.n7s.xyz CNAME .
+opli.xyz CNAME .
+*.opli.xyz CNAME .
 pc-helper.xyz CNAME .
 *.pc-helper.xyz CNAME .
 pgnt.xyz CNAME .
