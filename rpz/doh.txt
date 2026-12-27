@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798358460 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798384980 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 27 Dec 2026 08:01 UTC
-; Version: 2026.1227.0801.28
+; Last modified: 27 Dec 2026 15:23 UTC
+; Version: 2026.1227.1523.04
 ; Syntax: RPZ
-; Number of entries: 7144
+; Number of entries: 7142
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -1439,8 +1439,6 @@ dns.mochalka.com CNAME .
 *.dns.mochalka.com CNAME .
 dns.moonssif.com CNAME .
 *.dns.moonssif.com CNAME .
-e23a.mooo.com CNAME .
-*.e23a.mooo.com CNAME .
 feellike.mooo.com CNAME .
 *.feellike.mooo.com CNAME .
 helsh0ru5.mooo.com CNAME .
@@ -1531,6 +1529,8 @@ ns3.com CNAME .
 *.ns3.com CNAME .
 nsown.com CNAME .
 *.nsown.com CNAME .
+doh.nudns.com CNAME .
+*.doh.nudns.com CNAME .
 dns.numerus.com CNAME .
 *.dns.numerus.com CNAME .
 dns.nxsyspro.com CNAME .
@@ -4083,6 +4083,8 @@ kevinss-us-1.kevinss886.de5.net CNAME .
 *.kevinss-us-1.kevinss886.de5.net CNAME .
 dns.deadsec.net CNAME .
 *.dns.deadsec.net CNAME .
+public.deepdns.net CNAME .
+*.public.deepdns.net CNAME .
 adguard.depieri.net CNAME .
 *.adguard.depieri.net CNAME .
 adguard.lege.despagne.net CNAME .
@@ -5591,8 +5593,6 @@ lax02.dnscry.pt CNAME .
 *.lax02.dnscry.pt CNAME .
 lis01.dnscry.pt CNAME .
 *.lis01.dnscry.pt CNAME .
-lis02.dnscry.pt CNAME .
-*.lis02.dnscry.pt CNAME .
 llk01.dnscry.pt CNAME .
 *.llk01.dnscry.pt CNAME .
 lon01.dnscry.pt CNAME .
@@ -6749,8 +6749,6 @@ adguard.quydang.name.vn CNAME .
 *.adguard.quydang.name.vn CNAME .
 phongg.vn CNAME .
 *.phongg.vn CNAME .
-dns.valbatos.pro.vn CNAME .
-*.dns.valbatos.pro.vn CNAME .
 dns.vietdns.vn CNAME .
 *.dns.vietdns.vn CNAME .
 kids.vietdns.vn CNAME .
