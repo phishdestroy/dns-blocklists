@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798283820 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798358460 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 26 Dec 2026 11:17 UTC
-; Version: 2026.1226.1117.52
+; Last modified: 27 Dec 2026 08:01 UTC
+; Version: 2026.1227.0801.28
 ; Syntax: RPZ
-; Number of entries: 7148
+; Number of entries: 7144
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -3983,8 +3983,6 @@ dns.crystalyx.net CNAME .
 *.dns.crystalyx.net CNAME .
 nanopi.cybergroove.net CNAME .
 *.nanopi.cybergroove.net CNAME .
-dns2.cybrespace.net CNAME .
-*.dns2.cybrespace.net CNAME .
 dns.cynthialabs.net CNAME .
 *.dns.cynthialabs.net CNAME .
 fr.dalockd.net CNAME .
@@ -5541,8 +5539,6 @@ eyg01.dnscry.pt CNAME .
 *.eyg01.dnscry.pt CNAME .
 fet02.dnscry.pt CNAME .
 *.fet02.dnscry.pt CNAME .
-fnt01.dnscry.pt CNAME .
-*.fnt01.dnscry.pt CNAME .
 fra01.dnscry.pt CNAME .
 *.fra01.dnscry.pt CNAME .
 fra02.dnscry.pt CNAME .
@@ -5613,8 +5609,6 @@ mel01.dnscry.pt CNAME .
 *.mel01.dnscry.pt CNAME .
 mia01.dnscry.pt CNAME .
 *.mia01.dnscry.pt CNAME .
-mil01.dnscry.pt CNAME .
-*.mil01.dnscry.pt CNAME .
 moe01.dnscry.pt CNAME .
 *.moe01.dnscry.pt CNAME .
 mow01.dnscry.pt CNAME .
@@ -6165,6 +6159,8 @@ dns.yandex.ru CNAME .
 *.dns.yandex.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
+doh.yspv.ru CNAME .
+*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .

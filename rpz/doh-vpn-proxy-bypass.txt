@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798298220 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798358460 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,8 +10,8 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 26 Dec 2026 15:17 UTC
-; Version: 2026.1226.1517.56
+; Last modified: 27 Dec 2026 08:01 UTC
+; Version: 2026.1227.0801.39
 ; Syntax: RPZ
 ; Number of entries: 30794
 ;
@@ -3517,6 +3517,8 @@ amysecure.com CNAME .
 *.amysecure.com CNAME .
 amzsvc.com CNAME .
 *.amzsvc.com CNAME .
+rockfordarmy.anallyforced.com CNAME .
+*.rockfordarmy.anallyforced.com CNAME .
 oradns.anbitech.com CNAME .
 *.oradns.anbitech.com CNAME .
 dns.andreykiv.com CNAME .
@@ -4359,10 +4361,6 @@ boostqz.com CNAME .
 *.boostqz.com CNAME .
 boowuu.com CNAME .
 *.boowuu.com CNAME .
-areyousure.bostoncareercounselor.com CNAME .
-*.areyousure.bostoncareercounselor.com CNAME .
-brightfuture.bostoncareercounselor.com CNAME .
-*.brightfuture.bostoncareercounselor.com CNAME .
 scien.ceislife.bostoncareercounselor.com CNAME .
 *.scien.ceislife.bostoncareercounselor.com CNAME .
 mathislif.e.bostoncareercounselor.com CNAME .
@@ -4379,10 +4377,6 @@ freedih.bostoncareercounselor.com CNAME .
 *.freedih.bostoncareercounselor.com CNAME .
 geometryislife.bostoncareercounselor.com CNAME .
 *.geometryislife.bostoncareercounselor.com CNAME .
-get.bostoncareercounselor.com CNAME .
-*.get.bostoncareercounselor.com CNAME .
-ddahmed.hi.bostoncareercounselor.com CNAME .
-*.ddahmed.hi.bostoncareercounselor.com CNAME .
 sc.ienceislife.bostoncareercounselor.com CNAME .
 *.sc.ienceislife.bostoncareercounselor.com CNAME .
 mathisl.ife.bostoncareercounselor.com CNAME .
@@ -4391,8 +4385,6 @@ geometry.islife.bostoncareercounselor.com CNAME .
 *.geometry.islife.bostoncareercounselor.com CNAME .
 science.islife.bostoncareercounselor.com CNAME .
 *.science.islife.bostoncareercounselor.com CNAME .
-geometryis.life.bostoncareercounselor.com CNAME .
-*.geometryis.life.bostoncareercounselor.com CNAME .
 login.bostoncareercounselor.com CNAME .
 *.login.bostoncareercounselor.com CNAME .
 mathislife.bostoncareercounselor.com CNAME .
@@ -4409,10 +4401,6 @@ thatswhattheywantyoutothink.bostoncareercounselor.com CNAME .
 *.thatswhattheywantyoutothink.bostoncareercounselor.com CNAME .
 ma.thislife.bostoncareercounselor.com CNAME .
 *.ma.thislife.bostoncareercounselor.com CNAME .
-ultra.bostoncareercounselor.com CNAME .
-*.ultra.bostoncareercounselor.com CNAME .
-vcsaxinter.bostoncareercounselor.com CNAME .
-*.vcsaxinter.bostoncareercounselor.com CNAME .
 botclassic.com CNAME .
 *.botclassic.com CNAME .
 botvpntype.com CNAME .
@@ -5417,6 +5405,8 @@ doneverdrop.com CNAME .
 *.doneverdrop.com CNAME .
 gpthinker.donghaiji.com CNAME .
 *.gpthinker.donghaiji.com CNAME .
+toocoolforschool.donhoo.com CNAME .
+*.toocoolforschool.donhoo.com CNAME .
 doniuniu.com CNAME .
 *.doniuniu.com CNAME .
 donpv.com CNAME .
@@ -9405,6 +9395,8 @@ point.mamadkhatar.com CNAME .
 *.point.mamadkhatar.com CNAME .
 mamas-garden-market.com CNAME .
 *.mamas-garden-market.com CNAME .
+mangavpn.com CNAME .
+*.mangavpn.com CNAME .
 mangojiasu.com CNAME .
 *.mangojiasu.com CNAME .
 adguard.manmademagic.com CNAME .
@@ -10751,6 +10743,8 @@ proxssl.com CNAME .
 *.proxssl.com CNAME .
 proxy-123.com CNAME .
 *.proxy-123.com CNAME .
+proxy-best.com CNAME .
+*.proxy-best.com CNAME .
 proxy-bypass.com CNAME .
 *.proxy-bypass.com CNAME .
 proxy-cheap.com CNAME .
@@ -12083,6 +12077,8 @@ thankvpn.com CNAME .
 *.thankvpn.com CNAME .
 the-cloak.com CNAME .
 *.the-cloak.com CNAME .
+the-social-proxy.com CNAME .
+*.the-social-proxy.com CNAME .
 102.theartieschaffer.com CNAME .
 *.102.theartieschaffer.com CNAME .
 111.theartieschaffer.com CNAME .
@@ -13841,8 +13837,6 @@ blancvpn.cv CNAME .
 *.blancvpn.cv CNAME .
 api.com.mur-mur.cv CNAME .
 *.api.com.mur-mur.cv CNAME .
-satnet.cv CNAME .
-*.satnet.cv CNAME .
 bebra.cx CNAME .
 *.bebra.cx CNAME .
 e0f.cx CNAME .
@@ -14017,6 +14011,8 @@ dns.csa-rz.de CNAME .
 *.dns.csa-rz.de CNAME .
 dns.csaonline.de CNAME .
 *.dns.csaonline.de CNAME .
+cuckepiso.de CNAME .
+*.cuckepiso.de CNAME .
 nextcloud.d-alahmad.de CNAME .
 *.nextcloud.d-alahmad.de CNAME .
 dns.datenquark.de CNAME .
@@ -15531,8 +15527,6 @@ archervpn.help CNAME .
 *.archervpn.help CNAME .
 archvpn.help CNAME .
 *.archvpn.help CNAME .
-beenvpn.help CNAME .
-*.beenvpn.help CNAME .
 bestvpn.help CNAME .
 *.bestvpn.help CNAME .
 bettervpn.help CNAME .
@@ -16425,6 +16419,8 @@ manager.iaubpanel.info CNAME .
 *.manager.iaubpanel.info CNAME .
 ariobarzanes.ir.igakwvwa.info CNAME .
 *.ariobarzanes.ir.igakwvwa.info CNAME .
+interncloud.info CNAME .
+*.interncloud.info CNAME .
 ipspeed.info CNAME .
 *.ipspeed.info CNAME .
 itranslator.info CNAME .
@@ -17541,6 +17537,8 @@ pro.shecan.ir CNAME .
 *.pro.shecan.ir CNAME .
 studebaker.ir CNAME .
 *.studebaker.ir CNAME .
+testazad.ir CNAME .
+*.testazad.ir CNAME .
 dns.theazizi.ir CNAME .
 *.dns.theazizi.ir CNAME .
 nl.trapxan.ir CNAME .
@@ -18779,6 +18777,8 @@ adg.g3.monster CNAME .
 *.adg.g3.monster CNAME .
 kavkaz.monster CNAME .
 *.kavkaz.monster CNAME .
+linar.monster CNAME .
+*.linar.monster CNAME .
 nrz.monster CNAME .
 *.nrz.monster CNAME .
 dns.sev.monster CNAME .
@@ -21009,8 +21009,6 @@ cyber-gateway.net CNAME .
 *.cyber-gateway.net CNAME .
 nanopi.cybergroove.net CNAME .
 *.nanopi.cybergroove.net CNAME .
-dns2.cybrespace.net CNAME .
-*.dns2.cybrespace.net CNAME .
 dns.cynthialabs.net CNAME .
 *.dns.cynthialabs.net CNAME .
 d16.net CNAME .
@@ -23591,8 +23589,6 @@ abpvn.org CNAME .
 *.abpvn.org CNAME .
 academyfreetutors.org CNAME .
 *.academyfreetutors.org CNAME .
-apexofficial.accesscam.org CNAME .
-*.apexofficial.accesscam.org CNAME .
 bebanndakorou-scandj.accesscam.org CNAME .
 *.bebanndakorou-scandj.accesscam.org CNAME .
 drgd.accesscam.org CNAME .
@@ -26955,6 +26951,8 @@ yexmorio.ru CNAME .
 *.yexmorio.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
+doh.yspv.ru CNAME .
+*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -27175,6 +27173,8 @@ randomdomain.shop CNAME .
 *.randomdomain.shop CNAME .
 soverin.shop CNAME .
 *.soverin.shop CNAME .
+sportp.shop CNAME .
+*.sportp.shop CNAME .
 star-vpn.shop CNAME .
 *.star-vpn.shop CNAME .
 tianhang.shop CNAME .
