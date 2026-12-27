@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798356720 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798382940 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 27 Dec 2026 07:32 UTC
-; Version: 2026.1227.0732.12
+; Last modified: 27 Dec 2026 14:49 UTC
+; Version: 2026.1227.1449.13
 ; Syntax: RPZ
-; Number of entries: 18736
+; Number of entries: 18728
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -345,6 +345,8 @@ lhg.app CNAME .
 *.lhg.app CNAME .
 linkfly.app CNAME .
 *.linkfly.app CNAME .
+linktrack.app CNAME .
+*.linktrack.app CNAME .
 linkutama.app CNAME .
 *.linkutama.app CNAME .
 maxurl.app CNAME .
@@ -379,8 +381,6 @@ url.procreatebrushes.app CNAME .
 *.url.procreatebrushes.app CNAME .
 pyt.app CNAME .
 *.pyt.app CNAME .
-qrlinky.app CNAME .
-*.qrlinky.app CNAME .
 redirectly.app CNAME .
 *.redirectly.app CNAME .
 rejoindre.app CNAME .
@@ -5835,8 +5835,6 @@ riot.com CNAME .
 *.riot.com CNAME .
 ritmarket.com CNAME .
 *.ritmarket.com CNAME .
-rizchi.com CNAME .
-*.rizchi.com CNAME .
 rjyjwq.com CNAME .
 *.rjyjwq.com CNAME .
 rmmlink.com CNAME .
@@ -7037,8 +7035,6 @@ belink.vebto.com CNAME .
 *.belink.vebto.com CNAME .
 venkateswaragases.com CNAME .
 *.venkateswaragases.com CNAME .
-venocards.com CNAME .
-*.venocards.com CNAME .
 verdylion.com CNAME .
 *.verdylion.com CNAME .
 verifiedbonuses.com CNAME .
@@ -15211,6 +15207,8 @@ findmylink.org CNAME .
 *.findmylink.org CNAME .
 folm.org CNAME .
 *.folm.org CNAME .
+full-measure.org CNAME .
+*.full-measure.org CNAME .
 gbod.org CNAME .
 *.gbod.org CNAME .
 givecharleston.org CNAME .
@@ -16925,8 +16923,6 @@ zhx.su CNAME .
 *.zhx.su CNAME .
 tkt.support CNAME .
 *.tkt.support CNAME .
-runi.surf CNAME .
-*.runi.surf CNAME .
 me.sv CNAME .
 *.me.sv CNAME .
 tw.sv CNAME .
@@ -18655,8 +18651,6 @@ mylnks.xyz CNAME .
 *.mylnks.xyz CNAME .
 n7s.xyz CNAME .
 *.n7s.xyz CNAME .
-opli.xyz CNAME .
-*.opli.xyz CNAME .
 pc-helper.xyz CNAME .
 *.pc-helper.xyz CNAME .
 pgnt.xyz CNAME .
@@ -18677,8 +18671,6 @@ shortenerlink.xyz CNAME .
 *.shortenerlink.xyz CNAME .
 shortlink88.xyz CNAME .
 *.shortlink88.xyz CNAME .
-shortlinksakti.xyz CNAME .
-*.shortlinksakti.xyz CNAME .
 shortlnk.xyz CNAME .
 *.shortlnk.xyz CNAME .
 shortmds.xyz CNAME .
