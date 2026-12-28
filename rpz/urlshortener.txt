@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798382940 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798443360 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 27 Dec 2026 14:49 UTC
-; Version: 2026.1227.1449.13
+; Last modified: 28 Dec 2026 07:36 UTC
+; Version: 2026.1228.0736.11
 ; Syntax: RPZ
-; Number of entries: 18728
+; Number of entries: 18724
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -333,6 +333,8 @@ grey-sphere-536600.framer.app CNAME .
 *.grey-sphere-536600.framer.app CNAME .
 gacor.app CNAME .
 *.gacor.app CNAME .
+gosnip.app CNAME .
+*.gosnip.app CNAME .
 hisc.app CNAME .
 *.hisc.app CNAME .
 i-mg.app CNAME .
@@ -3565,8 +3567,6 @@ cdwus.com CNAME .
 *.cdwus.com CNAME .
 c.centralretail.com CNAME .
 *.c.centralretail.com CNAME .
-centratag.com CNAME .
-*.centratag.com CNAME .
 cesinthi.com CNAME .
 *.cesinthi.com CNAME .
 cgatx.com CNAME .
@@ -5569,6 +5569,8 @@ pojdyn.com CNAME .
 *.pojdyn.com CNAME .
 link.polygongroup.com CNAME .
 *.link.polygongroup.com CNAME .
+poprl.com CNAME .
+*.poprl.com CNAME .
 postmylink.com CNAME .
 *.postmylink.com CNAME .
 poszlink.com CNAME .
@@ -8943,8 +8945,6 @@ s.ub.ac.id CNAME .
 *.s.ub.ac.id CNAME .
 link.untirta.ac.id CNAME .
 *.link.untirta.ac.id CNAME .
-short-url.upr.ac.id CNAME .
-*.short-url.upr.ac.id CNAME .
 agroforestri.id CNAME .
 *.agroforestri.id CNAME .
 amzn.id CNAME .
@@ -11651,8 +11651,6 @@ myduke.life CNAME .
 *.myduke.life CNAME .
 mytbg.life CNAME .
 *.mytbg.life CNAME .
-nalo.life CNAME .
-*.nalo.life CNAME .
 robloxgroup.life CNAME .
 *.robloxgroup.life CNAME .
 tamthangnam.life CNAME .
@@ -13325,8 +13323,6 @@ linknya.me CNAME .
 *.linknya.me CNAME .
 linko.me CNAME .
 *.linko.me CNAME .
-linkrjb.me CNAME .
-*.linkrjb.me CNAME .
 links2.me CNAME .
 *.links2.me CNAME .
 linksa.me CNAME .
@@ -16289,6 +16285,8 @@ sq6.ru CNAME .
 *.sq6.ru CNAME .
 sr23.ru CNAME .
 *.sr23.ru CNAME .
+srtu.ru CNAME .
+*.srtu.ru CNAME .
 tiplink.ru CNAME .
 *.tiplink.ru CNAME .
 tvoy-link.ru CNAME .
@@ -16603,8 +16601,6 @@ empukjeru.site CNAME .
 *.empukjeru.site CNAME .
 gglink.site CNAME .
 *.gglink.site CNAME .
-hisweb.site CNAME .
-*.hisweb.site CNAME .
 infs.site CNAME .
 *.infs.site CNAME .
 islinks.site CNAME .

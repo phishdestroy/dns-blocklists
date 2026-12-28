@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798384980 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798445580 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 27 Dec 2026 15:23 UTC
-; Version: 2026.1227.1523.13
+; Last modified: 28 Dec 2026 08:13 UTC
+; Version: 2026.1228.0813.05
 ; Syntax: RPZ
-; Number of entries: 30784
+; Number of entries: 30768
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -989,8 +989,6 @@ doh.nukys.ca CNAME .
 *.doh.nukys.ca CNAME .
 vps-11cf82ff.vps.ovh.ca CNAME .
 *.vps-11cf82ff.vps.ovh.ca CNAME .
-vps-3183c6bd.vps.ovh.ca CNAME .
-*.vps-3183c6bd.vps.ovh.ca CNAME .
 pizdets.ca CNAME .
 *.pizdets.ca CNAME .
 psiphon.ca CNAME .
@@ -4359,16 +4357,12 @@ boostqz.com CNAME .
 *.boostqz.com CNAME .
 boowuu.com CNAME .
 *.boowuu.com CNAME .
-scien.ceislife.bostoncareercounselor.com CNAME .
-*.scien.ceislife.bostoncareercounselor.com CNAME .
 mathislif.e.bostoncareercounselor.com CNAME .
 *.mathislif.e.bostoncareercounselor.com CNAME .
 scienc.eislife.bostoncareercounselor.com CNAME .
 *.scienc.eislife.bostoncareercounselor.com CNAME .
 g.eometryislife.bostoncareercounselor.com CNAME .
 *.g.eometryislife.bostoncareercounselor.com CNAME .
-mathisli.fe.bostoncareercounselor.com CNAME .
-*.mathisli.fe.bostoncareercounselor.com CNAME .
 freedih.bostoncareercounselor.com CNAME .
 *.freedih.bostoncareercounselor.com CNAME .
 geometryislife.bostoncareercounselor.com CNAME .
@@ -4383,14 +4377,10 @@ login.bostoncareercounselor.com CNAME .
 *.login.bostoncareercounselor.com CNAME .
 mathislife.bostoncareercounselor.com CNAME .
 *.mathislife.bostoncareercounselor.com CNAME .
-wwww.o.bostoncareercounselor.com CNAME .
-*.wwww.o.bostoncareercounselor.com CNAME .
-psecurly-by-void.bostoncareercounselor.com CNAME .
-*.psecurly-by-void.bostoncareercounselor.com CNAME .
 school.bostoncareercounselor.com CNAME .
 *.school.bostoncareercounselor.com CNAME .
-thatswhattheywantyoutothink.bostoncareercounselor.com CNAME .
-*.thatswhattheywantyoutothink.bostoncareercounselor.com CNAME .
+studystuff.bostoncareercounselor.com CNAME .
+*.studystuff.bostoncareercounselor.com CNAME .
 ma.thislife.bostoncareercounselor.com CNAME .
 *.ma.thislife.bostoncareercounselor.com CNAME .
 botclassic.com CNAME .
@@ -5397,8 +5387,6 @@ doneverdrop.com CNAME .
 *.doneverdrop.com CNAME .
 gpthinker.donghaiji.com CNAME .
 *.gpthinker.donghaiji.com CNAME .
-toocoolforschool.donhoo.com CNAME .
-*.toocoolforschool.donhoo.com CNAME .
 doniuniu.com CNAME .
 *.doniuniu.com CNAME .
 donpv.com CNAME .
@@ -10571,8 +10559,6 @@ planetconfig.com CNAME .
 *.planetconfig.com CNAME .
 planetfree-vpn.com CNAME .
 *.planetfree-vpn.com CNAME .
-planetvpn-rus.com CNAME .
-*.planetvpn-rus.com CNAME .
 planetvpnfree.com CNAME .
 *.planetvpnfree.com CNAME .
 platinumunblocker.com CNAME .
@@ -12675,6 +12661,8 @@ viuapi.com CNAME .
 *.viuapi.com CNAME .
 vivid-bison.com CNAME .
 *.vivid-bison.com CNAME .
+vividbloomco.com CNAME .
+*.vividbloomco.com CNAME .
 dns.vkname.com CNAME .
 *.dns.vkname.com CNAME .
 vmoscloud.com CNAME .
@@ -15731,8 +15719,6 @@ zaborona.help CNAME .
 *.zaborona.help CNAME .
 zapretvpn.help CNAME .
 *.zapretvpn.help CNAME .
-zenmatevpn.help CNAME .
-*.zenmatevpn.help CNAME .
 zhuiyun.help CNAME .
 *.zhuiyun.help CNAME .
 zoogvpn.help CNAME .
@@ -22285,8 +22271,6 @@ planet-vpnfree.net CNAME .
 *.planet-vpnfree.net CNAME .
 planetvpn-free.net CNAME .
 *.planetvpn-free.net CNAME .
-planetvpn-rus.net CNAME .
-*.planetvpn-rus.net CNAME .
 planetvpnfree.net CNAME .
 *.planetvpnfree.net CNAME .
 planetvpnru.net CNAME .
@@ -23333,6 +23317,8 @@ adguard.cloudycloudface.online CNAME .
 *.adguard.cloudycloudface.online CNAME .
 cordkit.online CNAME .
 *.cordkit.online CNAME .
+counttimes.online CNAME .
+*.counttimes.online CNAME .
 croxproxy.online CNAME .
 *.croxproxy.online CNAME .
 vm.delfini.online CNAME .
@@ -26939,8 +26925,6 @@ yexmorio.ru CNAME .
 *.yexmorio.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
