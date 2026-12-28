@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798411680 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798443360 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,8 +8,8 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 27 Dec 2026 22:48 UTC
-; Version: 2026.1227.2248.14
+; Last modified: 28 Dec 2026 07:36 UTC
+; Version: 2026.1228.0736.11
 ; Syntax: RPZ
 ; Number of entries: 18724
 ;
@@ -13323,8 +13323,6 @@ linknya.me CNAME .
 *.linknya.me CNAME .
 linko.me CNAME .
 *.linko.me CNAME .
-linkrjb.me CNAME .
-*.linkrjb.me CNAME .
 links2.me CNAME .
 *.links2.me CNAME .
 linksa.me CNAME .
@@ -16287,6 +16285,8 @@ sq6.ru CNAME .
 *.sq6.ru CNAME .
 sr23.ru CNAME .
 *.sr23.ru CNAME .
+srtu.ru CNAME .
+*.srtu.ru CNAME .
 tiplink.ru CNAME .
 *.tiplink.ru CNAME .
 tvoy-link.ru CNAME .
