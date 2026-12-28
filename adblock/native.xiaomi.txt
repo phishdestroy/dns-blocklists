@@ -6,16 +6,19 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 25 Dec 2026 22:20 UTC
-! Version: 2026.1225.2220.07
+! Last modified: 28 Dec 2026 20:45 UTC
+! Version: 2026.1228.2045.09
 ! Syntax: AdBlock
-! Number of entries: 364
+! Number of entries: 373
 !
 ||traffic-media.co.uk^
+||kaikai-now.eu.cosmose.co^
+||kaikai-now.sg.cosmose.co^
 ||mistat.india.xiaomi.com.edgesuite.net^
 ||ad.intl.xiaomi.com.edgesuite.net^
 ||mistat.intl.xiaomi.com.edgesuite.net^
 ||mistat.rus.xiaomi.com.edgesuite.net^
+||stream.feedcoopapi.com^
 ||auth.api.gitv.tv^
 ||pb.bi.gitv.tv^
 ||appstore.ptmi.gitv.tv^
@@ -34,11 +37,13 @@
 ||sdk.ptqy.gitv.tv^
 ||si.ptqy.gitv.tv^
 ||static.ptqy.gitv.tv^
+||api-partners.kindred.co^
 ||mistat.xiaomi.com.download.ks-cdn.com^
 ||mistat.india.xiaomi.com.ksyna.net^
 ||ad.intl.xiaomi.com.ksyna.net^
 ||mistat.intl.xiaomi.com.ksyna.net^
 ||mistat.rus.xiaomi.com.ksyna.net^
+||log.lscreenc.com^
 ||ad.intl.xiaomi.com.mgslb.com^
 ||ad.xiaomi.com.mgslb.com^
 ||mistat.xiaomi.com.mgslb.com^
@@ -103,6 +108,10 @@
 ||tracking.eu.miui.com^
 ||cdn1.static.home.miui.com^
 ||api.accelerator.intl.miui.com^
+||ams-howl.api.intl.miui.com^
+||ind-howl.api.intl.miui.com^
+||mos-howl.api.intl.miui.com^
+||sgp-howl.api.intl.miui.com^
 ||api.aurogon.intl.miui.com^
 ||hot.browser.intl.miui.com^
 ||r.browser.intl.miui.com^
@@ -117,6 +126,7 @@
 ||api.launcher.intl.miui.com^
 ||api.mintbrs.intl.miui.com^
 ||api.muc.intl.miui.com^
+||api.newsfeed.intl.miui.com^
 ||protect.dev.sec.intl.miui.com^
 ||adv.sec.intl.miui.com^
 ||authbe.sec.intl.miui.com^
@@ -130,8 +140,6 @@
 ||api-rec.stellar.intl.miui.com^
 ||gtglobal.intl.miui.com^
 ||tracking.intl.miui.com^
-||miui-l7-data-other.pt.miui.com^
-||miui-l7-data-other-c3.pt.miui.com^
 ||adv.l7.34.sec.miui.com^
 ||nginx.34.sec.miui.com^
 ||cse.avlyun.sec.miui.com^
@@ -186,6 +194,7 @@
 ||stat.miui.com^
 ||testit.miui.com^
 ||tracking.miui.com^
+||events.viuing.io^
 ||h4g3z1-native-xiaomi.web.app^
 ||api.ads.xiaomi.com^
 ||monitor.pt.ai.xiaomi.com^

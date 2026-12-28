@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798470660 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798499460 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Anti-Piracy - blocks piracy sites!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Dec 2026 15:11 UTC
-; Version: 2026.1228.1511.41
+; Last modified: 28 Dec 2026 23:11 UTC
+; Version: 2026.1228.2311.47
 ; Syntax: RPZ
-; Number of entries: 130418
+; Number of entries: 130430
 ;
 futemax.abogado CNAME .
 *.futemax.abogado CNAME .
@@ -3174,6 +3174,8 @@ fmovies3.biz CNAME .
 *.fmovies3.biz CNAME .
 fmovies4k.biz CNAME .
 *.fmovies4k.biz CNAME .
+fmovies4u.biz CNAME .
+*.fmovies4u.biz CNAME .
 fmoviesf.biz CNAME .
 *.fmoviesf.biz CNAME .
 fmovieshow.biz CNAME .
@@ -9076,8 +9078,6 @@ soap2dayto.ceo CNAME .
 *.soap2dayto.ceo CNAME .
 streamingcommunityz.ceo CNAME .
 *.streamingcommunityz.ceo CNAME .
-uhdmovies.ceo CNAME .
-*.uhdmovies.ceo CNAME .
 vegamovies.ceo CNAME .
 *.vegamovies.ceo CNAME .
 0123movies.cfd CNAME .
@@ -17076,6 +17076,8 @@ androidoyun.club CNAME .
 *.androidoyun.club CNAME .
 animeon.club CNAME .
 *.animeon.club CNAME .
+animepahe.club CNAME .
+*.animepahe.club CNAME .
 animeua.club CNAME .
 *.animeua.club CNAME .
 avatar-lordfilm.club CNAME .
@@ -19778,8 +19780,6 @@ autocadbmjes.com CNAME .
 *.autocadbmjes.com CNAME .
 autocadbmsa.com CNAME .
 *.autocadbmsa.com CNAME .
-autocadtfesvb.com CNAME .
-*.autocadtfesvb.com CNAME .
 availedsmallest.com CNAME .
 *.availedsmallest.com CNAME .
 avegamovies.com CNAME .
@@ -20644,6 +20644,8 @@ crackserialcodes.com CNAME .
 *.crackserialcodes.com CNAME .
 crackserialkeygen.com CNAME .
 *.crackserialkeygen.com CNAME .
+crackserialpro.com CNAME .
+*.crackserialpro.com CNAME .
 crackserver.com CNAME .
 *.crackserver.com CNAME .
 crackslink.com CNAME .
@@ -21400,6 +21402,8 @@ dizipal1838.com CNAME .
 *.dizipal1838.com CNAME .
 dizipal1839.com CNAME .
 *.dizipal1839.com CNAME .
+dizipal1840.com CNAME .
+*.dizipal1840.com CNAME .
 dizipal1936.com CNAME .
 *.dizipal1936.com CNAME .
 dizipal2062.com CNAME .
@@ -44250,6 +44254,8 @@ cuevana3f.lat CNAME .
 *.cuevana3f.lat CNAME .
 cuevana3k.lat CNAME .
 *.cuevana3k.lat CNAME .
+cuevana3v.lat CNAME .
+*.cuevana3v.lat CNAME .
 dominiospelisflix.lat CNAME .
 *.dominiospelisflix.lat CNAME .
 dream-lordfilm.lat CNAME .
@@ -56610,6 +56616,8 @@ mycimanew.live CNAME .
 *.mycimanew.live CNAME .
 mycimas.live CNAME .
 *.mycimas.live CNAME .
+mycricketlive.live CNAME .
+*.mycricketlive.live CNAME .
 myflixerhd.live CNAME .
 *.myflixerhd.live CNAME .
 myflixers.live CNAME .
@@ -64336,8 +64344,6 @@ lordfilmtrigger.lol CNAME .
 *.lordfilmtrigger.lol CNAME .
 lordfilmtroe.lol CNAME .
 *.lordfilmtroe.lol CNAME .
-lordfilmtruly.lol CNAME .
-*.lordfilmtruly.lol CNAME .
 lordfilmtrx.lol CNAME .
 *.lordfilmtrx.lol CNAME .
 lordfilmtsij.lol CNAME .
@@ -64384,8 +64390,6 @@ lordfilmtv3.lol CNAME .
 *.lordfilmtv3.lol CNAME .
 lordfilmtvg.lol CNAME .
 *.lordfilmtvg.lol CNAME .
-lordfilmtvjc.lol CNAME .
-*.lordfilmtvjc.lol CNAME .
 lordfilmtvm.lol CNAME .
 *.lordfilmtvm.lol CNAME .
 lordfilmtvmr.lol CNAME .
@@ -68306,6 +68310,8 @@ motchillze.mom CNAME .
 *.motchillze.mom CNAME .
 motchillzz.mom CNAME .
 *.motchillzz.mom CNAME .
+movie2k.mom CNAME .
+*.movie2k.mom CNAME .
 movie4k.mom CNAME .
 *.movie4k.mom CNAME .
 moviesdrive.mom CNAME .
@@ -69750,6 +69756,8 @@ aimovies123.net CNAME .
 *.aimovies123.net CNAME .
 akoam.net CNAME .
 *.akoam.net CNAME .
+aktivator-windows.net CNAME .
+*.aktivator-windows.net CNAME .
 bt.ali213.net CNAME .
 *.bt.ali213.net CNAME .
 tracker.ali213.net CNAME .
@@ -72492,6 +72500,8 @@ yallane7lm.net CNAME .
 *.yallane7lm.net CNAME .
 yarrlist.net CNAME .
 *.yarrlist.net CNAME .
+yassflix.net CNAME .
+*.yassflix.net CNAME .
 yeshd.net CNAME .
 *.yeshd.net CNAME .
 yesmovies.net CNAME .
@@ -72978,6 +72988,8 @@ wookafr.observer CNAME .
 *.123moviesonline.one CNAME .
 123moviesplay.one CNAME .
 *.123moviesplay.one CNAME .
+123moviesvideo.one CNAME .
+*.123moviesvideo.one CNAME .
 123movieswatch.one CNAME .
 *.123movieswatch.one CNAME .
 1jour1film.one CNAME .
@@ -74628,8 +74640,6 @@ mrrobot-lordfilm.online CNAME .
 *.mrrobot-lordfilm.online CNAME .
 mstiteli-lordfilm.online CNAME .
 *.mstiteli-lordfilm.online CNAME .
-mstiteli-lordfilm-2026.online CNAME .
-*.mstiteli-lordfilm-2026.online CNAME .
 mstiteli-sudnyj-den-lordfilm.online CNAME .
 *.mstiteli-sudnyj-den-lordfilm.online CNAME .
 multfilmes-lordfilm.online CNAME .
@@ -76098,8 +76108,6 @@ freebfg.org CNAME .
 *.freebfg.org CNAME .
 freedocumentaries.org CNAME .
 *.freedocumentaries.org CNAME .
-freemovies123.org CNAME .
-*.freemovies123.org CNAME .
 freemovieshub.org CNAME .
 *.freemovieshub.org CNAME .
 www.freepeer.org CNAME .
@@ -78086,6 +78094,8 @@ yesmovies.pe CNAME .
 *.123movies.pet CNAME .
 123movieshub.pet CNAME .
 *.123movieshub.pet CNAME .
+1tamilmv.pet CNAME .
+*.1tamilmv.pet CNAME .
 9kmovies.pet CNAME .
 *.9kmovies.pet CNAME .
 bollyflix.pet CNAME .
@@ -80202,6 +80212,8 @@ streamingcommunityz.rent CNAME .
 *.streamingcommunityz.rent CNAME .
 streamm4u.rent CNAME .
 *.streamm4u.rent CNAME .
+5movierulz.rentals CNAME .
+*.5movierulz.rentals CNAME .
 futemax.rentals CNAME .
 *.futemax.rentals CNAME .
 mycima.rentals CNAME .
@@ -109958,8 +109970,6 @@ wydayushchiesya-zweri-lordfilme.ru CNAME .
 *.wydayushchiesya-zweri-lordfilme.ru CNAME .
 wyshka-lordfilme.ru CNAME .
 *.wyshka-lordfilme.ru CNAME .
-wyzhit-dubaye-lordfilme.ru CNAME .
-*.wyzhit-dubaye-lordfilme.ru CNAME .
 wyzhit-posle-lordfilme.ru CNAME .
 *.wyzhit-posle-lordfilme.ru CNAME .
 wyzhit-samarkande-lordfilme.ru CNAME .
@@ -117394,6 +117404,8 @@ multicanais.tips CNAME .
 *.multicanais.tips CNAME .
 netmirror.tips CNAME .
 *.netmirror.tips CNAME .
+streamingcommunityz.tips CNAME .
+*.streamingcommunityz.tips CNAME .
 totalsportek.tips CNAME .
 *.totalsportek.tips CNAME .
 uhdmovies.tips CNAME .
@@ -122378,6 +122390,8 @@ domaha.tv CNAME .
 *.domaha.tv CNAME .
 doramaland.tv CNAME .
 *.doramaland.tv CNAME .
+doramasflix.tv CNAME .
+*.doramasflix.tv CNAME .
 drakulastream.tv CNAME .
 *.drakulastream.tv CNAME .
 dropload.tv CNAME .
@@ -122782,8 +122796,6 @@ ustv247.tv CNAME .
 *.ustv247.tv CNAME .
 vegamovies.tv CNAME .
 *.vegamovies.tv CNAME .
-velocinator.tv CNAME .
-*.velocinator.tv CNAME .
 vernaruto.tv CNAME .
 *.vernaruto.tv CNAME .
 verpelisonline.tv CNAME .
@@ -123394,6 +123406,8 @@ zipcomics.us CNAME .
 *.zipcomics.us CNAME .
 streaming-community.vacations CNAME .
 *.streaming-community.vacations CNAME .
+vegamovies.vacations CNAME .
+*.vegamovies.vacations CNAME .
 5movierulz.vc CNAME .
 *.5movierulz.vc CNAME .
 7movierulz.vc CNAME .
@@ -130426,8 +130440,6 @@ solarmovies.zone CNAME .
 *.solarmovies.zone CNAME .
 streamingcommunityz.zone CNAME .
 *.streamingcommunityz.zone CNAME .
-thepiratebay.zone CNAME .
-*.thepiratebay.zone CNAME .
 vegamoviess.zone CNAME .
 *.vegamoviess.zone CNAME .
 watching.zone CNAME .

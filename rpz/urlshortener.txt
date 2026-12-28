@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798469100 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798497960 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Dec 2026 14:45 UTC
-; Version: 2026.1228.1445.49
+; Last modified: 28 Dec 2026 22:46 UTC
+; Version: 2026.1228.2246.15
 ; Syntax: RPZ
-; Number of entries: 18708
+; Number of entries: 18714
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -1183,6 +1183,8 @@ iam.builders CNAME .
 *.iam.builders CNAME .
 klikmodus.buzz CNAME .
 *.klikmodus.buzz CNAME .
+redirectthisclick.buzz CNAME .
+*.redirectthisclick.buzz CNAME .
 zap.buzz CNAME .
 *.zap.buzz CNAME .
 b.bw CNAME .
@@ -6697,6 +6699,8 @@ tryaiseo.com CNAME .
 *.tryaiseo.com CNAME .
 trybitly.com CNAME .
 *.trybitly.com CNAME .
+tryedesign.com CNAME .
+*.tryedesign.com CNAME .
 trymongodb.com CNAME .
 *.trymongodb.com CNAME .
 trynggi.com CNAME .
@@ -8189,8 +8193,6 @@ takenlink.eu CNAME .
 *.takenlink.eu CNAME .
 s.thacdev.eu CNAME .
 *.s.thacdev.eu CNAME .
-url4.eu CNAME .
-*.url4.eu CNAME .
 url5.eu CNAME .
 *.url5.eu CNAME .
 urlify.eu CNAME .
@@ -10001,8 +10003,6 @@ superbl.ink CNAME .
 *.superbl.ink CNAME .
 tapme.ink CNAME .
 *.tapme.ink CNAME .
-teratai888.ink CNAME .
-*.teratai888.ink CNAME .
 thinl.ink CNAME .
 *.thinl.ink CNAME .
 timxxx.ink CNAME .
@@ -15131,6 +15131,8 @@ s.apc.org CNAME .
 *.s.apc.org CNAME .
 apertibumn.org CNAME .
 *.apertibumn.org CNAME .
+apiguinee.org CNAME .
+*.apiguinee.org CNAME .
 archla.org CNAME .
 *.archla.org CNAME .
 ardance.org CNAME .
@@ -15151,6 +15153,8 @@ ce-ism.org CNAME .
 *.ce-ism.org CNAME .
 go.cemd.org CNAME .
 *.go.cemd.org CNAME .
+link.chanrobotics.org CNAME .
+*.link.chanrobotics.org CNAME .
 go.circex.org CNAME .
 *.go.circex.org CNAME .
 convertcase.org CNAME .
@@ -16937,6 +16941,8 @@ shor.td CNAME .
 *.shor.td CNAME .
 url.td CNAME .
 *.url.td CNAME .
+antinawala.team CNAME .
+*.antinawala.team CNAME .
 babel.team CNAME .
 *.babel.team CNAME .
 devo.team CNAME .
