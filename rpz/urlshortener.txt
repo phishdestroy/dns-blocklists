@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798497960 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798529640 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Dec 2026 22:46 UTC
-; Version: 2026.1228.2246.15
+; Last modified: 29 Dec 2026 07:34 UTC
+; Version: 2026.1229.0734.30
 ; Syntax: RPZ
-; Number of entries: 18714
+; Number of entries: 18710
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -7071,8 +7071,6 @@ vinurl.com CNAME .
 *.vinurl.com CNAME .
 viraatlabs.com CNAME .
 *.viraatlabs.com CNAME .
-viralblade.com CNAME .
-*.viralblade.com CNAME .
 viralpep.com CNAME .
 *.viralpep.com CNAME .
 virl.com CNAME .
@@ -7189,8 +7187,6 @@ wowurl.com CNAME .
 *.wowurl.com CNAME .
 wp6q.com CNAME .
 *.wp6q.com CNAME .
-links.wpmhs.com CNAME .
-*.links.wpmhs.com CNAME .
 wptiklayazz.com CNAME .
 *.wptiklayazz.com CNAME .
 wptrckr.com CNAME .
@@ -18431,6 +18427,8 @@ putar.win CNAME .
 *.putar.win CNAME .
 ss777.win CNAME .
 *.ss777.win CNAME .
+tinyurl.win CNAME .
+*.tinyurl.win CNAME .
 jetzt.work CNAME .
 *.jetzt.work CNAME .
 myup.work CNAME .
@@ -18671,8 +18669,6 @@ srturl.xyz CNAME .
 *.srturl.xyz CNAME .
 stke.xyz CNAME .
 *.stke.xyz CNAME .
-sukatobrut.xyz CNAME .
-*.sukatobrut.xyz CNAME .
 short.swurl.xyz CNAME .
 *.short.swurl.xyz CNAME .
 tinyy.xyz CNAME .
