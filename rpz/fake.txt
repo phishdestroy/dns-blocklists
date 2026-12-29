@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798529580 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798555560 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Fake - blocks scams, traps, and fake sites!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 07:33 UTC
-; Version: 2026.1229.0733.19
+; Last modified: 29 Dec 2026 14:46 UTC
+; Version: 2026.1229.1446.50
 ; Syntax: RPZ
-; Number of entries: 19346
+; Number of entries: 19344
 ;
 ledger.com.ag CNAME .
 *.ledger.com.ag CNAME .
@@ -22,6 +22,8 @@ algosone.ai CNAME .
 *.algosone.ai CNAME .
 foxrock.ai CNAME .
 *.foxrock.ai CNAME .
+geldpro.ai CNAME .
+*.geldpro.ai CNAME .
 mindmetric.ai CNAME .
 *.mindmetric.ai CNAME .
 orcaslicer.ai CNAME .
@@ -1434,8 +1436,6 @@ aquaristikteichstore.com CNAME .
 *.aquaristikteichstore.com CNAME .
 aquariumzubehor24.com CNAME .
 *.aquariumzubehor24.com CNAME .
-aquascapers-galerie.com CNAME .
-*.aquascapers-galerie.com CNAME .
 aquaschuheshop.com CNAME .
 *.aquaschuheshop.com CNAME .
 arbeit-zuhause.com CNAME .
@@ -2166,6 +2166,8 @@ blumenkstenzorn.com CNAME .
 *.blumenkstenzorn.com CNAME .
 bluttestzuhause.com CNAME .
 *.bluttestzuhause.com CNAME .
+bmkprofisolar-de.com CNAME .
+*.bmkprofisolar-de.com CNAME .
 bmwadvent.com CNAME .
 *.bmwadvent.com CNAME .
 bmwmt2026online.com CNAME .
@@ -2966,8 +2968,6 @@ dampfshishahub.com CNAME .
 *.dampfshishahub.com CNAME .
 dampfzentrale.com CNAME .
 *.dampfzentrale.com CNAME .
-danielius-rogovas.com CNAME .
-*.danielius-rogovas.com CNAME .
 danmtyshop.com CNAME .
 *.danmtyshop.com CNAME .
 dannerbootsdeutschland.com CNAME .
@@ -3442,6 +3442,8 @@ edelkakao.com CNAME .
 *.edelkakao.com CNAME .
 edelraum.com CNAME .
 *.edelraum.com CNAME .
+edentech-handel.com CNAME .
+*.edentech-handel.com CNAME .
 edexpress24.com CNAME .
 *.edexpress24.com CNAME .
 edgecapitalfunds.com CNAME .
@@ -7758,8 +7760,6 @@ pharmrx-1.com CNAME .
 *.pharmrx-1.com CNAME .
 pharmuno.com CNAME .
 *.pharmuno.com CNAME .
-philippsthomas.com CNAME .
-*.philippsthomas.com CNAME .
 phoenix-elektro.com CNAME .
 *.phoenix-elektro.com CNAME .
 phuongbonshop.com CNAME .
@@ -11168,8 +11168,6 @@ baronweb.de CNAME .
 *.baronweb.de CNAME .
 basas-online.de CNAME .
 *.basas-online.de CNAME .
-baseballcapshop.de CNAME .
-*.baseballcapshop.de CNAME .
 bassbetcasino-online.de CNAME .
 *.bassbetcasino-online.de CNAME .
 basspool.de CNAME .
@@ -11736,8 +11734,6 @@ convita-apotheke.de CNAME .
 *.convita-apotheke.de CNAME .
 cooffee.de CNAME .
 *.cooffee.de CNAME .
-cooponline.de CNAME .
-*.cooponline.de CNAME .
 copenhagenschuhesale.de CNAME .
 *.copenhagenschuhesale.de CNAME .
 covshop.de CNAME .
@@ -12524,6 +12520,8 @@ filmara.de CNAME .
 *.filmara.de CNAME .
 filzkunstwerkstatt.de CNAME .
 *.filzkunstwerkstatt.de CNAME .
+finasport.de CNAME .
+*.finasport.de CNAME .
 findedeinrad.de CNAME .
 *.findedeinrad.de CNAME .
 finders-cafe.de CNAME .
@@ -15272,10 +15270,16 @@ rudolphmaschine.de CNAME .
 *.rudolphmaschine.de CNAME .
 ruhrgenuss.de CNAME .
 *.ruhrgenuss.de CNAME .
+rundfunkbeitrag-24.de CNAME .
+*.rundfunkbeitrag-24.de CNAME .
 rundfunkbeitrag-portal-online.de CNAME .
 *.rundfunkbeitrag-portal-online.de CNAME .
+rundfunkbeitrag-service.de CNAME .
+*.rundfunkbeitrag-service.de CNAME .
 rundfunkbeitragsserviceonline.de CNAME .
 *.rundfunkbeitragsserviceonline.de CNAME .
+rundfunkonline.de CNAME .
+*.rundfunkonline.de CNAME .
 rundfunkportal.de CNAME .
 *.rundfunkportal.de CNAME .
 rundumstrikot.de CNAME .
@@ -18004,8 +18008,6 @@ bazaarskedeals.shop CNAME .
 *.bazaarskedeals.shop CNAME .
 bclxgnju.shop CNAME .
 *.bclxgnju.shop CNAME .
-bdxkepem.shop CNAME .
-*.bdxkepem.shop CNAME .
 beautyasianpron.shop CNAME .
 *.beautyasianpron.shop CNAME .
 beautyhabitps.shop CNAME .
@@ -18208,8 +18210,6 @@ fxrikg.shop CNAME .
 *.fxrikg.shop CNAME .
 fytvxikp.shop CNAME .
 *.fytvxikp.shop CNAME .
-gaborshoesoutlet.shop CNAME .
-*.gaborshoesoutlet.shop CNAME .
 gamesmania.shop CNAME .
 *.gamesmania.shop CNAME .
 gartenly.shop CNAME .
@@ -18862,8 +18862,6 @@ xlzonrng.shop CNAME .
 *.xlzonrng.shop CNAME .
 xqnhsmrg.shop CNAME .
 *.xqnhsmrg.shop CNAME .
-xxxlutz-eu.shop CNAME .
-*.xxxlutz-eu.shop CNAME .
 xycmdlau.shop CNAME .
 *.xycmdlau.shop CNAME .
 yazjyvd.shop CNAME .

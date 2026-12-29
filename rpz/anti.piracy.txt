@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798531140 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798557180 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Anti-Piracy - blocks piracy sites!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 07:59 UTC
-; Version: 2026.1229.0759.55
+; Last modified: 29 Dec 2026 15:13 UTC
+; Version: 2026.1229.1513.47
 ; Syntax: RPZ
-; Number of entries: 131016
+; Number of entries: 131000
 ;
 futemax.abogado CNAME .
 *.futemax.abogado CNAME .
@@ -20960,6 +20960,8 @@ cuevana3-tv.com CNAME .
 *.cuevana3-tv.com CNAME .
 cuevana3ai.com CNAME .
 *.cuevana3ai.com CNAME .
+cuevana3online.com CNAME .
+*.cuevana3online.com CNAME .
 cuevana3vip.com CNAME .
 *.cuevana3vip.com CNAME .
 cuevanagt.com CNAME .
@@ -21862,6 +21864,8 @@ dizipal2167.com CNAME .
 *.dizipal2167.com CNAME .
 dizipal2168.com CNAME .
 *.dizipal2168.com CNAME .
+dizipal2170.com CNAME .
+*.dizipal2170.com CNAME .
 dizipal21800.com CNAME .
 *.dizipal21800.com CNAME .
 dizipal22.com CNAME .
@@ -31148,8 +31152,6 @@ warez-centre.com CNAME .
 *.warez-centre.com CNAME .
 warez-chan.com CNAME .
 *.warez-chan.com CNAME .
-warez-files.com CNAME .
-*.warez-files.com CNAME .
 warez-serbia.com CNAME .
 *.warez-serbia.com CNAME .
 warez-shop.com CNAME .
@@ -35422,6 +35424,8 @@ streamingcommunityz.events CNAME .
 *.streamingcommunityz.events CNAME .
 altadefinizione.exchange CNAME .
 *.altadefinizione.exchange CNAME .
+cineblog01.exchange CNAME .
+*.cineblog01.exchange CNAME .
 movierulz.exchange CNAME .
 *.movierulz.exchange CNAME .
 prmovies.exchange CNAME .
@@ -36458,8 +36462,6 @@ neko-sama.fr CNAME .
 *.neko-sama.fr CNAME .
 pirlotv.fr CNAME .
 *.pirlotv.fr CNAME .
-planetgames.fr CNAME .
-*.planetgames.fr CNAME .
 psyco.fr CNAME .
 *.psyco.fr CNAME .
 radego.fr CNAME .
@@ -36668,8 +36670,6 @@ kinoger.fun CNAME .
 *.kinoger.fun CNAME .
 kinoxa.fun CNAME .
 *.kinoxa.fun CNAME .
-klubsports.fun CNAME .
-*.klubsports.fun CNAME .
 kooratv.fun CNAME .
 *.kooratv.fun CNAME .
 layarmovies.fun CNAME .
@@ -54986,6 +54986,12 @@ lordfilmx18.life CNAME .
 *.lordfilmx18.life CNAME .
 lordfilmx20.life CNAME .
 *.lordfilmx20.life CNAME .
+lordfilmx7.life CNAME .
+*.lordfilmx7.life CNAME .
+lordfilmx8.life CNAME .
+*.lordfilmx8.life CNAME .
+lordfilmx9.life CNAME .
+*.lordfilmx9.life CNAME .
 lordfilmxbp.life CNAME .
 *.lordfilmxbp.life CNAME .
 lordfilmxbu.life CNAME .
@@ -56786,8 +56792,6 @@ lordfilmwave.live CNAME .
 *.lordfilmwave.live CNAME .
 lordfilmwdq.live CNAME .
 *.lordfilmwdq.live CNAME .
-lordfilmweb.live CNAME .
-*.lordfilmweb.live CNAME .
 lordfilmwgi.live CNAME .
 *.lordfilmwgi.live CNAME .
 lordfilmwhb.live CNAME .
@@ -57650,8 +57654,6 @@ berlinskaya-zhara-lordfilm.lol CNAME .
 *.berlinskaya-zhara-lordfilm.lol CNAME .
 bestwish.lol CNAME .
 *.bestwish.lol CNAME .
-bezmolvnyy-dom-lordfilm.lol CNAME .
-*.bezmolvnyy-dom-lordfilm.lol CNAME .
 binge.lol CNAME .
 *.binge.lol CNAME .
 blestyashchie-umy-lordfilm.lol CNAME .
@@ -63172,8 +63174,6 @@ lordfilmouqyx.lol CNAME .
 *.lordfilmouqyx.lol CNAME .
 lordfilmout.lol CNAME .
 *.lordfilmout.lol CNAME .
-lordfilmoutlive.lol CNAME .
-*.lordfilmoutlive.lol CNAME .
 lordfilmoveractive.lol CNAME .
 *.lordfilmoveractive.lol CNAME .
 lordfilmovia.lol CNAME .
@@ -65544,8 +65544,6 @@ lordfilmworks.lol CNAME .
 *.lordfilmworks.lol CNAME .
 lordfilmworld.lol CNAME .
 *.lordfilmworld.lol CNAME .
-lordfilmworship.lol CNAME .
-*.lordfilmworship.lol CNAME .
 lordfilmwow.lol CNAME .
 *.lordfilmwow.lol CNAME .
 lordfilmwpav.lol CNAME .
@@ -67408,8 +67406,8 @@ fbdown.me CNAME .
 *.fbdown.me CNAME .
 fiberx.me CNAME .
 *.fiberx.me CNAME .
-filmsenzalimiti.me CNAME .
-*.filmsenzalimiti.me CNAME .
+hds.filmsenzalimiti.me CNAME .
+*.hds.filmsenzalimiti.me CNAME .
 filmstreaminghd.me CNAME .
 *.filmstreaminghd.me CNAME .
 fishtank.me CNAME .
@@ -73390,6 +73388,8 @@ cmovies.one CNAME .
 *.cmovies.one CNAME .
 crichd.one CNAME .
 *.crichd.one CNAME .
+cuevana3y.one CNAME .
+*.cuevana3y.one CNAME .
 cuevanahd.one CNAME .
 *.cuevanahd.one CNAME .
 dizipalizm.one CNAME .
@@ -78396,8 +78396,6 @@ soap2day.page CNAME .
 *.soap2day.page CNAME .
 streaming-community.page CNAME .
 *.streaming-community.page CNAME .
-streamingcommunityz.page CNAME .
-*.streamingcommunityz.page CNAME .
 unblockit.page CNAME .
 *.unblockit.page CNAME .
 vegamovie.page CNAME .
@@ -80106,8 +80104,6 @@ ufs.pt CNAME .
 *.ufs.pt CNAME .
 warez.pt CNAME .
 *.warez.pt CNAME .
-dokumen.pub CNAME .
-*.dokumen.pub CNAME .
 fmovies.pub CNAME .
 *.fmovies.pub CNAME .
 mkvcinemas.pub CNAME .
@@ -88076,8 +88072,6 @@ ekstrasensi-lordfilme.ru CNAME .
 *.ekstrasensi-lordfilme.ru CNAME .
 ekstrasensy-bitva-silneyshikh-serial-lordfilm.ru CNAME .
 *.ekstrasensy-bitva-silneyshikh-serial-lordfilm.ru CNAME .
-ekstrasensy-rassledowanie-lordfilme.ru CNAME .
-*.ekstrasensy-rassledowanie-lordfilme.ru CNAME .
 ekstrasensy-rewansh-lordfilme.ru CNAME .
 *.ekstrasensy-rewansh-lordfilme.ru CNAME .
 ekstrasensy-silneyshih-lordfilme.ru CNAME .
@@ -101128,8 +101122,6 @@ poslye-lordfilme.ru CNAME .
 *.poslye-lordfilme.ru CNAME .
 postuchis-dver-lordfilm.ru CNAME .
 *.postuchis-dver-lordfilm.ru CNAME .
-postuchis-dwer-lordfilm.ru CNAME .
-*.postuchis-dwer-lordfilm.ru CNAME .
 postuchis-moyu-dver-lordfilm.ru CNAME .
 *.postuchis-moyu-dver-lordfilm.ru CNAME .
 postuchis-v-moyu-dver-smotret-lordfilm2.ru CNAME .
@@ -108498,8 +108490,6 @@ unesyonnye-prizrakami-smotret-lordfilm.ru CNAME .
 *.unesyonnye-prizrakami-smotret-lordfilm.ru CNAME .
 unesyonnye-vetrom-smotret-lordfilm.ru CNAME .
 *.unesyonnye-vetrom-smotret-lordfilm.ru CNAME .
-uniiver-lordfilme.ru CNAME .
-*.uniiver-lordfilme.ru CNAME .
 univer-novaya-obshchaga-lordfilm.ru CNAME .
 *.univer-novaya-obshchaga-lordfilm.ru CNAME .
 univer-serial-lordfilm.ru CNAME .
@@ -109968,8 +109958,6 @@ wechnaya-molodost-lordfilme.ru CNAME .
 *.wechnaya-molodost-lordfilme.ru CNAME .
 wechnoe-siyanie-lordfilme.ru CNAME .
 *.wechnoe-siyanie-lordfilme.ru CNAME .
-wechnye-lordfilme.ru CNAME .
-*.wechnye-lordfilme.ru CNAME .
 wechnyy-zow-lordfilme.ru CNAME .
 *.wechnyy-zow-lordfilme.ru CNAME .
 wedjmac-lordfilme.ru CNAME .
@@ -112704,8 +112692,6 @@ lordfilmone.sbs CNAME .
 *.lordfilmone.sbs CNAME .
 lordfilmoracle.sbs CNAME .
 *.lordfilmoracle.sbs CNAME .
-lordfilmordinary.sbs CNAME .
-*.lordfilmordinary.sbs CNAME .
 lordfilmosmosis.sbs CNAME .
 *.lordfilmosmosis.sbs CNAME .
 lordfilmozark.sbs CNAME .
@@ -124642,8 +124628,6 @@ doodstream.vip CNAME .
 *.doodstream.vip CNAME .
 eurostreaming.vip CNAME .
 *.eurostreaming.vip CNAME .
-eurostreamings.vip CNAME .
-*.eurostreamings.vip CNAME .
 fbdown.vip CNAME .
 *.fbdown.vip CNAME .
 film-streaming.vip CNAME .

@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798529640 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798555680 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 07:34 UTC
-; Version: 2026.1229.0734.30
+; Last modified: 29 Dec 2026 14:48 UTC
+; Version: 2026.1229.1448.06
 ; Syntax: RPZ
-; Number of entries: 18710
+; Number of entries: 18698
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -1743,8 +1743,6 @@ keck.center CNAME .
 *.keck.center CNAME .
 uni.cf CNAME .
 *.uni.cf CNAME .
-masuk.cfd CNAME .
-*.masuk.cfd CNAME .
 minggu.cfd CNAME .
 *.minggu.cfd CNAME .
 rapidsend.cfd CNAME .
@@ -3023,6 +3021,8 @@ go.acciojob.com CNAME .
 *.go.acciojob.com CNAME .
 acconpit.com CNAME .
 *.acconpit.com CNAME .
+accountut.com CNAME .
+*.accountut.com CNAME .
 s.accupass.com CNAME .
 *.s.accupass.com CNAME .
 accutics.com CNAME .
@@ -3141,8 +3141,6 @@ alolink.com CNAME .
 *.alolink.com CNAME .
 go.altomarketing.com CNAME .
 *.go.altomarketing.com CNAME .
-bio.altosky.com CNAME .
-*.bio.altosky.com CNAME .
 alturl.com CNAME .
 *.alturl.com CNAME .
 alvinwanjala.com CNAME .
@@ -3499,8 +3497,6 @@ buybitcoinsworldwide.com CNAME .
 *.buybitcoinsworldwide.com CNAME .
 checkout.buzzoid.com CNAME .
 *.checkout.buzzoid.com CNAME .
-bvicq.com CNAME .
-*.bvicq.com CNAME .
 bwcnbd.com CNAME .
 *.bwcnbd.com CNAME .
 byestar.com CNAME .
@@ -5213,8 +5209,6 @@ moourl.com CNAME .
 *.moourl.com CNAME .
 morganchris.com CNAME .
 *.morganchris.com CNAME .
-morphurl.com CNAME .
-*.morphurl.com CNAME .
 motiatech.com CNAME .
 *.motiatech.com CNAME .
 qr.motul.com CNAME .
@@ -8599,8 +8593,6 @@ shorturl.ge CNAME .
 *.2u.gg CNAME .
 4.gg CNAME .
 *.4.gg CNAME .
-4t.gg CNAME .
-*.4t.gg CNAME .
 9k.gg CNAME .
 *.9k.gg CNAME .
 9p.gg CNAME .
@@ -10329,8 +10321,6 @@ neya.io CNAME .
 *.neya.io CNAME .
 nov.io CNAME .
 *.nov.io CNAME .
-ntbk.io CNAME .
-*.ntbk.io CNAME .
 oii.io CNAME .
 *.oii.io CNAME .
 oke.io CNAME .
@@ -10695,8 +10685,6 @@ zuitte.io CNAME .
 *.3d-ul.ir CNAME .
 48l.ir CNAME .
 *.48l.ir CNAME .
-4eq.ir CNAME .
-*.4eq.ir CNAME .
 4md.ir CNAME .
 *.4md.ir CNAME .
 5ia.ir CNAME .
@@ -12863,8 +12851,6 @@ nej.md CNAME .
 *.nej.md CNAME .
 os.md CNAME .
 *.os.md CNAME .
-py.md CNAME .
-*.py.md CNAME .
 rsh.md CNAME .
 *.rsh.md CNAME .
 wb.md CNAME .
@@ -15175,6 +15161,8 @@ dbfuk.org CNAME .
 *.dbfuk.org CNAME .
 dcbspage.org CNAME .
 *.dcbspage.org CNAME .
+demper.org CNAME .
+*.demper.org CNAME .
 dfemscnmi.org CNAME .
 *.dfemscnmi.org CNAME .
 dqr4.org CNAME .
