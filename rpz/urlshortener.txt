@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798555680 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798584360 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 14:48 UTC
-; Version: 2026.1229.1448.06
+; Last modified: 29 Dec 2026 22:46 UTC
+; Version: 2026.1229.2246.12
 ; Syntax: RPZ
-; Number of entries: 18698
+; Number of entries: 18700
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -5377,8 +5377,6 @@ nrfjui.com CNAME .
 *.nrfjui.com CNAME .
 nrrbook.com CNAME .
 *.nrrbook.com CNAME .
-ntalij.com CNAME .
-*.ntalij.com CNAME .
 ntap.com CNAME .
 *.ntap.com CNAME .
 ntynak.com CNAME .
@@ -13617,6 +13615,8 @@ tinysrc.me CNAME .
 *.tinysrc.me CNAME .
 tinyto.me CNAME .
 *.tinyto.me CNAME .
+tinyy.me CNAME .
+*.tinyy.me CNAME .
 tkpd.me CNAME .
 *.tkpd.me CNAME .
 tllg.me CNAME .
@@ -15119,6 +15119,8 @@ archla.org CNAME .
 *.archla.org CNAME .
 ardance.org CNAME .
 *.ardance.org CNAME .
+arwf.org CNAME .
+*.arwf.org CNAME .
 l.attac.org CNAME .
 *.l.attac.org CNAME .
 bettercov.org CNAME .
@@ -16065,6 +16067,8 @@ atres.red CNAME .
 *.atres.red CNAME .
 gacor123.red CNAME .
 *.gacor123.red CNAME .
+giv.red CNAME .
+*.giv.red CNAME .
 ndlb.red CNAME .
 *.ndlb.red CNAME .
 a.trp.red CNAME .
@@ -17589,8 +17593,6 @@ mdpl.tr CNAME .
 *.mdpl.tr CNAME .
 mylinks.tr CNAME .
 *.mylinks.tr CNAME .
-ntbk.tr CNAME .
-*.ntbk.tr CNAME .
 qrcod.tr CNAME .
 *.qrcod.tr CNAME .
 relay.tr CNAME .

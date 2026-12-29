@@ -219,6 +219,7 @@ https://raw.githubusercontent.com/DandelionSprout/adfilt/refs/heads/master/Alter
 https://raw.githubusercontent.com/Inkrex-dev/SI-CERT-PiHole/refs/heads/main/blocklist_domains.txt (MIT)
 https://raw.githubusercontent.com/LanikSJ/ubo-filters/main/filters/cryptomining-domains.txt (MIT)
 https://raw.githubusercontent.com/LanikSJ/ubo-filters/main/filters/malware-domains.txt (MIT)
+https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/domains.txt (CC-BY-4.0)
 https://raw.githubusercontent.com/MikhailKasimov/validin-phish-feed/ (MIT)
 https://raw.githubusercontent.com/Neo23x0/signature-base/refs/heads/master/iocs/c2-iocs.txt (MIT)
 https://raw.githubusercontent.com/PhishIndex/phishindex-blocklist/refs/heads/main/Data/Malicious%20Domains/txt/all_domains.txt (MIT)
