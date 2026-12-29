@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798499640 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798531320 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Dec 2026 23:14 UTC
-; Version: 2026.1228.2314.24
+; Last modified: 29 Dec 2026 08:02 UTC
+; Version: 2026.1229.0802.34
 ; Syntax: RPZ
-; Number of entries: 30762
+; Number of entries: 30760
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -2195,6 +2195,8 @@ dns.dzkji.cn CNAME .
 *.dns.dzkji.cn CNAME .
 dns.tuna.tsinghua.edu.cn CNAME .
 *.dns.tuna.tsinghua.edu.cn CNAME .
+effuz.cn CNAME .
+*.effuz.cn CNAME .
 emjay.cn CNAME .
 *.emjay.cn CNAME .
 faxknz.cn CNAME .
@@ -2291,6 +2293,8 @@ scienceforkids.saahee.cn CNAME .
 *.scienceforkids.saahee.cn CNAME .
 pojkldfsdn.sdjkfnm.saahee.cn CNAME .
 *.pojkldfsdn.sdjkfnm.saahee.cn CNAME .
+cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn CNAME .
+*.cxvklkjxcvlksfd.wkjlofdsfe.saahee.cn CNAME .
 us.sc92.cn CNAME .
 *.us.sc92.cn CNAME .
 smfqhpw.cn CNAME .
@@ -2537,6 +2541,8 @@ schoology.college CNAME .
 *.123goproxy.com CNAME .
 123hideip.com CNAME .
 *.123hideip.com CNAME .
+123torr.com CNAME .
+*.123torr.com CNAME .
 123xhj.com CNAME .
 *.123xhj.com CNAME .
 12vpx.com CNAME .
@@ -4355,10 +4361,6 @@ boostqz.com CNAME .
 *.boostqz.com CNAME .
 boowuu.com CNAME .
 *.boowuu.com CNAME .
-mathislif.e.bostoncareercounselor.com CNAME .
-*.mathislif.e.bostoncareercounselor.com CNAME .
-g.eometryislife.bostoncareercounselor.com CNAME .
-*.g.eometryislife.bostoncareercounselor.com CNAME .
 freedih.bostoncareercounselor.com CNAME .
 *.freedih.bostoncareercounselor.com CNAME .
 sc.ienceislife.bostoncareercounselor.com CNAME .
@@ -4367,8 +4369,6 @@ mathisl.ife.bostoncareercounselor.com CNAME .
 *.mathisl.ife.bostoncareercounselor.com CNAME .
 login.bostoncareercounselor.com CNAME .
 *.login.bostoncareercounselor.com CNAME .
-mathislife.bostoncareercounselor.com CNAME .
-*.mathislife.bostoncareercounselor.com CNAME .
 school.bostoncareercounselor.com CNAME .
 *.school.bostoncareercounselor.com CNAME .
 studystuff.bostoncareercounselor.com CNAME .
@@ -15463,8 +15463,6 @@ dns.rbn.gr CNAME .
 *.dns.rbn.gr CNAME .
 polisitogel.green CNAME .
 *.polisitogel.green CNAME .
-cb.gripe CNAME .
-*.cb.gripe CNAME .
 pancakes.group CNAME .
 *.pancakes.group CNAME .
 statsnet.group CNAME .
@@ -15573,8 +15571,6 @@ lightspeedsystems.help CNAME .
 *.lightspeedsystems.help CNAME .
 lumenvpn.help CNAME .
 *.lumenvpn.help CNAME .
-mikrotikvpn.help CNAME .
-*.mikrotikvpn.help CNAME .
 myproxy.help CNAME .
 *.myproxy.help CNAME .
 nahidontneed.help CNAME .
@@ -15903,6 +15899,8 @@ croxyproxy1.id CNAME .
 *.croxyproxy1.id CNAME .
 dns.diarbagus.id CNAME .
 *.dns.diarbagus.id CNAME .
+dnsbaru.id CNAME .
+*.dnsbaru.id CNAME .
 dns.gnb09.id CNAME .
 *.dns.gnb09.id CNAME .
 gw1.dns.haynetwork.id CNAME .
@@ -15951,6 +15949,8 @@ dns.lista.my.id CNAME .
 *.dns.lista.my.id CNAME .
 dns.mikrotikrumahan.my.id CNAME .
 *.dns.mikrotikrumahan.my.id CNAME .
+netaver.my.id CNAME .
+*.netaver.my.id CNAME .
 math.netlab.my.id CNAME .
 *.math.netlab.my.id CNAME .
 doh.oco-lae.my.id CNAME .
@@ -16317,8 +16317,6 @@ fasttime.info CNAME .
 *.fasttime.info CNAME .
 fatcatcloud.info CNAME .
 *.fatcatcloud.info CNAME .
-feijicloud.info CNAME .
-*.feijicloud.info CNAME .
 flux3ni5o.info CNAME .
 *.flux3ni5o.info CNAME .
 fluxmxd18.info CNAME .
@@ -26061,6 +26059,8 @@ dns.dobre.pt CNAME .
 *.dns.dobre.pt CNAME .
 dns-public.ibakerserver.pt CNAME .
 *.dns-public.ibakerserver.pt CNAME .
+bore.pub CNAME .
+*.bore.pub CNAME .
 dns.pub CNAME .
 *.dns.pub CNAME .
 dnsguard.pub CNAME .
@@ -26921,6 +26921,8 @@ yexmorio.ru CNAME .
 *.yexmorio.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
+doh.yspv.ru CNAME .
+*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -28363,8 +28365,6 @@ worldnod.top CNAME .
 *.worldnod.top CNAME .
 x2clouda.top CNAME .
 *.x2clouda.top CNAME .
-xholgm.top CNAME .
-*.xholgm.top CNAME .
 xianyuwangluo.top CNAME .
 *.xianyuwangluo.top CNAME .
 agh.xinfeng16m.top CNAME .
@@ -30515,8 +30515,6 @@ testdomainname.xyz CNAME .
 *.testdomainname.xyz CNAME .
 testred.xyz CNAME .
 *.testred.xyz CNAME .
-themathoffun.xyz CNAME .
-*.themathoffun.xyz CNAME .
 thesleepineed.xyz CNAME .
 *.thesleepineed.xyz CNAME .
 dns.thezudrive.xyz CNAME .

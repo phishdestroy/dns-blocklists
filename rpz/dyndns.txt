@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798445460 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798514040 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's DynDNS - guards against dynamic DNS abuse!
@@ -9,8 +9,8 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Dec 2026 08:11 UTC
-; Version: 2026.1228.0811.29
+; Last modified: 29 Dec 2026 03:14 UTC
+; Version: 2026.1229.0314.14
 ; Syntax: RPZ
 ; Number of entries: 3788
 ;
@@ -3308,6 +3308,8 @@ noipdns.org CNAME .
 *.noipdns.org CNAME .
 now-dns.org CNAME .
 *.now-dns.org CNAME .
+ods.org CNAME .
+*.ods.org CNAME .
 onmypc.org CNAME .
 *.onmypc.org CNAME .
 oray.org CNAME .
@@ -3546,8 +3548,6 @@ spelar.se CNAME .
 *.spelar.se CNAME .
 suka.se CNAME .
 *.suka.se CNAME .
-ftp.sh CNAME .
-*.ftp.sh CNAME .
 wap.sh CNAME .
 *.wap.sh CNAME .
 jesus.si CNAME .
