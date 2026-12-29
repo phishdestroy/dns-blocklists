@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798531320 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798557360 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 08:02 UTC
-; Version: 2026.1229.0802.34
+; Last modified: 29 Dec 2026 15:16 UTC
+; Version: 2026.1229.1516.31
 ; Syntax: RPZ
-; Number of entries: 30760
+; Number of entries: 30750
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -1609,8 +1609,6 @@ hazepeak.cfd CNAME .
 *.hazepeak.cfd CNAME .
 interdoge.cfd CNAME .
 *.interdoge.cfd CNAME .
-nowgg.cfd CNAME .
-*.nowgg.cfd CNAME .
 shanhai.cfd CNAME .
 *.shanhai.cfd CNAME .
 sxkuailian.cfd CNAME .
@@ -4363,10 +4361,6 @@ boowuu.com CNAME .
 *.boowuu.com CNAME .
 freedih.bostoncareercounselor.com CNAME .
 *.freedih.bostoncareercounselor.com CNAME .
-sc.ienceislife.bostoncareercounselor.com CNAME .
-*.sc.ienceislife.bostoncareercounselor.com CNAME .
-mathisl.ife.bostoncareercounselor.com CNAME .
-*.mathisl.ife.bostoncareercounselor.com CNAME .
 login.bostoncareercounselor.com CNAME .
 *.login.bostoncareercounselor.com CNAME .
 school.bostoncareercounselor.com CNAME .
@@ -12941,6 +12935,8 @@ vpnunlimitedapp.com CNAME .
 *.vpnunlimitedapp.com CNAME .
 vpnuse.com CNAME .
 *.vpnuse.com CNAME .
+vpnv2ray.com CNAME .
+*.vpnv2ray.com CNAME .
 vpnv6.com CNAME .
 *.vpnv6.com CNAME .
 vpnvip.com CNAME .
@@ -15551,8 +15547,6 @@ hidevpn.help CNAME .
 *.hidevpn.help CNAME .
 hit-vpn.help CNAME .
 *.hit-vpn.help CNAME .
-hotvpn.help CNAME .
-*.hotvpn.help CNAME .
 howvpn.help CNAME .
 *.howvpn.help CNAME .
 igenuinelyneed.help CNAME .
@@ -16051,8 +16045,6 @@ dns-sgp.imo.im CNAME .
 *.dns-sgp.imo.im CNAME .
 dns-sjc.imo.im CNAME .
 *.dns-sjc.imo.im CNAME .
-kuailian.im CNAME .
-*.kuailian.im CNAME .
 nordvpn.im CNAME .
 *.nordvpn.im CNAME .
 1a.ns.ozer.im CNAME .
@@ -16365,6 +16357,8 @@ hidemyurl.info CNAME .
 *.hidemyurl.info CNAME .
 hidethe.info CNAME .
 *.hidethe.info CNAME .
+hidevpn.info CNAME .
+*.hidevpn.info CNAME .
 hidexx.info CNAME .
 *.hidexx.info CNAME .
 hidxmy.info CNAME .
@@ -17493,8 +17487,6 @@ parsazr.ir CNAME .
 *.parsazr.ir CNAME .
 persianreserve.ir CNAME .
 *.persianreserve.ir CNAME .
-1.petros-m.ir CNAME .
-*.1.petros-m.ir CNAME .
 pouyatx.ir CNAME .
 *.pouyatx.ir CNAME .
 ryanprojects.ir CNAME .
@@ -28159,8 +28151,6 @@ ktm001.top CNAME .
 *.ktm001.top CNAME .
 ktmcloud.top CNAME .
 *.ktmcloud.top CNAME .
-lesuo.top CNAME .
-*.lesuo.top CNAME .
 lilt-pupu.top CNAME .
 *.lilt-pupu.top CNAME .
 litevpn.top CNAME .

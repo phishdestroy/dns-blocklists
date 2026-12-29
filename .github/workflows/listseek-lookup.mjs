@@ -19,11 +19,14 @@
 //   SECDNS=0       switches the security DNS check off
 //   NETAPI=0       switches the NetAPI lookup off
 //   EDGE_ADS=0     switches the Microsoft Edge abusive ads list off
+//   CTI=0          switches the DNSBunker CTI list off
 //   TIME_BUDGET_S  overall time budget in seconds, keep it below the job timeout
 //   RECHECK_SWEEP=1  scheduled mode: re-checks the open allowlist requests that wait for a block or flag to go away
 //   DRY_RUN=1      prints the comment instead of posting it (DRY_OUT=<file> writes it to a file)
 
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { createHash } from "node:crypto";
 import { spawn } from "node:child_process";
 import http2 from "node:http2";
@@ -279,7 +282,8 @@ function parseIssue(issue) {
     : uniq(listField.split(/,\s*|\n+/).map((s) => s.trim().replace(/^[-*+][ \t]+(?:\[[ xX]\][ \t]+)?/, "").trim()).filter(Boolean)).slice(0, 30);
   const domains = extract(field ? field[1] : issue.title);
   if (!field && domains.length === 0) return null;
-  const category = sec.find(([h]) => /^which category/i.test(h))?.[1] ?? "";
+  // no form fields (e.g. filed as a question and labelled deny by hand): look for the category in the whole text
+  const category = sec.find(([h]) => /^which category/i.test(h))?.[1] ?? (field ? "" : `${issue.title}\n${body}`);
   return { kind, domains, reported, category };
 }
 
@@ -692,13 +696,35 @@ async function edgeAdsList() {
 }
 
 // the domain itself or one of its parent domains is on the list
-function edgeAdsHit(list, d) {
+function hostOnList(list, d) {
   const labels = d.split(".");
   for (let i = 0; i <= labels.length - 2; i++) {
     const host = labels.slice(i).join(".");
     if (list.has(host)) return { state: "hit", matched: host === d ? null : host };
   }
   return { state: "clean" };
+}
+
+// DNSBunker CTI: a verified list of active malicious domains. A hit is shown as a hint only and sets
+// no label. On allowlist requests it links to the list's issue tracker.
+// There is no lookup API, so the whole file is loaded. The scheduled run downloads it once (CTI_FILE).
+const CTI = process.env.CTI !== "0";
+const CTI_URL = "https://raw.githubusercontent.com/DNSBunker/CTI/refs/heads/main/domains.txt";
+const CTI_REPORT = "https://github.com/DNSBunker/CTI/issues";
+const CTI_MIN = 1000; // fewer entries than this means the download is broken
+
+async function ctiText() {
+  if (process.env.CTI_FILE) return readFile(process.env.CTI_FILE, "utf8");
+  const res = await fetch(CTI_URL, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(Math.max(5000, Math.min(60000, left() - RESERVE))) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.text();
+}
+
+async function ctiList() {
+  // the file starts with "#" comment lines, everything else is one domain per line
+  const hosts = (await ctiText()).split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#")).map(hostName).filter((h) => h.includes("."));
+  if (hosts.length < CTI_MIN) throw new Error(`only ${hosts.length} entries in the file`);
+  return new Set(hosts);
 }
 
 const vtTimes = [];
@@ -742,8 +768,9 @@ async function threatIntel(domains, kind) {
   const useNetapi = NETAPI;
   const wantEdge = EDGE_ADS && kind === "allow";
   let useEdge = false;
+  let useCti = false;
   const names = secHosts(domains).slice(0, SEC_MAX);
-  if ((!useAbuse && !useVt && !useNetapi && !wantEdge) || names.length === 0) return null;
+  if ((!useAbuse && !useVt && !useNetapi && !wantEdge && !CTI) || names.length === 0) return null;
   const rows = names.map((domain) => ({ domain, ascii: domainToASCII(domain) || domain }));
   const safe = (p) => p.catch((e) => {
     warn(`threat intel lookup failed: ${e.message}`);
@@ -780,14 +807,22 @@ async function threatIntel(domains, kind) {
       const list = await edgeAdsList().catch((e) => warn(`Edge abusive ads list not available, check skipped: ${e.message}`) ?? null);
       if (!list) return;
       useEdge = true;
-      for (const r of rows) r.edge = edgeAdsHit(list, r.ascii);
+      for (const r of rows) r.edge = hostOnList(list, r.ascii);
+    })());
+  }
+  if (CTI) {
+    jobs.push((async () => {
+      const list = await ctiList().catch((e) => warn(`DNSBunker CTI list not available, check skipped: ${e.message}`) ?? null);
+      if (!list) return;
+      useCti = true;
+      for (const r of rows) r.cti = hostOnList(list, r.ascii);
     })());
   }
   await Promise.all(jobs);
-  return { rows, useAbuse, useVt, useNetapi, useEdge, vtLimited: rows.length > VT_MAX, netapiLimited: rows.length > NETAPI_MAX };
+  return { rows, useAbuse, useVt, useNetapi, useEdge, useCti, vtLimited: rows.length > VT_MAX, netapiLimited: rows.length > NETAPI_MAX };
 }
 
-function intelCells(r, intel) {
+function intelCells(r, intel, kind) {
   const cells = [];
   if (intel.useVt) {
     const v = r?.vt;
@@ -816,6 +851,11 @@ function intelCells(r, intel) {
     else if (n.state === "hit") cells.push(`[⛔ ${n.type || "listed"}${n.matched ? ` via ${n.matched}` : ""}](${n.link})`);
     else if (n.state === "past") cells.push(`[⚠️ earlier](${n.link})`);
     else cells.push(n.state === "clean" ? "✅" : "❔");
+  }
+  if (intel.useCti) {
+    const c = r?.cti;
+    const text = `⚠️ listed${c?.matched ? ` via ${c.matched}` : ""}`;
+    cells.push(c?.state !== "hit" ? "✅" : kind === "allow" ? `[${text}](${CTI_REPORT})` : text);
   }
   if (intel.useEdge) {
     const e = r?.edge;
@@ -863,7 +903,7 @@ function secLinks(domain, f, kind = "allow") {
 }
 
 // One line per domain: what blocks or flags it, what needs a look, what is clean, what didn't answer.
-function repLine(d, n, sec, intel) {
+function repLine(d, n, sec, intel, kind) {
   const s = sec?.rows.find((x) => x.domain === d);
   const i = intel?.rows.find((x) => x.domain === d);
   const hit = [];
@@ -907,6 +947,12 @@ function repLine(d, n, sec, intel) {
     else if (x?.state === "clean") clean.push("NetAPI");
     else if (x || n < NETAPI_MAX) open.push("NetAPI");
   }
+  if (intel?.useCti) {
+    const c = i?.cti;
+    // allowlist requests link to the list's issue tracker
+    if (c?.state === "hit") note.push(`${kind === "allow" ? `[DNSBunker CTI list](${CTI_REPORT})` : "DNSBunker CTI list"}${c.matched ? ` (via ${c.matched})` : ""}`);
+    else clean.push("DNSBunker CTI");
+  }
   if (intel?.useEdge) {
     const e = i?.edge;
     if (e?.state === "hit") note.push(`Microsoft Edge abusive ads list${e.matched ? ` (via ${e.matched})` : ""}`);
@@ -929,18 +975,20 @@ function repDetails(domains, f, sec, intel, kind) {
     ...(intel?.useVt ? ["VirusTotal"] : []),
     ...(intel?.useAbuse ? ["URLhaus", "ThreatFox"] : []),
     ...(intel?.useNetapi ? ["NetAPI"] : []),
+    ...(intel?.useCti ? ["DNSBunker CTI"] : []),
     ...(intel?.useEdge ? ["Edge ads"] : []),
   ];
   const rows = domains.map((d) => {
     const s = sec?.rows.find((x) => x.domain === d);
     const dns = sec ? SEC_RESOLVERS.map((_, k) => (s ? icon[s.results[k].state] + (s.results[k].reason ? ` ${s.results[k].reason}` : "") : "⏭")) : [];
     const intelRow = intel?.rows.find((x) => x.domain === d);
-    return `| ${[code(d), ...dns, ...(intel ? intelCells(intelRow, intel) : [])].map(cell).join(" | ")} |`;
+    return `| ${[code(d), ...dns, ...(intel ? intelCells(intelRow, intel, kind) : [])].map(cell).join(" | ")} |`;
   });
   const legend = ["⛔ blocked or flagged · ✅ clean · ➖ domain does not exist or is not known · ❔ no answer · ⏭ skipped"];
   if (intel?.useVt) legend.push("VirusTotal shows malicious verdicts out of all engines");
   if (intel?.useAbuse) legend.push("URLhaus also shows Spamhaus DBL and SURBL listings for hosts it knows. ThreatFox only covers the last 6 months");
   if (intel?.useNetapi) legend.push("NetAPI ⚠️ means listed earlier, compromised domain data by NetAPI (CC BY 4.0)");
+  if (intel?.useCti) legend.push("DNSBunker CTI ⚠️ means the domain is on the DNSBunker CTI list");
   if (intel?.useEdge) legend.push("Edge ads ⚠️ means Microsoft Edge lists the site for abusive ads, that is a hint why it may be blocked and not a malware verdict");
   if (intel?.useNetapi && intel.netapiLimited) legend.push(`NetAPI checked the first ${NETAPI_MAX} domains`);
   if (sec && sec.rows.length < sec.total) legend.push(`security DNS checked ${sec.rows.length} of ${sec.total} domains`);
@@ -1022,7 +1070,7 @@ function reputation(sec, intel, kind, wildcards = false, overridden = false) {
   const summary = [
     "**Reputation**",
     "",
-    ...domains.map((d, n) => repLine(d, n, sec, intel)),
+    ...domains.map((d, n) => repLine(d, n, sec, intel, kind)),
     ...(wildcards ? ["", "<sub>Wildcards are checked as their base domain (*.example.com as example.com).</sub>"] : []),
     "",
   ];
@@ -1406,6 +1454,18 @@ async function sweep(repo) {
   const env = { ...process.env, SCHEDULED: "1" };
   delete env.RECHECK_SWEEP;
   delete env.GITHUB_EVENT_PATH;
+  // the DNSBunker CTI list is big, so it is downloaded once here and shared with every check below
+  let ctiFile = null;
+  if (CTI && !env.CTI_FILE) {
+    try {
+      ctiFile = join(tmpdir(), `dnsbunker-cti-${process.pid}.txt`);
+      await writeFile(ctiFile, await ctiText());
+      env.CTI_FILE = ctiFile;
+    } catch (e) {
+      warn(`DNSBunker CTI list not downloaded up front, each check loads it itself: ${e.message}`);
+      ctiFile = null;
+    }
+  }
   let failed = 0;
   for (const [n, issue] of todo.entries()) {
     if (Date.now() - started > SWEEP_BUDGET_S * 1000) {
@@ -1422,6 +1482,7 @@ async function sweep(repo) {
     log("::endgroup::");
     if (code !== 0) failed++;
   }
+  if (ctiFile) await rm(ctiFile, { force: true });
   if (failed) {
     console.log(`::error::${plural(failed, "re-check")} failed`);
     process.exitCode = 1;
