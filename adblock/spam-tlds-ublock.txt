@@ -9,8 +9,8 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 1 day
-! Last modified: 25 Dec 2026 22:00 UTC
-! Version: 2026.1225.2200.48
+! Last modified: 28 Dec 2026 23:14 UTC
+! Version: 2026.1228.2314.37
 ! Syntax: uBlock
 ! Number of latin TLDs: 295 - punycode TLDs: 151
 !
@@ -172,7 +172,7 @@
 ||locker^$doc
 ||lol^$doc,domain=~adsb.lol|~ags.lol|~animevietsub.lol|~browser.lol|~dankmemer.lol|~fmhy.lol|~guns.lol|~hubcloud.lol|~io.lol|~lemy.lol|~library.lol|~mainos.lol|~nexdrive.lol|~nos.lol|~noted.lol|~objection.lol|~omg.lol|~paste.lol|~proven.lol|~sibellavia.lol|~slopmop.lol|~social.lol|~status.lol|~techaro.lol|~vcloud.lol|~weblog.lol|~wpp.lol|~zagreb.lol
 ||london^$doc,domain=~football.london
-||love^$doc
+||love^$doc,domain=~drand.love
 ||ltd^$doc,domain=~digitalize.ltd|~homebrew.ltd|~picsee.ltd|~swizzin.ltd
 ||luxe^$doc
 ||makeup^$doc,domain=~bird.makeup

@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798443360 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798497960 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 28 Dec 2026 07:36 UTC
-; Version: 2026.1228.0736.11
+; Last modified: 28 Dec 2026 22:46 UTC
+; Version: 2026.1228.2246.15
 ; Syntax: RPZ
-; Number of entries: 18724
+; Number of entries: 18714
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -631,8 +631,6 @@ brochure.wp.exo.com.ar CNAME .
 *.brochure.wp.exo.com.ar CNAME .
 mercedes.gob.ar CNAME .
 *.mercedes.gob.ar CNAME .
-href.ar CNAME .
-*.href.ar CNAME .
 ikhti.ar CNAME .
 *.ikhti.ar CNAME .
 istore.ar CNAME .
@@ -1185,6 +1183,8 @@ iam.builders CNAME .
 *.iam.builders CNAME .
 klikmodus.buzz CNAME .
 *.klikmodus.buzz CNAME .
+redirectthisclick.buzz CNAME .
+*.redirectthisclick.buzz CNAME .
 zap.buzz CNAME .
 *.zap.buzz CNAME .
 b.bw CNAME .
@@ -3305,8 +3305,6 @@ beepurl.com CNAME .
 *.beepurl.com CNAME .
 beeurls.com CNAME .
 *.beeurls.com CNAME .
-beingtek.com CNAME .
-*.beingtek.com CNAME .
 belinksnip.com CNAME .
 *.belinksnip.com CNAME .
 us.bestbrains.com CNAME .
@@ -6701,6 +6699,8 @@ tryaiseo.com CNAME .
 *.tryaiseo.com CNAME .
 trybitly.com CNAME .
 *.trybitly.com CNAME .
+tryedesign.com CNAME .
+*.tryedesign.com CNAME .
 trymongodb.com CNAME .
 *.trymongodb.com CNAME .
 trynggi.com CNAME .
@@ -7705,6 +7705,8 @@ u6e.de CNAME .
 *.u6e.de CNAME .
 ukoeln.de CNAME .
 *.ukoeln.de CNAME .
+underswo.de CNAME .
+*.underswo.de CNAME .
 go.unibw.de CNAME .
 *.go.unibw.de CNAME .
 urls-short.de CNAME .
@@ -8191,8 +8193,6 @@ takenlink.eu CNAME .
 *.takenlink.eu CNAME .
 s.thacdev.eu CNAME .
 *.s.thacdev.eu CNAME .
-url4.eu CNAME .
-*.url4.eu CNAME .
 url5.eu CNAME .
 *.url5.eu CNAME .
 urlify.eu CNAME .
@@ -10003,8 +10003,6 @@ superbl.ink CNAME .
 *.superbl.ink CNAME .
 tapme.ink CNAME .
 *.tapme.ink CNAME .
-teratai888.ink CNAME .
-*.teratai888.ink CNAME .
 thinl.ink CNAME .
 *.thinl.ink CNAME .
 timxxx.ink CNAME .
@@ -10575,8 +10573,6 @@ tinyfy.io CNAME .
 *.tinyfy.io CNAME .
 tinyl.io CNAME .
 *.tinyl.io CNAME .
-tinyurll.io CNAME .
-*.tinyurll.io CNAME .
 tinyurls.io CNAME .
 *.tinyurls.io CNAME .
 tinyvid.io CNAME .
@@ -11951,8 +11947,6 @@ idch.link CNAME .
 *.idch.link CNAME .
 idr108.link CNAME .
 *.idr108.link CNAME .
-imlcc.link CNAME .
-*.imlcc.link CNAME .
 inicio.link CNAME .
 *.inicio.link CNAME .
 inshort.link CNAME .
@@ -14253,8 +14247,6 @@ ezymanage.net CNAME .
 *.ezymanage.net CNAME .
 ezyurl.net CNAME .
 *.ezyurl.net CNAME .
-fastjpeg.net CNAME .
-*.fastjpeg.net CNAME .
 fgurl.net CNAME .
 *.fgurl.net CNAME .
 firsturl.net CNAME .
@@ -15139,6 +15131,8 @@ s.apc.org CNAME .
 *.s.apc.org CNAME .
 apertibumn.org CNAME .
 *.apertibumn.org CNAME .
+apiguinee.org CNAME .
+*.apiguinee.org CNAME .
 archla.org CNAME .
 *.archla.org CNAME .
 ardance.org CNAME .
@@ -15159,6 +15153,8 @@ ce-ism.org CNAME .
 *.ce-ism.org CNAME .
 go.cemd.org CNAME .
 *.go.cemd.org CNAME .
+link.chanrobotics.org CNAME .
+*.link.chanrobotics.org CNAME .
 go.circex.org CNAME .
 *.go.circex.org CNAME .
 convertcase.org CNAME .
@@ -15597,8 +15593,6 @@ pens.pe CNAME .
 *.pens.pe CNAME .
 sho.pe CNAME .
 *.sho.pe CNAME .
-short.pe CNAME .
-*.short.pe CNAME .
 shrink.pe CNAME .
 *.shrink.pe CNAME .
 sy.pe CNAME .
@@ -16581,8 +16575,6 @@ abbr.site CNAME .
 *.abbr.site CNAME .
 abdn.site CNAME .
 *.abdn.site CNAME .
-adslinks.site CNAME .
-*.adslinks.site CNAME .
 alturl.site CNAME .
 *.alturl.site CNAME .
 bitlee.site CNAME .
@@ -16949,6 +16941,8 @@ shor.td CNAME .
 *.shor.td CNAME .
 url.td CNAME .
 *.url.td CNAME .
+antinawala.team CNAME .
+*.antinawala.team CNAME .
 babel.team CNAME .
 *.babel.team CNAME .
 devo.team CNAME .
@@ -17361,8 +17355,6 @@ skye.to CNAME .
 *.skye.to CNAME .
 smr.to CNAME .
 *.smr.to CNAME .
-snapurl.to CNAME .
-*.snapurl.to CNAME .
 sowl.to CNAME .
 *.sowl.to CNAME .
 split.to CNAME .
@@ -18695,8 +18687,6 @@ url-s.xyz CNAME .
 *.url-s.xyz CNAME .
 urlfile.xyz CNAME .
 *.urlfile.xyz CNAME .
-urlshort.xyz CNAME .
-*.urlshort.xyz CNAME .
 ushort.xyz CNAME .
 *.ushort.xyz CNAME .
 wanglu.xyz CNAME .

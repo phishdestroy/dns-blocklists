@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798237200 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798490700 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Xiaomi Tracker - blocks built-in trackers from devices, apps, and OSes!
@@ -9,19 +9,29 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 25 Dec 2026 22:20 UTC
-; Version: 2026.1225.2220.07
+; Last modified: 28 Dec 2026 20:45 UTC
+; Version: 2026.1228.2045.09
 ; Syntax: RPZ
-; Number of entries: 728
+; Number of entries: 746
 ;
 h4g3z1-native-xiaomi.web.app CNAME .
 *.h4g3z1-native-xiaomi.web.app CNAME .
+kaikai-now.eu.cosmose.co CNAME .
+*.kaikai-now.eu.cosmose.co CNAME .
+kaikai-now.sg.cosmose.co CNAME .
+*.kaikai-now.sg.cosmose.co CNAME .
+api-partners.kindred.co CNAME .
+*.api-partners.kindred.co CNAME .
 traffic-media.co CNAME .
 *.traffic-media.co CNAME .
+stream.feedcoopapi.com CNAME .
+*.stream.feedcoopapi.com CNAME .
 mistat.xiaomi.com.download.ks-cdn.com CNAME .
 *.mistat.xiaomi.com.download.ks-cdn.com CNAME .
 kuyun.com CNAME .
 *.kuyun.com CNAME .
+log.lscreenc.com CNAME .
+*.log.lscreenc.com CNAME .
 ad.xiaomi.com.mgslb.com CNAME .
 *.ad.xiaomi.com.mgslb.com CNAME .
 ad.intl.xiaomi.com.mgslb.com CNAME .
@@ -168,6 +178,14 @@ inf.miui.com CNAME .
 *.inf.miui.com CNAME .
 api.accelerator.intl.miui.com CNAME .
 *.api.accelerator.intl.miui.com CNAME .
+ams-howl.api.intl.miui.com CNAME .
+*.ams-howl.api.intl.miui.com CNAME .
+ind-howl.api.intl.miui.com CNAME .
+*.ind-howl.api.intl.miui.com CNAME .
+mos-howl.api.intl.miui.com CNAME .
+*.mos-howl.api.intl.miui.com CNAME .
+sgp-howl.api.intl.miui.com CNAME .
+*.sgp-howl.api.intl.miui.com CNAME .
 api.aurogon.intl.miui.com CNAME .
 *.api.aurogon.intl.miui.com CNAME .
 hot.browser.intl.miui.com CNAME .
@@ -198,6 +216,8 @@ api.mintbrs.intl.miui.com CNAME .
 *.api.mintbrs.intl.miui.com CNAME .
 api.muc.intl.miui.com CNAME .
 *.api.muc.intl.miui.com CNAME .
+api.newsfeed.intl.miui.com CNAME .
+*.api.newsfeed.intl.miui.com CNAME .
 adv.sec.intl.miui.com CNAME .
 *.adv.sec.intl.miui.com CNAME .
 authbe.sec.intl.miui.com CNAME .
@@ -228,10 +248,6 @@ mqs-log.miui.com CNAME .
 *.mqs-log.miui.com CNAME .
 privacy.miui.com CNAME .
 *.privacy.miui.com CNAME .
-miui-l7-data-other.pt.miui.com CNAME .
-*.miui-l7-data-other.pt.miui.com CNAME .
-miui-l7-data-other-c3.pt.miui.com CNAME .
-*.miui-l7-data-other-c3.pt.miui.com CNAME .
 rus.miui.com CNAME .
 *.rus.miui.com CNAME .
 search.miui.com CNAME .
@@ -660,6 +676,8 @@ sandbox.xmpush.xiaomi.com CNAME .
 *.sandbox.xmpush.xiaomi.com CNAME .
 vip-api.xmpush.xiaomi.com CNAME .
 *.vip-api.xmpush.xiaomi.com CNAME .
+events.viuing.io CNAME .
+*.events.viuing.io CNAME .
 mistat.india.xiaomi.com.edgesuite.net CNAME .
 *.mistat.india.xiaomi.com.edgesuite.net CNAME .
 ad.intl.xiaomi.com.edgesuite.net CNAME .

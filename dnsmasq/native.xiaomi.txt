@@ -5,16 +5,19 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 25 Dec 2026 22:20 UTC
-# Version: 2026.1225.2220.07
+# Last modified: 28 Dec 2026 20:45 UTC
+# Version: 2026.1228.2045.09
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 364
+# Number of entries: 373
 #
 local=/traffic-media.co.uk/
+local=/kaikai-now.eu.cosmose.co/
+local=/kaikai-now.sg.cosmose.co/
 local=/mistat.india.xiaomi.com.edgesuite.net/
 local=/ad.intl.xiaomi.com.edgesuite.net/
 local=/mistat.intl.xiaomi.com.edgesuite.net/
 local=/mistat.rus.xiaomi.com.edgesuite.net/
+local=/stream.feedcoopapi.com/
 local=/auth.api.gitv.tv/
 local=/pb.bi.gitv.tv/
 local=/appstore.ptmi.gitv.tv/
@@ -33,11 +36,13 @@ local=/puma-api.ptqy.gitv.tv/
 local=/sdk.ptqy.gitv.tv/
 local=/si.ptqy.gitv.tv/
 local=/static.ptqy.gitv.tv/
+local=/api-partners.kindred.co/
 local=/mistat.xiaomi.com.download.ks-cdn.com/
 local=/mistat.india.xiaomi.com.ksyna.net/
 local=/ad.intl.xiaomi.com.ksyna.net/
 local=/mistat.intl.xiaomi.com.ksyna.net/
 local=/mistat.rus.xiaomi.com.ksyna.net/
+local=/log.lscreenc.com/
 local=/ad.intl.xiaomi.com.mgslb.com/
 local=/ad.xiaomi.com.mgslb.com/
 local=/mistat.xiaomi.com.mgslb.com/
@@ -102,6 +107,10 @@ local=/api.comm.miui.com/
 local=/tracking.eu.miui.com/
 local=/cdn1.static.home.miui.com/
 local=/api.accelerator.intl.miui.com/
+local=/ams-howl.api.intl.miui.com/
+local=/ind-howl.api.intl.miui.com/
+local=/mos-howl.api.intl.miui.com/
+local=/sgp-howl.api.intl.miui.com/
 local=/api.aurogon.intl.miui.com/
 local=/hot.browser.intl.miui.com/
 local=/r.browser.intl.miui.com/
@@ -116,6 +125,7 @@ local=/m.beehive.in.intl.miui.com/
 local=/api.launcher.intl.miui.com/
 local=/api.mintbrs.intl.miui.com/
 local=/api.muc.intl.miui.com/
+local=/api.newsfeed.intl.miui.com/
 local=/protect.dev.sec.intl.miui.com/
 local=/adv.sec.intl.miui.com/
 local=/authbe.sec.intl.miui.com/
@@ -129,8 +139,6 @@ local=/api.sms.intl.miui.com/
 local=/api-rec.stellar.intl.miui.com/
 local=/gtglobal.intl.miui.com/
 local=/tracking.intl.miui.com/
-local=/miui-l7-data-other.pt.miui.com/
-local=/miui-l7-data-other-c3.pt.miui.com/
 local=/adv.l7.34.sec.miui.com/
 local=/nginx.34.sec.miui.com/
 local=/cse.avlyun.sec.miui.com/
@@ -185,6 +193,7 @@ local=/search.miui.com/
 local=/stat.miui.com/
 local=/testit.miui.com/
 local=/tracking.miui.com/
+local=/events.viuing.io/
 local=/h4g3z1-native-xiaomi.web.app/
 local=/api.ads.xiaomi.com/
 local=/monitor.pt.ai.xiaomi.com/
