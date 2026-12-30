@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798617780 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798644000 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 08:03 UTC
-; Version: 2026.1230.0803.50
+; Last modified: 30 Dec 2026 15:20 UTC
+; Version: 2026.1230.1520.04
 ; Syntax: RPZ
-; Number of entries: 7128
+; Number of entries: 7124
 ;
 adblock.mask.ad CNAME .
 *.adblock.mask.ad CNAME .
@@ -545,8 +545,6 @@ dns.tuna.tsinghua.edu.cn CNAME .
 *.dns.tuna.tsinghua.edu.cn CNAME .
 dns.foximao.cn CNAME .
 *.dns.foximao.cn CNAME .
-dns.hshoe.cn CNAME .
-*.dns.hshoe.cn CNAME .
 doh.hugang8.cn CNAME .
 *.doh.hugang8.cn CNAME .
 dns.hujiayucc.cn CNAME .
@@ -1075,8 +1073,6 @@ dns.easyhns.com CNAME .
 *.dns.easyhns.com CNAME .
 dns.edc-pws.com CNAME .
 *.dns.edc-pws.com CNAME .
-dns.edgeburnmedia.com CNAME .
-*.dns.edgeburnmedia.com CNAME .
 dns.efficientdocuments.com CNAME .
 *.dns.efficientdocuments.com CNAME .
 dns.ekinao.com CNAME .
