@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798514040 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798617780 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's DynDNS - guards against dynamic DNS abuse!
@@ -9,8 +9,8 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 03:14 UTC
-; Version: 2026.1229.0314.14
+; Last modified: 30 Dec 2026 08:03 UTC
+; Version: 2026.1230.0803.45
 ; Syntax: RPZ
 ; Number of entries: 3788
 ;
@@ -1946,6 +1946,8 @@ root64.de CNAME .
 *.root64.de CNAME .
 route64.de CNAME .
 *.route64.de CNAME .
+schrottspiele.de CNAME .
+*.schrottspiele.de CNAME .
 spdns.de CNAME .
 *.spdns.de CNAME .
 spdyn.de CNAME .
@@ -2382,8 +2384,6 @@ oray.me CNAME .
 *.oray.me CNAME .
 remoteaccess.me CNAME .
 *.remoteaccess.me CNAME .
-serveto.me CNAME .
-*.serveto.me CNAME .
 skipurl.me CNAME .
 *.skipurl.me CNAME .
 soundcast.me CNAME .

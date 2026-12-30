@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798598640 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798615980 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Fake - blocks scams, traps, and fake sites!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 02:44 UTC
-; Version: 2026.1230.0244.51
+; Last modified: 30 Dec 2026 07:33 UTC
+; Version: 2026.1230.0733.26
 ; Syntax: RPZ
-; Number of entries: 19374
+; Number of entries: 19372
 ;
 ledger.com.ag CNAME .
 *.ledger.com.ag CNAME .
@@ -504,8 +504,6 @@ solarbundesliga.at CNAME .
 *.solarbundesliga.at CNAME .
 solarcheck.at CNAME .
 *.solarcheck.at CNAME .
-solovair.at CNAME .
-*.solovair.at CNAME .
 solovairwien.at CNAME .
 *.solovairwien.at CNAME .
 sonnenheld.at CNAME .
@@ -4188,8 +4186,6 @@ gamespoolsgel.com CNAME .
 *.gamespoolsgel.com CNAME .
 gamestopde.com CNAME .
 *.gamestopde.com CNAME .
-gamestopland.com CNAME .
-*.gamestopland.com CNAME .
 gamifo.com CNAME .
 *.gamifo.com CNAME .
 gaming-experte-de.com CNAME .
@@ -4584,6 +4580,8 @@ good-whiskey.com CNAME .
 *.good-whiskey.com CNAME .
 goodensolarenergylimited.com CNAME .
 *.goodensolarenergylimited.com CNAME .
+goodersatzteileshop.com CNAME .
+*.goodersatzteileshop.com CNAME .
 goodideatrade.com CNAME .
 *.goodideatrade.com CNAME .
 goodpriceclothes.com CNAME .
@@ -9832,6 +9830,8 @@ trustmedz.com CNAME .
 *.trustmedz.com CNAME .
 trustonlinepharmacy.com CNAME .
 *.trustonlinepharmacy.com CNAME .
+trustpharmsonline.com CNAME .
+*.trustpharmsonline.com CNAME .
 trustss.com CNAME .
 *.trustss.com CNAME .
 trustydealmarket.com CNAME .
@@ -17898,8 +17898,6 @@ ctbike.pl CNAME .
 *.ctbike.pl CNAME .
 max-apteka.pl CNAME .
 *.max-apteka.pl CNAME .
-premiumholzhandel.pl CNAME .
-*.premiumholzhandel.pl CNAME .
 stammholzhandel.pl CNAME .
 *.stammholzhandel.pl CNAME .
 zuljacek.pl CNAME .

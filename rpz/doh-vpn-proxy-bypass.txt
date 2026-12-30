@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798600380 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798617780 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 03:13 UTC
-; Version: 2026.1230.0313.57
+; Last modified: 30 Dec 2026 08:03 UTC
+; Version: 2026.1230.0803.59
 ; Syntax: RPZ
-; Number of entries: 30756
+; Number of entries: 30754
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -26915,8 +26915,6 @@ yexmorio.ru CNAME .
 *.yexmorio.ru CNAME .
 ns6.ygy.ru CNAME .
 *.ns6.ygy.ru CNAME .
-doh.yspv.ru CNAME .
-*.doh.yspv.ru CNAME .
 dns.ytpom.ru CNAME .
 *.dns.ytpom.ru CNAME .
 dns2.ytpom.ru CNAME .
@@ -26985,8 +26983,6 @@ lilt-pupu.sbs CNAME .
 *.lilt-pupu.sbs CNAME .
 llvpn.sbs CNAME .
 *.llvpn.sbs CNAME .
-myatris.sbs CNAME .
-*.myatris.sbs CNAME .
 shanhai.sbs CNAME .
 *.shanhai.sbs CNAME .
 ssnet.sbs CNAME .
@@ -29543,6 +29539,8 @@ dns.354688.xyz CNAME .
 *.dns.354688.xyz CNAME .
 xjpdns.354688.xyz CNAME .
 *.xjpdns.354688.xyz CNAME .
+3dcosas.xyz CNAME .
+*.3dcosas.xyz CNAME .
 40920604.xyz CNAME .
 *.40920604.xyz CNAME .
 432321.xyz CNAME .
