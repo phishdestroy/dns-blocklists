@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798586100 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798600380 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 23:15 UTC
-; Version: 2026.1229.2315.19
+; Last modified: 30 Dec 2026 03:13 UTC
+; Version: 2026.1230.0313.57
 ; Syntax: RPZ
-; Number of entries: 30754
+; Number of entries: 30756
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -4359,8 +4359,6 @@ boostqz.com CNAME .
 *.boostqz.com CNAME .
 boowuu.com CNAME .
 *.boowuu.com CNAME .
-school.bostoncareercounselor.com CNAME .
-*.school.bostoncareercounselor.com CNAME .
 studystuff.bostoncareercounselor.com CNAME .
 *.studystuff.bostoncareercounselor.com CNAME .
 botclassic.com CNAME .
@@ -8963,6 +8961,8 @@ kuailianfast.com CNAME .
 *.kuailianfast.com CNAME .
 kuailiangf.com CNAME .
 *.kuailiangf.com CNAME .
+kuailianivpn.com CNAME .
+*.kuailianivpn.com CNAME .
 kuailianjiasu.com CNAME .
 *.kuailianjiasu.com CNAME .
 kuailianlets.com CNAME .
@@ -15521,8 +15521,6 @@ bulletvpn.help CNAME .
 *.bulletvpn.help CNAME .
 byebyedpivpn.help CNAME .
 *.byebyedpivpn.help CNAME .
-byevpn.help CNAME .
-*.byevpn.help CNAME .
 chromeclass.help CNAME .
 *.chromeclass.help CNAME .
 dpivpn.help CNAME .
@@ -19051,6 +19049,8 @@ acexuanfeng.net CNAME .
 *.acexuanfeng.net CNAME .
 aceyunfan.net CNAME .
 *.aceyunfan.net CNAME .
+dns1.adblox.net CNAME .
+*.dns1.adblox.net CNAME .
 adfilter.net CNAME .
 *.adfilter.net CNAME .
 affiliatescn.net CNAME .
@@ -30289,6 +30289,8 @@ offshoreview.xyz CNAME .
 *.offshoreview.xyz CNAME .
 ogonvpn.xyz CNAME .
 *.ogonvpn.xyz CNAME .
+ondevicevpn.xyz CNAME .
+*.ondevicevpn.xyz CNAME .
 orinexa.xyz CNAME .
 *.orinexa.xyz CNAME .
 pandaexpert.xyz CNAME .

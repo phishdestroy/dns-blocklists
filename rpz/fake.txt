@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798584240 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798598640 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Fake - blocks scams, traps, and fake sites!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 22:44 UTC
-; Version: 2026.1229.2244.57
+; Last modified: 30 Dec 2026 02:44 UTC
+; Version: 2026.1230.0244.51
 ; Syntax: RPZ
-; Number of entries: 19382
+; Number of entries: 19374
 ;
 ledger.com.ag CNAME .
 *.ledger.com.ag CNAME .
@@ -228,8 +228,6 @@ effiziente-taubenabwehr.at CNAME .
 *.effiziente-taubenabwehr.at CNAME .
 elektriker-hilfe.at CNAME .
 *.elektriker-hilfe.at CNAME .
-elektriker-koc.at CNAME .
-*.elektriker-koc.at CNAME .
 energieausweis-fuer-verkauf.at CNAME .
 *.energieausweis-fuer-verkauf.at CNAME .
 enginflux.at CNAME .
@@ -6684,8 +6682,6 @@ moebelquelle.com CNAME .
 *.moebelquelle.com CNAME .
 moebelstil.com CNAME .
 *.moebelstil.com CNAME .
-moebelundgarten.com CNAME .
-*.moebelundgarten.com CNAME .
 moebelundzubehoer.com CNAME .
 *.moebelundzubehoer.com CNAME .
 moebelzone.com CNAME .
@@ -8092,8 +8088,6 @@ rabattfahrradneu.com CNAME .
 *.rabattfahrradneu.com CNAME .
 rabattwerkzeuge.com CNAME .
 *.rabattwerkzeuge.com CNAME .
-rabattzelte.com CNAME .
-*.rabattzelte.com CNAME .
 rabbce.com CNAME .
 *.rabbce.com CNAME .
 rabbeatsvapes.com CNAME .
@@ -8656,8 +8650,6 @@ seveninter.com CNAME .
 *.seveninter.com CNAME .
 sgaonkd.com CNAME .
 *.sgaonkd.com CNAME .
-sgelectrics24.com CNAME .
-*.sgelectrics24.com CNAME .
 sgtruffe.com CNAME .
 *.sgtruffe.com CNAME .
 shaarks.com CNAME .
@@ -11130,8 +11122,6 @@ autoteileanton.de CNAME .
 *.autoteileanton.de CNAME .
 autoteilefachmarkt.de CNAME .
 *.autoteilefachmarkt.de CNAME .
-autoteilepilotpluss.de CNAME .
-*.autoteilepilotpluss.de CNAME .
 autry-deutschland.de CNAME .
 *.autry-deutschland.de CNAME .
 autrysale.de CNAME .
@@ -17530,6 +17520,8 @@ tradecapital.net CNAME .
 *.tradecapital.net CNAME .
 trend-shop.net CNAME .
 *.trend-shop.net CNAME .
+trybal.net CNAME .
+*.trybal.net CNAME .
 ts23.net CNAME .
 *.ts23.net CNAME .
 idjebhi.r.tsp1-brevo.net CNAME .
