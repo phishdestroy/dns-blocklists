@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798599300 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798657140 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Badware Hoster - guards against malicious hosting services!
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 02:55 UTC
-; Version: 2026.1230.0255.58
+; Last modified: 30 Dec 2026 18:59 UTC
+; Version: 2026.1230.1859.50
 ; Syntax: RPZ
-; Number of entries: 2748
+; Number of entries: 2746
 ;
 come.ac CNAME .
 *.come.ac CNAME .
@@ -546,8 +546,6 @@ drivehq.com CNAME .
 *.drivehq.com CNAME .
 e-docssig.com CNAME .
 *.e-docssig.com CNAME .
-easyfreehosting.com CNAME .
-*.easyfreehosting.com CNAME .
 eb2a.com CNAME .
 *.eb2a.com CNAME .
 ecardalert.com CNAME .

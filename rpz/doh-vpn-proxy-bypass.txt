@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798644000 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798672440 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 15:20 UTC
-; Version: 2026.1230.1520.14
+; Last modified: 30 Dec 2026 23:14 UTC
+; Version: 2026.1230.2314.29
 ; Syntax: RPZ
-; Number of entries: 30842
+; Number of entries: 30838
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -1741,8 +1741,6 @@ guanwang.click CNAME .
 *.guanwang.click CNAME .
 hirovpn.click CNAME .
 *.hirovpn.click CNAME .
-homeworkhelp.click CNAME .
-*.homeworkhelp.click CNAME .
 purchase-some.hotglue.click CNAME .
 *.purchase-some.hotglue.click CNAME .
 dns2.iranet.click CNAME .
@@ -2751,8 +2749,6 @@ dns.73zls.com CNAME .
 *.7j81w6om.com CNAME .
 7vpn.com CNAME .
 *.7vpn.com CNAME .
-800vpns.com CNAME .
-*.800vpns.com CNAME .
 81i5s2ct.com CNAME .
 *.81i5s2ct.com CNAME .
 82e9c19bff95aa1cacf70dda2c7d1a09e3236717.com CNAME .
@@ -6551,8 +6547,6 @@ fastlvbei.com CNAME .
 *.fastlvbei.com CNAME .
 fastlvhu.com CNAME .
 *.fastlvhu.com CNAME .
-ohttp-relay-android-dev-verification.google.fastly-edge.com CNAME .
-*.ohttp-relay-android-dev-verification.google.fastly-edge.com CNAME .
 waterfox-ohttp-relay.fastly-edge.com CNAME .
 *.waterfox-ohttp-relay.fastly-edge.com CNAME .
 fastmainland.com CNAME .
@@ -7107,6 +7101,8 @@ getoutunblock.com CNAME .
 *.getoutunblock.com CNAME .
 getproxylist.com CNAME .
 *.getproxylist.com CNAME .
+getriseupvpn.com CNAME .
+*.getriseupvpn.com CNAME .
 getssid.com CNAME .
 *.getssid.com CNAME .
 gettwifi.com CNAME .
