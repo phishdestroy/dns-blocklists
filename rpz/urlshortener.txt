@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798555680 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798616040 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,8 +8,8 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 29 Dec 2026 14:48 UTC
-; Version: 2026.1229.1448.06
+; Last modified: 30 Dec 2026 07:34 UTC
+; Version: 2026.1230.0734.51
 ; Syntax: RPZ
 ; Number of entries: 18698
 ;
@@ -3631,8 +3631,6 @@ clixtrac.com CNAME .
 *.clixtrac.com CNAME .
 clktrack.com CNAME .
 *.clktrack.com CNAME .
-clourls.com CNAME .
-*.clourls.com CNAME .
 coachingtree.com CNAME .
 *.coachingtree.com CNAME .
 s.coccoc.com CNAME .
@@ -4117,8 +4115,6 @@ flowcode.com CNAME .
 *.flowcode.com CNAME .
 flowhits.com CNAME .
 *.flowhits.com CNAME .
-fly4win.com CNAME .
-*.fly4win.com CNAME .
 flyurls.com CNAME .
 *.flyurls.com CNAME .
 fneezet.com CNAME .
@@ -5377,8 +5373,6 @@ nrfjui.com CNAME .
 *.nrfjui.com CNAME .
 nrrbook.com CNAME .
 *.nrrbook.com CNAME .
-ntalij.com CNAME .
-*.ntalij.com CNAME .
 ntap.com CNAME .
 *.ntap.com CNAME .
 ntynak.com CNAME .
@@ -11629,6 +11623,8 @@ mainaku.life CNAME .
 *.mainaku.life CNAME .
 myduke.life CNAME .
 *.myduke.life CNAME .
+mykiemtienutet.life CNAME .
+*.mykiemtienutet.life CNAME .
 mytbg.life CNAME .
 *.mytbg.life CNAME .
 robloxgroup.life CNAME .
@@ -13617,6 +13613,8 @@ tinysrc.me CNAME .
 *.tinysrc.me CNAME .
 tinyto.me CNAME .
 *.tinyto.me CNAME .
+tinyy.me CNAME .
+*.tinyy.me CNAME .
 tkpd.me CNAME .
 *.tkpd.me CNAME .
 tllg.me CNAME .
@@ -15119,6 +15117,8 @@ archla.org CNAME .
 *.archla.org CNAME .
 ardance.org CNAME .
 *.ardance.org CNAME .
+arwf.org CNAME .
+*.arwf.org CNAME .
 l.attac.org CNAME .
 *.l.attac.org CNAME .
 bettercov.org CNAME .
@@ -16065,6 +16065,8 @@ atres.red CNAME .
 *.atres.red CNAME .
 gacor123.red CNAME .
 *.gacor123.red CNAME .
+giv.red CNAME .
+*.giv.red CNAME .
 ndlb.red CNAME .
 *.ndlb.red CNAME .
 a.trp.red CNAME .
@@ -17589,8 +17591,6 @@ mdpl.tr CNAME .
 *.mdpl.tr CNAME .
 mylinks.tr CNAME .
 *.mylinks.tr CNAME .
-ntbk.tr CNAME .
-*.ntbk.tr CNAME .
 qrcod.tr CNAME .
 *.qrcod.tr CNAME .
 relay.tr CNAME .

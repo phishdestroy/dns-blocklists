@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 29 Dec 2026 15:16 UTC
-# Version: 2026.1229.1516.31
+# Last modified: 30 Dec 2026 08:03 UTC
+# Version: 2026.1230.0803.59
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 15375
+# Number of entries: 15377
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -285,6 +285,7 @@ local=/dns.acezy.top/
 local=/adg.acrobyte.org/
 local=/adguard.acrobyte.org/
 local=/vpn-android.adbl0ck.com/
+local=/dns1.adblox.net/
 local=/dns.adfreedns.org/
 local=/dns.adguard.com/
 local=/dns-family.adguard.com/
@@ -715,9 +716,6 @@ local=/dns2.bortus.io/
 local=/dns4.bortus.io/
 local=/doh.bortzmeyer.fr/
 local=/cloudns.bosco.ovh/
-local=/freedih.bostoncareercounselor.com/
-local=/login.bostoncareercounselor.com/
-local=/school.bostoncareercounselor.com/
 local=/studystuff.bostoncareercounselor.com/
 local=/pakupaku.bounceme.net/
 local=/lenz.bouncers4rent.com/
@@ -5872,7 +5870,6 @@ local=/dns.youni.win/
 local=/v22013121930515853.yourvserver.net/
 local=/fei.youtop.top/
 local=/dus.ysbs.uk/
-local=/doh.yspv.ru/
 local=/op.yt47v.cfd/
 local=/dns.ytpom.ru/
 local=/dns2.ytpom.ru/
@@ -6089,6 +6086,7 @@ local=/37348c5b946467daf024dd617616d6ed968023b3.com/
 local=/3aa22b13965a8588910d26b8f12d6cf1dc10f0c3.com/
 local=/3b5216f351080d69e9421f5b80e2260294e2f87f.com/
 local=/3d7a187615fbbf3385d3a18a71d2bcc1.top/
+local=/3dcosas.xyz/
 local=/3dns.eu/
 local=/3dphototwitch.com/
 local=/3e3c.org/
@@ -7428,7 +7426,6 @@ local=/bxvpn1.top/
 local=/bxvpn2.top/
 local=/bxvpn5.top/
 local=/byebyedpivpn.help/
-local=/byevpn.help/
 local=/byewall.com/
 local=/bypassable.com/
 local=/bypassed.wtf/
@@ -10819,6 +10816,7 @@ local=/kuailianalwaysonline.com/
 local=/kuailianfast.com/
 local=/kuailiangf.com/
 local=/kuailiangw.cyou/
+local=/kuailianivpn.com/
 local=/kuailianjiasu.com/
 local=/kuailianlets.com/
 local=/kuailianletsvpn.com/
@@ -10925,6 +10923,7 @@ local=/le-vpn.com/
 local=/leafbasin.com/
 local=/leap.se/
 local=/learn-math.space/
+local=/learnatschool.study/
 local=/learnbiologyquiz.win/
 local=/learnbla.org/
 local=/learnbridge.institute/
@@ -11495,7 +11494,6 @@ local=/my-safe-net.com/
 local=/my1337jog.run/
 local=/my52.my/
 local=/myadg.ru/
-local=/myatris.sbs/
 local=/myau-vpn.online/
 local=/mycheapfqvpnlist.com/
 local=/mycheapladderlist.com/
@@ -11931,6 +11929,7 @@ local=/omorkovka.ru/
 local=/omqpguha.com/
 local=/onards.am/
 local=/onconnect.info/
+local=/ondevicevpn.xyz/
 local=/onecat.cloud/
 local=/onecat01-ltya8xek.top/
 local=/onecat02-03lkvnye.top/
@@ -12127,6 +12126,7 @@ local=/peekvpn.online/
 local=/peer2profit.global/
 local=/peer2profit.in/
 local=/peets.pro/
+local=/peiqiangw.com/
 local=/peiqianjc.com/
 local=/pendrawer.com/
 local=/penrepair.us/
@@ -12526,6 +12526,7 @@ local=/proxypy.org/
 local=/proxyrack.com/
 local=/proxyrepublic.com/
 local=/proxyrise.com/
+local=/proxyrooms.com/
 local=/proxyroxy.net/
 local=/proxys.io/
 local=/proxysan.info/
@@ -14461,6 +14462,7 @@ local=/vpni.lol/
 local=/vpnid.lol/
 local=/vpnifyapp.com/
 local=/vpnifyultra.xyz/
+local=/vpnimus.com/
 local=/vpnincloud.com/
 local=/vpnindex.net/
 local=/vpnindia.help/

@@ -6,10 +6,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 29 Dec 2026 15:16 UTC
-# Version: 2026.1229.1516.21
+# Last modified: 30 Dec 2026 08:03 UTC
+# Version: 2026.1230.0803.50
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 3566
+# Number of entries: 3564
 #
 local=/ss.0001.xyz/
 local=/ns.00dani.me/
@@ -171,6 +171,7 @@ local=/vir.accesscam.org/
 local=/dns.acezy.top/
 local=/adg.acrobyte.org/
 local=/adguard.acrobyte.org/
+local=/dns1.adblox.net/
 local=/adl.adfilter.net/
 local=/per.adfilter.net/
 local=/syd.adfilter.net/
@@ -864,7 +865,6 @@ local=/hkg02.dnscry.pt/
 local=/hkg03.dnscry.pt/
 local=/huv01.dnscry.pt/
 local=/iah01.dnscry.pt/
-local=/iev01.dnscry.pt/
 local=/iev02.dnscry.pt/
 local=/ind01.dnscry.pt/
 local=/isb01.dnscry.pt/
@@ -901,7 +901,6 @@ local=/ord01.dnscry.pt/
 local=/ott01.dnscry.pt/
 local=/par01.dnscry.pt/
 local=/pdx01.dnscry.pt/
-local=/ped01.dnscry.pt/
 local=/phx01.dnscry.pt/
 local=/prg01.dnscry.pt/
 local=/rdd01.dnscry.pt/
@@ -3029,7 +3028,6 @@ local=/adguard.youler.com/
 local=/dns.youni.win/
 local=/fei.youtop.top/
 local=/dus.ysbs.uk/
-local=/doh.yspv.ru/
 local=/dns.ytpom.ru/
 local=/dns2.ytpom.ru/
 local=/dns.yu.dev/
@@ -3095,6 +3093,7 @@ local=/20010114.xyz/
 local=/220913.xyz/
 local=/233py.com/
 local=/315201.xyz/
+local=/3dcosas.xyz/
 local=/3dns.eu/
 local=/3jjxxl.tech/
 local=/51576162.ru/
@@ -3396,7 +3395,6 @@ local=/msr177.com/
 local=/msudom.com/
 local=/muxyuji.ru/
 local=/myadg.ru/
-local=/myatris.sbs/
 local=/mydevpn.eu/
 local=/mysolod.xyz/
 local=/myv2ray.cn/
