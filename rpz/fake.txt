@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798615980 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798641900 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Fake - blocks scams, traps, and fake sites!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 07:33 UTC
-; Version: 2026.1230.0733.26
+; Last modified: 30 Dec 2026 14:45 UTC
+; Version: 2026.1230.1445.42
 ; Syntax: RPZ
-; Number of entries: 19372
+; Number of entries: 19354
 ;
 ledger.com.ag CNAME .
 *.ledger.com.ag CNAME .
@@ -122,8 +122,6 @@ brandsoutlet.at CNAME .
 *.brandsoutlet.at CNAME .
 brenn-holzinger.at CNAME .
 *.brenn-holzinger.at CNAME .
-brennholz-world.at CNAME .
-*.brennholz-world.at CNAME .
 brennholzvidos.at CNAME .
 *.brennholzvidos.at CNAME .
 bs2best.at CNAME .
@@ -3914,6 +3912,8 @@ fin-tradix.com CNAME .
 *.fin-tradix.com CNAME .
 fr.finaguide.com CNAME .
 *.fr.finaguide.com CNAME .
+finalatransports.com CNAME .
+*.finalatransports.com CNAME .
 finance-futur.com CNAME .
 *.finance-futur.com CNAME .
 financial-broker.com CNAME .
@@ -5700,8 +5700,6 @@ kicksdunk.com CNAME .
 *.kicksdunk.com CNAME .
 kidebro.com CNAME .
 *.kidebro.com CNAME .
-kilowen.com CNAME .
-*.kilowen.com CNAME .
 kindergarten-supplies.com CNAME .
 *.kindergarten-supplies.com CNAME .
 kindrucksackgarten.com CNAME .
@@ -6280,8 +6278,6 @@ magicfreecom.com CNAME .
 *.magicfreecom.com CNAME .
 magiluxe-store.com CNAME .
 *.magiluxe-store.com CNAME .
-magiskzip.com CNAME .
-*.magiskzip.com CNAME .
 mahershop24.com CNAME .
 *.mahershop24.com CNAME .
 mahertech24.com CNAME .
@@ -8460,8 +8456,6 @@ saleemrizwan.com CNAME .
 *.saleemrizwan.com CNAME .
 salehasafdarglobalconsulting.com CNAME .
 *.salehasafdarglobalconsulting.com CNAME .
-salehokasports.com CNAME .
-*.salehokasports.com CNAME .
 salemeds24.com CNAME .
 *.salemeds24.com CNAME .
 saleroadvwx.com CNAME .
@@ -8778,8 +8772,6 @@ shopzogu.com CNAME .
 *.shopzogu.com CNAME .
 shreedhaonlineparts.com CNAME .
 *.shreedhaonlineparts.com CNAME .
-sideinstaller.com CNAME .
-*.sideinstaller.com CNAME .
 sidiaustria.com CNAME .
 *.sidiaustria.com CNAME .
 sigmainvestglobal.com CNAME .
@@ -9310,8 +9302,6 @@ talvurieks-official-at.com CNAME .
 *.talvurieks-official-at.com CNAME .
 tamarisdanmark.com CNAME .
 *.tamarisdanmark.com CNAME .
-tanner-shoes.com CNAME .
-*.tanner-shoes.com CNAME .
 tapetenweltde.com CNAME .
 *.tapetenweltde.com CNAME .
 tarringtonhousedea.com CNAME .
@@ -9444,8 +9434,6 @@ thefxleads.com CNAME .
 *.thefxleads.com CNAME .
 theheraldnewstoday.com CNAME .
 *.theheraldnewstoday.com CNAME .
-thehickorygolfer.com CNAME .
-*.thehickorygolfer.com CNAME .
 theindependentnewstoday.com CNAME .
 *.theindependentnewstoday.com CNAME .
 theirishtimestoday.com CNAME .
@@ -14370,6 +14358,8 @@ mixenruhren.de CNAME .
 *.mixenruhren.de CNAME .
 mixerie.de CNAME .
 *.mixerie.de CNAME .
+mizunos.de CNAME .
+*.mizunos.de CNAME .
 mml-container.de CNAME .
 *.mml-container.de CNAME .
 mngaristastore.de CNAME .
@@ -16564,8 +16554,6 @@ yangzhi.de CNAME .
 *.yangzhi.de CNAME .
 yenbeauty.de CNAME .
 *.yenbeauty.de CNAME .
-yinga-vital.de CNAME .
-*.yinga-vital.de CNAME .
 yonexdeutschland.de CNAME .
 *.yonexdeutschland.de CNAME .
 yorkbootsshop.de CNAME .
@@ -17364,8 +17352,6 @@ ma-cave.net CNAME .
 *.ma-cave.net CNAME .
 ma-parapharmacie-fr.net CNAME .
 *.ma-parapharmacie-fr.net CNAME .
-magiskapk.net CNAME .
-*.magiskapk.net CNAME .
 marduenal.net CNAME .
 *.marduenal.net CNAME .
 markeat.net CNAME .
@@ -17902,8 +17888,6 @@ stammholzhandel.pl CNAME .
 *.stammholzhandel.pl CNAME .
 zuljacek.pl CNAME .
 *.zuljacek.pl CNAME .
-upap-papu.post CNAME .
-*.upap-papu.post CNAME .
 algexia.pro CNAME .
 *.algexia.pro CNAME .
 alpenpellets.pro CNAME .
@@ -19042,8 +19026,6 @@ limex.solutions CNAME .
 *.limex.solutions CNAME .
 birkshoes.space CNAME .
 *.birkshoes.space CNAME .
-uttpforum.st CNAME .
-*.uttpforum.st CNAME .
 alltoys.store CNAME .
 *.alltoys.store CNAME .
 amsterdamout.store CNAME .
