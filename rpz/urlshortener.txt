@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798642020 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798670700 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 14:47 UTC
-; Version: 2026.1230.1447.32
+; Last modified: 30 Dec 2026 22:45 UTC
+; Version: 2026.1230.2245.53
 ; Syntax: RPZ
-; Number of entries: 18696
+; Number of entries: 18710
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -285,6 +285,8 @@ vvt.am CNAME .
 *.vvt.am CNAME .
 vx.am CNAME .
 *.vx.am CNAME .
+go.amex CNAME .
+*.go.amex CNAME .
 10bt.app CNAME .
 *.10bt.app CNAME .
 4shorturl.app CNAME .
@@ -2349,6 +2351,8 @@ glss.co CNAME .
 *.glss.co CNAME .
 gmlft.co CNAME .
 *.gmlft.co CNAME .
+gn8r.co CNAME .
+*.gn8r.co CNAME .
 gomomento.co CNAME .
 *.gomomento.co CNAME .
 gopvote.co CNAME .
@@ -7549,6 +7553,8 @@ cardprofile.de CNAME .
 *.cardprofile.de CNAME .
 ci8.de CNAME .
 *.ci8.de CNAME .
+clau.de CNAME .
+*.clau.de CNAME .
 coz.de CNAME .
 *.coz.de CNAME .
 db-wettbewerb.de CNAME .
@@ -10177,6 +10183,8 @@ hhbw.io CNAME .
 *.hhbw.io CNAME .
 ho.io CNAME .
 *.ho.io CNAME .
+hotm.io CNAME .
+*.hotm.io CNAME .
 hts.io CNAME .
 *.hts.io CNAME .
 hyperlinker.io CNAME .
@@ -11069,6 +11077,8 @@ tibly.it CNAME .
 *.tibly.it CNAME .
 tlrk.it CNAME .
 *.tlrk.it CNAME .
+tm-link.it CNAME .
+*.tm-link.it CNAME .
 trunc.it CNAME .
 *.trunc.it CNAME .
 urlin.it CNAME .
@@ -13157,6 +13167,8 @@ gourl.me CNAME .
 *.gourl.me CNAME .
 govhub.me CNAME .
 *.govhub.me CNAME .
+gyg.me CNAME .
+*.gyg.me CNAME .
 hblab.me CNAME .
 *.hblab.me CNAME .
 hbs.me CNAME .
@@ -16563,8 +16575,6 @@ alturl.site CNAME .
 *.alturl.site CNAME .
 bitlee.site CNAME .
 *.bitlee.site CNAME .
-biturl.site CNAME .
-*.biturl.site CNAME .
 bprl.site CNAME .
 *.bprl.site CNAME .
 duitwow.site CNAME .
@@ -16729,6 +16739,8 @@ f3.social CNAME .
 *.f3.social CNAME .
 huxley.social CNAME .
 *.huxley.social CNAME .
+ui.social CNAME .
+*.ui.social CNAME .
 ara.solutions CNAME .
 *.ara.solutions CNAME .
 yourls.i2m.solutions CNAME .
@@ -16895,6 +16907,8 @@ zhx.su CNAME .
 *.zhx.su CNAME .
 tkt.support CNAME .
 *.tkt.support CNAME .
+go.sv CNAME .
+*.go.sv CNAME .
 me.sv CNAME .
 *.me.sv CNAME .
 tw.sv CNAME .

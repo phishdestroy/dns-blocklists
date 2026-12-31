@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798641900 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798670640 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Fake - blocks scams, traps, and fake sites!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 14:45 UTC
-; Version: 2026.1230.1445.42
+; Last modified: 30 Dec 2026 22:44 UTC
+; Version: 2026.1230.2244.42
 ; Syntax: RPZ
-; Number of entries: 19354
+; Number of entries: 19376
 ;
 ledger.com.ag CNAME .
 *.ledger.com.ag CNAME .
@@ -368,6 +368,8 @@ marcfisherwien.at CNAME .
 *.marcfisherwien.at CNAME .
 marcjacobsosterreich.at CNAME .
 *.marcjacobsosterreich.at CNAME .
+markvexoki.at CNAME .
+*.markvexoki.at CNAME .
 mein-handel.at CNAME .
 *.mein-handel.at CNAME .
 mein-thermenwartung.at CNAME .
@@ -390,8 +392,6 @@ monteconsale.at CNAME .
 *.monteconsale.at CNAME .
 msanhanger.at CNAME .
 *.msanhanger.at CNAME .
-muckbootsosterreich.at CNAME .
-*.muckbootsosterreich.at CNAME .
 neu-akku.at CNAME .
 *.neu-akku.at CNAME .
 nms-stmichael.at CNAME .
@@ -454,8 +454,6 @@ riverfront.at CNAME .
 *.riverfront.at CNAME .
 robelshoes.at CNAME .
 *.robelshoes.at CNAME .
-roborockosterreich.at CNAME .
-*.roborockosterreich.at CNAME .
 rohrreinigungshilfe.at CNAME .
 *.rohrreinigungshilfe.at CNAME .
 root-shop.at CNAME .
@@ -2302,6 +2300,8 @@ brennholzhaus.com CNAME .
 *.brennholzhaus.com CNAME .
 brennholzhochwald-de.com CNAME .
 *.brennholzhochwald-de.com CNAME .
+brennholzlager.com CNAME .
+*.brennholzlager.com CNAME .
 brennholzmuscheid.com CNAME .
 *.brennholzmuscheid.com CNAME .
 brennholzs.com CNAME .
@@ -2370,6 +2370,8 @@ buestyle.com CNAME .
 *.buestyle.com CNAME .
 buffaloskorsverige.com CNAME .
 *.buffaloskorsverige.com CNAME .
+buildmaterialstore.com CNAME .
+*.buildmaterialstore.com CNAME .
 buislearny.com CNAME .
 *.buislearny.com CNAME .
 bullbittrade.com CNAME .
@@ -2590,6 +2592,8 @@ cgctv.com CNAME .
 *.cgctv.com CNAME .
 chaitox.com CNAME .
 *.chaitox.com CNAME .
+chaletwelt.com CNAME .
+*.chaletwelt.com CNAME .
 champion-bulldoggen.com CNAME .
 *.champion-bulldoggen.com CNAME .
 championclchile.com CNAME .
@@ -4786,6 +4790,8 @@ happyfoodjourney.com CNAME .
 *.happyfoodjourney.com CNAME .
 harderex.com CNAME .
 *.harderex.com CNAME .
+hardwarewelt.com CNAME .
+*.hardwarewelt.com CNAME .
 hardwarewerkzeugshop.com CNAME .
 *.hardwarewerkzeugshop.com CNAME .
 harithasolar.com CNAME .
@@ -6278,6 +6284,8 @@ magicfreecom.com CNAME .
 *.magicfreecom.com CNAME .
 magiluxe-store.com CNAME .
 *.magiluxe-store.com CNAME .
+magiskzip.com CNAME .
+*.magiskzip.com CNAME .
 mahershop24.com CNAME .
 *.mahershop24.com CNAME .
 mahertech24.com CNAME .
@@ -8456,6 +8464,8 @@ saleemrizwan.com CNAME .
 *.saleemrizwan.com CNAME .
 salehasafdarglobalconsulting.com CNAME .
 *.salehasafdarglobalconsulting.com CNAME .
+salehokasports.com CNAME .
+*.salehokasports.com CNAME .
 salemeds24.com CNAME .
 *.salemeds24.com CNAME .
 saleroadvwx.com CNAME .
@@ -8772,6 +8782,8 @@ shopzogu.com CNAME .
 *.shopzogu.com CNAME .
 shreedhaonlineparts.com CNAME .
 *.shreedhaonlineparts.com CNAME .
+sideinstaller.com CNAME .
+*.sideinstaller.com CNAME .
 sidiaustria.com CNAME .
 *.sidiaustria.com CNAME .
 sigmainvestglobal.com CNAME .
@@ -9238,8 +9250,6 @@ supr.com CNAME .
 *.supr.com CNAME .
 suprashoescanada.com CNAME .
 *.suprashoescanada.com CNAME .
-suveneoutlet.com CNAME .
-*.suveneoutlet.com CNAME .
 suxxessfx.com CNAME .
 *.suxxessfx.com CNAME .
 investissement.svbs-ltd.com CNAME .
@@ -9302,6 +9312,8 @@ talvurieks-official-at.com CNAME .
 *.talvurieks-official-at.com CNAME .
 tamarisdanmark.com CNAME .
 *.tamarisdanmark.com CNAME .
+tanner-shoes.com CNAME .
+*.tanner-shoes.com CNAME .
 tapetenweltde.com CNAME .
 *.tapetenweltde.com CNAME .
 tarringtonhousedea.com CNAME .
@@ -9434,6 +9446,8 @@ thefxleads.com CNAME .
 *.thefxleads.com CNAME .
 theheraldnewstoday.com CNAME .
 *.theheraldnewstoday.com CNAME .
+thehickorygolfer.com CNAME .
+*.thehickorygolfer.com CNAME .
 theindependentnewstoday.com CNAME .
 *.theindependentnewstoday.com CNAME .
 theirishtimestoday.com CNAME .
@@ -16554,6 +16568,8 @@ yangzhi.de CNAME .
 *.yangzhi.de CNAME .
 yenbeauty.de CNAME .
 *.yenbeauty.de CNAME .
+yinga-vital.de CNAME .
+*.yinga-vital.de CNAME .
 yonexdeutschland.de CNAME .
 *.yonexdeutschland.de CNAME .
 yorkbootsshop.de CNAME .
@@ -17352,6 +17368,8 @@ ma-cave.net CNAME .
 *.ma-cave.net CNAME .
 ma-parapharmacie-fr.net CNAME .
 *.ma-parapharmacie-fr.net CNAME .
+magiskapk.net CNAME .
+*.magiskapk.net CNAME .
 marduenal.net CNAME .
 *.marduenal.net CNAME .
 markeat.net CNAME .
@@ -17888,6 +17906,8 @@ stammholzhandel.pl CNAME .
 *.stammholzhandel.pl CNAME .
 zuljacek.pl CNAME .
 *.zuljacek.pl CNAME .
+upap-papu.post CNAME .
+*.upap-papu.post CNAME .
 algexia.pro CNAME .
 *.algexia.pro CNAME .
 alpenpellets.pro CNAME .
@@ -19026,6 +19046,8 @@ limex.solutions CNAME .
 *.limex.solutions CNAME .
 birkshoes.space CNAME .
 *.birkshoes.space CNAME .
+uttpforum.st CNAME .
+*.uttpforum.st CNAME .
 alltoys.store CNAME .
 *.alltoys.store CNAME .
 amsterdamout.store CNAME .

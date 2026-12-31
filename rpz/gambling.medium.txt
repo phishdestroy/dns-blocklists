@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798643820 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798672260 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Gambling medium - blocks gambling content!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 15:17 UTC
-; Version: 2026.1230.1517.00
+; Last modified: 30 Dec 2026 23:11 UTC
+; Version: 2026.1230.2311.21
 ; Syntax: RPZ
-; Number of entries: 229138
+; Number of entries: 229110
 ;
 789bet.ac CNAME .
 *.789bet.ac CNAME .
@@ -72,8 +72,6 @@ liga188.africa CNAME .
 *.liga188.africa CNAME .
 megapari.africa CNAME .
 *.megapari.africa CNAME .
-rajabets.africa CNAME .
-*.rajabets.africa CNAME .
 topbets.africa CNAME .
 *.topbets.africa CNAME .
 vvv-betai.africa CNAME .
@@ -4866,6 +4864,8 @@ slotseater-casino.bet CNAME .
 *.slotseater-casino.bet CNAME .
 slotso365.bet CNAME .
 *.slotso365.bet CNAME .
+slotsrush.bet CNAME .
+*.slotsrush.bet CNAME .
 slotswincasino.bet CNAME .
 *.slotswincasino.bet CNAME .
 sloty-casino.bet CNAME .
@@ -5454,6 +5454,8 @@ winwinbd.bio CNAME .
 *.66b.biz CNAME .
 789bet800.biz CNAME .
 *.789bet800.biz CNAME .
+78win3.biz CNAME .
+*.78win3.biz CNAME .
 79bets.biz CNAME .
 *.79bets.biz CNAME .
 888betsport.biz CNAME .
@@ -5764,6 +5766,8 @@ spinorhinocasino-nederland.biz CNAME .
 *.spinorhinocasino-nederland.biz CNAME .
 stargames-casino.biz CNAME .
 *.stargames-casino.biz CNAME .
+sunwin1o.biz CNAME .
+*.sunwin1o.biz CNAME .
 super-loot-bet.biz CNAME .
 *.super-loot-bet.biz CNAME .
 superslots-casino.biz CNAME .
@@ -9414,14 +9418,10 @@ casinosca.buzz CNAME .
 *.casinosca.buzz CNAME .
 casinoshka.buzz CNAME .
 *.casinoshka.buzz CNAME .
-casinoska.buzz CNAME .
-*.casinoska.buzz CNAME .
 casinoskazka.buzz CNAME .
 *.casinoskazka.buzz CNAME .
 casinoslt.buzz CNAME .
 *.casinoslt.buzz CNAME .
-casinosra.buzz CNAME .
-*.casinosra.buzz CNAME .
 casinosts.buzz CNAME .
 *.casinosts.buzz CNAME .
 casinotiyvip.buzz CNAME .
@@ -9998,6 +9998,8 @@ pokerdomgjb.buzz CNAME .
 *.pokerdomgjb.buzz CNAME .
 pokerdomgpe.buzz CNAME .
 *.pokerdomgpe.buzz CNAME .
+pokerdomgs.buzz CNAME .
+*.pokerdomgs.buzz CNAME .
 pokerdomjoy.buzz CNAME .
 *.pokerdomjoy.buzz CNAME .
 pokerdommza.buzz CNAME .
@@ -10096,10 +10098,6 @@ santos-casino-online.buzz CNAME .
 *.santos-casino-online.buzz CNAME .
 sayapbento.buzz CNAME .
 *.sayapbento.buzz CNAME .
-selector-casinolo.buzz CNAME .
-*.selector-casinolo.buzz CNAME .
-selector-casinopi.buzz CNAME .
-*.selector-casinopi.buzz CNAME .
 shneine-casino30.buzz CNAME .
 *.shneine-casino30.buzz CNAME .
 skachat-1win-25.buzz CNAME .
@@ -16522,10 +16520,14 @@ vaobet.cash CNAME .
 *.7k0440.casino CNAME .
 7k0451.casino CNAME .
 *.7k0451.casino CNAME .
+7k055.casino CNAME .
+*.7k055.casino CNAME .
 7k0550.casino CNAME .
 *.7k0550.casino CNAME .
 7k0556.casino CNAME .
 *.7k0556.casino CNAME .
+7k056.casino CNAME .
+*.7k056.casino CNAME .
 7k0570.casino CNAME .
 *.7k0570.casino CNAME .
 7k0575.casino CNAME .
@@ -16578,6 +16580,8 @@ vaobet.cash CNAME .
 *.7k0803.casino CNAME .
 7k0808.casino CNAME .
 *.7k0808.casino CNAME .
+7k083.casino CNAME .
+*.7k083.casino CNAME .
 7k0831.casino CNAME .
 *.7k0831.casino CNAME .
 7k0843.casino CNAME .
@@ -16814,8 +16818,6 @@ vaobet.cash CNAME .
 *.7k28-48.casino CNAME .
 7k281.casino CNAME .
 *.7k281.casino CNAME .
-7k282.casino CNAME .
-*.7k282.casino CNAME .
 7k2843.casino CNAME .
 *.7k2843.casino CNAME .
 7k2846.casino CNAME .
@@ -16866,8 +16868,6 @@ vaobet.cash CNAME .
 *.7k33-33.casino CNAME .
 7k33-77.casino CNAME .
 *.7k33-77.casino CNAME .
-7k330.casino CNAME .
-*.7k330.casino CNAME .
 7k333.casino CNAME .
 *.7k333.casino CNAME .
 7k3402.casino CNAME .
@@ -16978,6 +16978,8 @@ vaobet.cash CNAME .
 *.7k4821.casino CNAME .
 7k4960.casino CNAME .
 *.7k4960.casino CNAME .
+7k497.casino CNAME .
+*.7k497.casino CNAME .
 7k5-41.casino CNAME .
 *.7k5-41.casino CNAME .
 7k5-67.casino CNAME .
@@ -19938,8 +19940,6 @@ betarctica-au.casino CNAME .
 *.betarctica-au.casino CNAME .
 betarctica-ca.casino CNAME .
 *.betarctica-ca.casino CNAME .
-betarctica-ch.casino CNAME .
-*.betarctica-ch.casino CNAME .
 betarctica-es.casino CNAME .
 *.betarctica-es.casino CNAME .
 betaro.casino CNAME .
@@ -21136,8 +21136,6 @@ chutou.casino CNAME .
 *.chutou.casino CNAME .
 ci789.casino CNAME .
 *.ci789.casino CNAME .
-cigna.casino CNAME .
-*.cigna.casino CNAME .
 cikgu888.casino CNAME .
 *.cikgu888.casino CNAME .
 cilislot.casino CNAME .
@@ -21724,6 +21722,8 @@ desa88.casino CNAME .
 *.desa88.casino CNAME .
 deve03.casino CNAME .
 *.deve03.casino CNAME .
+dewa303.casino CNAME .
+*.dewa303.casino CNAME .
 dewacasino.casino CNAME .
 *.dewacasino.casino CNAME .
 dewi100.casino CNAME .
@@ -22278,6 +22278,8 @@ e2tam.casino CNAME .
 *.e2tam.casino CNAME .
 e30.casino CNAME .
 *.e30.casino CNAME .
+e33.casino CNAME .
+*.e33.casino CNAME .
 e39nn.casino CNAME .
 *.e39nn.casino CNAME .
 e3bet.casino CNAME .
@@ -22432,8 +22434,6 @@ em2.casino CNAME .
 *.em2.casino CNAME .
 em7.casino CNAME .
 *.em7.casino CNAME .
-em9.casino CNAME .
-*.em9.casino CNAME .
 embassy.casino CNAME .
 *.embassy.casino CNAME .
 empire.casino CNAME .
@@ -24054,8 +24054,6 @@ gvnvh18z.casino CNAME .
 *.gvnvh18z.casino CNAME .
 gvui.casino CNAME .
 *.gvui.casino CNAME .
-gw2.casino CNAME .
-*.gw2.casino CNAME .
 gx3.casino CNAME .
 *.gx3.casino CNAME .
 gx888.casino CNAME .
@@ -25310,10 +25308,6 @@ k00.casino CNAME .
 *.k00.casino CNAME .
 k01.casino CNAME .
 *.k01.casino CNAME .
-k02.casino CNAME .
-*.k02.casino CNAME .
-k03.casino CNAME .
-*.k03.casino CNAME .
 k066.casino CNAME .
 *.k066.casino CNAME .
 k08.casino CNAME .
@@ -25874,8 +25868,6 @@ ku3993.casino CNAME .
 *.ku3993.casino CNAME .
 ku444.casino CNAME .
 *.ku444.casino CNAME .
-ku711.casino CNAME .
-*.ku711.casino CNAME .
 ku9339.casino CNAME .
 *.ku9339.casino CNAME .
 ku988.casino CNAME .
@@ -26290,8 +26282,6 @@ lazinno.casino CNAME .
 *.lazinno.casino CNAME .
 lazino.casino CNAME .
 *.lazino.casino CNAME .
-lb9.casino CNAME .
-*.lb9.casino CNAME .
 lbp6030w.casino CNAME .
 *.lbp6030w.casino CNAME .
 lc1d09m7.casino CNAME .
@@ -26468,8 +26458,6 @@ lis.casino CNAME .
 *.lis.casino CNAME .
 lisskin.casino CNAME .
 *.lisskin.casino CNAME .
-lisskins.casino CNAME .
-*.lisskins.casino CNAME .
 list.casino CNAME .
 *.list.casino CNAME .
 liv66.casino CNAME .
@@ -26616,8 +26604,6 @@ lu388.casino CNAME .
 *.lu388.casino CNAME .
 lu888.casino CNAME .
 *.lu888.casino CNAME .
-lubet.casino CNAME .
-*.lubet.casino CNAME .
 luca77.casino CNAME .
 *.luca77.casino CNAME .
 luck-x.casino CNAME .
@@ -26892,8 +26878,6 @@ m88vcf.casino CNAME .
 *.m88vcf.casino CNAME .
 m89bet.casino CNAME .
 *.m89bet.casino CNAME .
-m8win.casino CNAME .
-*.m8win.casino CNAME .
 m949343.casino CNAME .
 *.m949343.casino CNAME .
 m95.casino CNAME .
@@ -27378,8 +27362,6 @@ mi1111.casino CNAME .
 *.mi1111.casino CNAME .
 mi2.casino CNAME .
 *.mi2.casino CNAME .
-mi7.casino CNAME .
-*.mi7.casino CNAME .
 mi77.casino CNAME .
 *.mi77.casino CNAME .
 mi99vip.casino CNAME .
@@ -27734,6 +27716,8 @@ mrjili.casino CNAME .
 *.mrjili.casino CNAME .
 mrpay9.casino CNAME .
 *.mrpay9.casino CNAME .
+mrrun.casino CNAME .
+*.mrrun.casino CNAME .
 mrxbet-france.casino CNAME .
 *.mrxbet-france.casino CNAME .
 ms1.casino CNAME .
@@ -28576,8 +28560,6 @@ nv5.casino CNAME .
 *.nv5.casino CNAME .
 nv74.casino CNAME .
 *.nv74.casino CNAME .
-nvcasino-fr.casino CNAME .
-*.nvcasino-fr.casino CNAME .
 nw888.casino CNAME .
 *.nw888.casino CNAME .
 nwpk.casino CNAME .
@@ -28654,8 +28636,6 @@ officialnnswb.casino CNAME .
 *.officialnnswb.casino CNAME .
 officialrussia.casino CNAME .
 *.officialrussia.casino CNAME .
-officialvodka.casino CNAME .
-*.officialvodka.casino CNAME .
 offok.casino CNAME .
 *.offok.casino CNAME .
 oficialacn.casino CNAME .
@@ -29220,8 +29200,6 @@ p0wer.casino CNAME .
 *.p0wer.casino CNAME .
 p111.casino CNAME .
 *.p111.casino CNAME .
-p12.casino CNAME .
-*.p12.casino CNAME .
 p13.casino CNAME .
 *.p13.casino CNAME .
 p14.casino CNAME .
@@ -29468,8 +29446,6 @@ phe6o.casino CNAME .
 *.phe6o.casino CNAME .
 phimdcss.casino CNAME .
 *.phimdcss.casino CNAME .
-phjoy.casino CNAME .
-*.phjoy.casino CNAME .
 phluck.casino CNAME .
 *.phluck.casino CNAME .
 phluck7.casino CNAME .
@@ -30834,8 +30810,6 @@ r7-bet.casino CNAME .
 *.r7-bet.casino CNAME .
 r7-win.casino CNAME .
 *.r7-win.casino CNAME .
-r73.casino CNAME .
-*.r73.casino CNAME .
 r74n.casino CNAME .
 *.r74n.casino CNAME .
 r77bet.casino CNAME .
@@ -31496,8 +31470,6 @@ sce67.casino CNAME .
 *.sce67.casino CNAME .
 schat999.casino CNAME .
 *.schat999.casino CNAME .
-sco88.casino CNAME .
-*.sco88.casino CNAME .
 score888.casino CNAME .
 *.score888.casino CNAME .
 scoredcasino.casino CNAME .
@@ -32014,6 +31986,8 @@ stakeno.casino CNAME .
 *.stakeno.casino CNAME .
 stakeoff.casino CNAME .
 *.stakeoff.casino CNAME .
+stakex.casino CNAME .
+*.stakex.casino CNAME .
 starda.casino CNAME .
 *.starda.casino CNAME .
 stargames-de.casino CNAME .
@@ -32104,8 +32078,6 @@ superpinko.casino CNAME .
 *.superpinko.casino CNAME .
 supervodka.casino CNAME .
 *.supervodka.casino CNAME .
-suvip.casino CNAME .
-*.suvip.casino CNAME .
 suwin88.casino CNAME .
 *.suwin88.casino CNAME .
 sv0739.casino CNAME .
@@ -33096,8 +33068,6 @@ u88bet.casino CNAME .
 *.u88bet.casino CNAME .
 u88vip.casino CNAME .
 *.u88vip.casino CNAME .
-u8bet.casino CNAME .
-*.u8bet.casino CNAME .
 u96868.casino CNAME .
 *.u96868.casino CNAME .
 u97979.casino CNAME .
@@ -33418,6 +33388,8 @@ vab88.casino CNAME .
 *.vab88.casino CNAME .
 vabet.casino CNAME .
 *.vabet.casino CNAME .
+vaidebet.casino CNAME .
+*.vaidebet.casino CNAME .
 valc.casino CNAME .
 *.valc.casino CNAME .
 vallk.casino CNAME .
@@ -35250,8 +35222,6 @@ winempire.casino CNAME .
 *.winempire.casino CNAME .
 wingamb.casino CNAME .
 *.wingamb.casino CNAME .
-winhero-de.casino CNAME .
-*.winhero-de.casino CNAME .
 winhome.casino CNAME .
 *.winhome.casino CNAME .
 winiwin.casino CNAME .
@@ -35432,6 +35402,8 @@ wotkio.casino CNAME .
 *.wotkio.casino CNAME .
 wowpk.casino CNAME .
 *.wowpk.casino CNAME .
+wrbet.casino CNAME .
+*.wrbet.casino CNAME .
 ws055.casino CNAME .
 *.ws055.casino CNAME .
 wstar77.casino CNAME .
@@ -35516,12 +35488,8 @@ x3m.casino CNAME .
 *.x3m.casino CNAME .
 x55555.casino CNAME .
 *.x55555.casino CNAME .
-x56.casino CNAME .
-*.x56.casino CNAME .
 x5c.casino CNAME .
 *.x5c.casino CNAME .
-x60.casino CNAME .
-*.x60.casino CNAME .
 x6c.casino CNAME .
 *.x6c.casino CNAME .
 x74.casino CNAME .
@@ -35722,8 +35690,6 @@ xs6.casino CNAME .
 *.xs6.casino CNAME .
 xs6600.casino CNAME .
 *.xs6600.casino CNAME .
-xsmb30ngay.casino CNAME .
-*.xsmb30ngay.casino CNAME .
 xsmb68.casino CNAME .
 *.xsmb68.casino CNAME .
 xsmn120ngay.casino CNAME .
@@ -38328,8 +38294,6 @@ dewacasinoid.cfd CNAME .
 *.dewacasinoid.cfd CNAME .
 dragonmoney-casino.cfd CNAME .
 *.dragonmoney-casino.cfd CNAME .
-esbet.cfd CNAME .
-*.esbet.cfd CNAME .
 ewinners-worldwide.cfd CNAME .
 *.ewinners-worldwide.cfd CNAME .
 experimentbento123.cfd CNAME .
@@ -43288,8 +43252,6 @@ casinodiamante.club CNAME .
 *.casinodiamante.club CNAME .
 casinoespana.club CNAME .
 *.casinoespana.club CNAME .
-casinokometa.club CNAME .
-*.casinokometa.club CNAME .
 casinom.club CNAME .
 *.casinom.club CNAME .
 casinoua.club CNAME .
@@ -43298,6 +43260,8 @@ casinoz.club CNAME .
 *.casinoz.club CNAME .
 casinozer-france.club CNAME .
 *.casinozer-france.club CNAME .
+casinozondercruks.club CNAME .
+*.casinozondercruks.club CNAME .
 casiny-casino.club CNAME .
 *.casiny-casino.club CNAME .
 chezacashcryptocasinoonline.club CNAME .
@@ -45000,6 +44964,8 @@ q6n3.0577bxgc.com CNAME .
 *.08xin.com CNAME .
 092094.com CNAME .
 *.092094.com CNAME .
+0937380.com CNAME .
+*.0937380.com CNAME .
 0937383.com CNAME .
 *.0937383.com CNAME .
 095bet-jogos.com CNAME .
@@ -48030,6 +47996,8 @@ images.191829838.com CNAME .
 *.31masterjudibola.com CNAME .
 3225n.com CNAME .
 *.3225n.com CNAME .
+323288f.com CNAME .
+*.323288f.com CNAME .
 323bet-slot.com CNAME .
 *.323bet-slot.com CNAME .
 3292p.com CNAME .
@@ -48370,6 +48338,8 @@ m.343timebet.com CNAME .
 *.365bet991.com CNAME .
 365bet992.com CNAME .
 *.365bet992.com CNAME .
+365bet993.com CNAME .
+*.365bet993.com CNAME .
 365bet996.com CNAME .
 *.365bet996.com CNAME .
 365bet997.com CNAME .
@@ -48432,8 +48402,6 @@ m.343timebet.com CNAME .
 *.375casino.com CNAME .
 web-377bet-vip-2025-377betcom-377.377-hello.com CNAME .
 *.web-377bet-vip-2025-377betcom-377.377-hello.com CNAME .
-377casinoas.com CNAME .
-*.377casinoas.com CNAME .
 378casinobeton.com CNAME .
 *.378casinobeton.com CNAME .
 37games.com CNAME .
@@ -58540,6 +58508,8 @@ betpuan427.com CNAME .
 *.betpuan427.com CNAME .
 betpuan433.com CNAME .
 *.betpuan433.com CNAME .
+betpuan448.com CNAME .
+*.betpuan448.com CNAME .
 betr-77.com CNAME .
 *.betr-77.com CNAME .
 betr-bets.com CNAME .
@@ -59826,8 +59796,6 @@ better-sweets.com CNAME .
 *.better-sweets.com CNAME .
 better-tear.com CNAME .
 *.better-tear.com CNAME .
-better-with-tomo.com CNAME .
-*.better-with-tomo.com CNAME .
 better-world-bookkeeping.com CNAME .
 *.better-world-bookkeeping.com CNAME .
 better289-official.com CNAME .
@@ -60580,6 +60548,8 @@ binghomepagequizz.com CNAME .
 *.binghomepagequizz.com CNAME .
 bingo.com CNAME .
 *.bingo.com CNAME .
+bingo4dghx.com CNAME .
+*.bingo4dghx.com CNAME .
 bingoalcasinoes.com CNAME .
 *.bingoalcasinoes.com CNAME .
 bingoalcasinonl.com CNAME .
@@ -63770,8 +63740,6 @@ casino-reiting.com CNAME .
 *.casino-reiting.com CNAME .
 casino-retro-play.com CNAME .
 *.casino-retro-play.com CNAME .
-casino-review-bd.com CNAME .
-*.casino-review-bd.com CNAME .
 casino-review-id.com CNAME .
 *.casino-review-id.com CNAME .
 casino-review-online.com CNAME .
@@ -69806,14 +69774,10 @@ cryptobosscasino35.com CNAME .
 *.cryptobosscasino35.com CNAME .
 cryptocasino.com CNAME .
 *.cryptocasino.com CNAME .
-cryptocasino-no-kyc.com CNAME .
-*.cryptocasino-no-kyc.com CNAME .
 cryptocasino-reviews.com CNAME .
 *.cryptocasino-reviews.com CNAME .
 cryptocasino-sg.com CNAME .
 *.cryptocasino-sg.com CNAME .
-cryptocasino-without-kyc.com CNAME .
-*.cryptocasino-without-kyc.com CNAME .
 cryptocasinoasia.com CNAME .
 *.cryptocasinoasia.com CNAME .
 cryptocasinodesk.com CNAME .
@@ -71466,8 +71430,6 @@ dragoniacasino-play-it.com CNAME .
 *.dragoniacasino-play-it.com CNAME .
 dragoniacasinos-no.com CNAME .
 *.dragoniacasinos-no.com CNAME .
-dragoniacasinosi.com CNAME .
-*.dragoniacasinosi.com CNAME .
 dragonmoney--casino.com CNAME .
 *.dragonmoney--casino.com CNAME .
 dragonmoney-casino737.com CNAME .
@@ -73540,6 +73502,8 @@ fi88.com CNAME .
 *.fi88.com CNAME .
 fi881.com CNAME .
 *.fi881.com CNAME .
+fi886.com CNAME .
+*.fi886.com CNAME .
 fi8899.com CNAME .
 *.fi8899.com CNAME .
 fierybet.com CNAME .
@@ -74418,16 +74382,6 @@ fuegocasinos.com CNAME .
 *.fuegocasinos.com CNAME .
 fugaso.com CNAME .
 *.fugaso.com CNAME .
-fugu-casino26.com CNAME .
-*.fugu-casino26.com CNAME .
-fugu-casino27.com CNAME .
-*.fugu-casino27.com CNAME .
-fugu-casino28.com CNAME .
-*.fugu-casino28.com CNAME .
-fugu-casino29.com CNAME .
-*.fugu-casino29.com CNAME .
-fugu-casino30.com CNAME .
-*.fugu-casino30.com CNAME .
 fugu-de-casinos.com CNAME .
 *.fugu-de-casinos.com CNAME .
 fugucasino116.com CNAME .
@@ -74498,8 +74452,6 @@ funcasino.com CNAME .
 *.funcasino.com CNAME .
 funcasinoaffiliates.com CNAME .
 *.funcasinoaffiliates.com CNAME .
-funcity33myr.com CNAME .
-*.funcity33myr.com CNAME .
 fundmypoker.com CNAME .
 *.fundmypoker.com CNAME .
 fundraisingcasino.com CNAME .
@@ -76884,6 +76836,8 @@ grandpashabet-mobiladres.com CNAME .
 *.grandpashabet-mobiladres.com CNAME .
 grandpashabet-playnow.com CNAME .
 *.grandpashabet-playnow.com CNAME .
+grandpashabet-rsm.com CNAME .
+*.grandpashabet-rsm.com CNAME .
 grandpashabet-trgirisadresleri.com CNAME .
 *.grandpashabet-trgirisadresleri.com CNAME .
 grandpashabet09100.com CNAME .
@@ -76936,8 +76890,6 @@ grandpashabet7884.com CNAME .
 *.grandpashabet7884.com CNAME .
 grandpashabet90909.com CNAME .
 *.grandpashabet90909.com CNAME .
-grandpashabet9097.com CNAME .
-*.grandpashabet9097.com CNAME .
 grandpashabet90999.com CNAME .
 *.grandpashabet90999.com CNAME .
 grandpashabet91105.com CNAME .
@@ -77952,8 +77904,12 @@ hengwin88-live.com CNAME .
 *.hengwin88-live.com CNAME .
 hepsibahis.com CNAME .
 *.hepsibahis.com CNAME .
+hepsibahis104.com CNAME .
+*.hepsibahis104.com CNAME .
 hepsibahis186.com CNAME .
 *.hepsibahis186.com CNAME .
+hepsibahis188.com CNAME .
+*.hepsibahis188.com CNAME .
 hepsibahis189.com CNAME .
 *.hepsibahis189.com CNAME .
 hepsibahis221.com CNAME .
@@ -79302,6 +79258,8 @@ igobetcasinosonline.com CNAME .
 *.igobetcasinosonline.com CNAME .
 igobetspelen.com CNAME .
 *.igobetspelen.com CNAME .
+igricasinoefbet.com CNAME .
+*.igricasinoefbet.com CNAME .
 igrun.com CNAME .
 *.igrun.com CNAME .
 ii87d3.com CNAME .
@@ -82252,8 +82210,6 @@ jojobet12250.com CNAME .
 *.jojobet12250.com CNAME .
 jojobet12265.com CNAME .
 *.jojobet12265.com CNAME .
-jojobet12398.com CNAME .
-*.jojobet12398.com CNAME .
 jojobet12412.com CNAME .
 *.jojobet12412.com CNAME .
 jojobet12465.com CNAME .
@@ -82926,6 +82882,8 @@ jun88-slotweb.com CNAME .
 *.jun88-slotweb.com CNAME .
 jun88-slotzone.com CNAME .
 *.jun88-slotzone.com CNAME .
+jun8802.com CNAME .
+*.jun8802.com CNAME .
 jun8808.com CNAME .
 *.jun8808.com CNAME .
 jun88111.com CNAME .
@@ -83248,6 +83206,8 @@ kaleocasinoo.com CNAME .
 *.kaleocasinoo.com CNAME .
 kalispelcasino.com CNAME .
 *.kalispelcasino.com CNAME .
+kalitebet444.com CNAME .
+*.kalitebet444.com CNAME .
 kalitebet448.com CNAME .
 *.kalitebet448.com CNAME .
 kalitebet456.com CNAME .
@@ -85100,8 +85060,6 @@ leograndbet225.com CNAME .
 *.leograndbet225.com CNAME .
 leograndbet226.com CNAME .
 *.leograndbet226.com CNAME .
-leograndbet227.com CNAME .
-*.leograndbet227.com CNAME .
 leograndbet228.com CNAME .
 *.leograndbet228.com CNAME .
 leon-au-casino.com CNAME .
@@ -85650,8 +85608,6 @@ livecasinokings.com CNAME .
 *.livecasinokings.com CNAME .
 livecasinolaetoto.com CNAME .
 *.livecasinolaetoto.com CNAME .
-livecasinomalta.com CNAME .
-*.livecasinomalta.com CNAME .
 livecasinomate.com CNAME .
 *.livecasinomate.com CNAME .
 livecasinonline.com CNAME .
@@ -87182,6 +87138,10 @@ m-betcio9414.com CNAME .
 *.m-betcio9414.com CNAME .
 m-betpas.com CNAME .
 *.m-betpas.com CNAME .
+m-betpas1615.com CNAME .
+*.m-betpas1615.com CNAME .
+m-betpas3723.com CNAME .
+*.m-betpas3723.com CNAME .
 m-betsafe.com CNAME .
 *.m-betsafe.com CNAME .
 m-cold-bet.com CNAME .
@@ -89108,8 +89068,6 @@ melbetearnings.com CNAME .
 *.melbetearnings.com CNAME .
 melbetegypt.com CNAME .
 *.melbetegypt.com CNAME .
-melbetewalletbusiness.com CNAME .
-*.melbetewalletbusiness.com CNAME .
 melbetfaa.com CNAME .
 *.melbetfaa.com CNAME .
 melbetfinance.com CNAME .
@@ -89124,8 +89082,6 @@ melbetgid.com CNAME .
 *.melbetgid.com CNAME .
 melbetgiris2023.com CNAME .
 *.melbetgiris2023.com CNAME .
-melbetglobalagents.com CNAME .
-*.melbetglobalagents.com CNAME .
 melbetglobalofficials.com CNAME .
 *.melbetglobalofficials.com CNAME .
 melbethot.com CNAME .
@@ -89182,12 +89138,8 @@ melbetplus.com CNAME .
 *.melbetplus.com CNAME .
 melbetpp.com CNAME .
 *.melbetpp.com CNAME .
-melbetservices.com CNAME .
-*.melbetservices.com CNAME .
 melbetsportifs.com CNAME .
 *.melbetsportifs.com CNAME .
-melbetsupport247.com CNAME .
-*.melbetsupport247.com CNAME .
 melbettbd.com CNAME .
 *.melbettbd.com CNAME .
 melbetuganda.com CNAME .
@@ -91328,8 +91280,6 @@ mightytips.com CNAME .
 *.mightytips.com CNAME .
 mightytips-es.com CNAME .
 *.mightytips-es.com CNAME .
-migiloricasinononaams.com CNAME .
-*.migiloricasinononaams.com CNAME .
 migliori-appcasino.com CNAME .
 *.migliori-appcasino.com CNAME .
 migliori-casino-online-sicuri.com CNAME .
@@ -91348,6 +91298,8 @@ miglioricasinononaams.com CNAME .
 *.miglioricasinononaams.com CNAME .
 miglioricasinoonlineaams.com CNAME .
 *.miglioricasinoonlineaams.com CNAME .
+migratorynerd.com CNAME .
+*.migratorynerd.com CNAME .
 mike-slot.com CNAME .
 *.mike-slot.com CNAME .
 miki.com CNAME .
@@ -94196,8 +94148,6 @@ no-deposit-bonus-instantpay-casino.com CNAME .
 *.no-deposit-bonus-instantpay-casino.com CNAME .
 no-kyc-cryptocasinos.com CNAME .
 *.no-kyc-cryptocasinos.com CNAME .
-no-kyccryptocasino.com CNAME .
-*.no-kyccryptocasino.com CNAME .
 no-minimum.com CNAME .
 *.no-minimum.com CNAME .
 no-streak-window-cleaning.com CNAME .
@@ -94280,8 +94230,6 @@ nokyc.com CNAME .
 *.nokyc.com CNAME .
 nokyccasinocanada.com CNAME .
 *.nokyccasinocanada.com CNAME .
-nokyccryptocasinosuk.com CNAME .
-*.nokyccryptocasinosuk.com CNAME .
 nolimitcasinomx.com CNAME .
 *.nolimitcasinomx.com CNAME .
 nolimitcity.com CNAME .
@@ -94898,8 +94846,6 @@ numbybets.com CNAME .
 *.numbybets.com CNAME .
 nuovicasinoitaliani.com CNAME .
 *.nuovicasinoitaliani.com CNAME .
-nuovicasinosnonaams.com CNAME .
-*.nuovicasinosnonaams.com CNAME .
 nurturelive.com CNAME .
 *.nurturelive.com CNAME .
 nusabet-asia.com CNAME .
@@ -95484,6 +95430,8 @@ ok88-bet.com CNAME .
 *.ok88-bet.com CNAME .
 ok8w.com CNAME .
 *.ok8w.com CNAME .
+ok914.com CNAME .
+*.ok914.com CNAME .
 ok9a9.com CNAME .
 *.ok9a9.com CNAME .
 ok9aa.com CNAME .
@@ -100644,6 +100592,8 @@ pokercoachlive.com CNAME .
 *.pokercoachlive.com CNAME .
 pokercognito.com CNAME .
 *.pokercognito.com CNAME .
+pokercortex.com CNAME .
+*.pokercortex.com CNAME .
 pokercrash.com CNAME .
 *.pokercrash.com CNAME .
 pokerdailyacademy.com CNAME .
@@ -101212,8 +101162,6 @@ portapuestas.com CNAME .
 *.portapuestas.com CNAME .
 portbet.com CNAME .
 *.portbet.com CNAME .
-portercasino.com CNAME .
-*.portercasino.com CNAME .
 portfoliocasino.com CNAME .
 *.portfoliocasino.com CNAME .
 portiakrieger.com CNAME .
@@ -103336,12 +103284,6 @@ restbet2032.com CNAME .
 *.restbet2032.com CNAME .
 restbet2035.com CNAME .
 *.restbet2035.com CNAME .
-restbet2041.com CNAME .
-*.restbet2041.com CNAME .
-restbet2042.com CNAME .
-*.restbet2042.com CNAME .
-restbet2043.com CNAME .
-*.restbet2043.com CNAME .
 restbet2045.com CNAME .
 *.restbet2045.com CNAME .
 restbet2047.com CNAME .
@@ -106240,10 +106182,6 @@ shbetv5.com CNAME .
 *.shbetv5.com CNAME .
 shbetv6.com CNAME .
 *.shbetv6.com CNAME .
-shbetv8.com CNAME .
-*.shbetv8.com CNAME .
-shbetvip.com CNAME .
-*.shbetvip.com CNAME .
 sheeshcasino.com CNAME .
 *.sheeshcasino.com CNAME .
 sheetzuchin.com CNAME .
@@ -108416,6 +108354,8 @@ space-hills-casino-nl.com CNAME .
 *.space-hills-casino-nl.com CNAME .
 space-wins-us.com CNAME .
 *.space-wins-us.com CNAME .
+space9-casino.com CNAME .
+*.space9-casino.com CNAME .
 space9-casino-aus.com CNAME .
 *.space9-casino-aus.com CNAME .
 space9casinoaussie.com CNAME .
@@ -110530,6 +110470,8 @@ surgagacorblack.com CNAME .
 *.surgagacorblack.com CNAME .
 surgaslotresmi-1.com CNAME .
 *.surgaslotresmi-1.com CNAME .
+surge-casino.com CNAME .
+*.surge-casino.com CNAME .
 surgecasinosonline-au.com CNAME .
 *.surgecasinosonline-au.com CNAME .
 sushi-tabetai.com CNAME .
@@ -111528,8 +111470,6 @@ thanhvanhotel.com CNAME .
 *.thanhvanhotel.com CNAME .
 thatshotcasino.com CNAME .
 *.thatshotcasino.com CNAME .
-thatslotsgirl.com CNAME .
-*.thatslotsgirl.com CNAME .
 thatspeaker.com CNAME .
 *.thatspeaker.com CNAME .
 thawabet-altarafea.com CNAME .
@@ -112002,8 +111942,6 @@ themillionercasino.com CNAME .
 *.themillionercasino.com CNAME .
 themoneyfactory.com CNAME .
 *.themoneyfactory.com CNAME .
-themoonpalacecasino.com CNAME .
-*.themoonpalacecasino.com CNAME .
 thenationalnetworker.com CNAME .
 *.thenationalnetworker.com CNAME .
 theninecasino-gr.com CNAME .
@@ -112554,12 +112492,6 @@ titikbets.com CNAME .
 *.titikbets.com CNAME .
 tits-bet.com CNAME .
 *.tits-bet.com CNAME .
-titsbet-casino.com CNAME .
-*.titsbet-casino.com CNAME .
-titsbet-casinos.com CNAME .
-*.titsbet-casinos.com CNAME .
-titsbetcasino.com CNAME .
-*.titsbetcasino.com CNAME .
 tivobet-apostas-br.com CNAME .
 *.tivobet-apostas-br.com CNAME .
 tivobet-cassino-br.com CNAME .
@@ -112650,6 +112582,8 @@ tlcasino440.com CNAME .
 *.tlcasino440.com CNAME .
 tlcasino441.com CNAME .
 *.tlcasino441.com CNAME .
+tlcasino444.com CNAME .
+*.tlcasino444.com CNAME .
 tlcasino445.com CNAME .
 *.tlcasino445.com CNAME .
 tlcasino446.com CNAME .
@@ -113824,6 +113758,8 @@ tt1bet-x.com CNAME .
 *.tt1bet-x.com CNAME .
 tt88-bet.com CNAME .
 *.tt88-bet.com CNAME .
+tt99casino.com CNAME .
+*.tt99casino.com CNAME .
 tt99navi.com CNAME .
 *.tt99navi.com CNAME .
 ttbet-casino.com CNAME .
@@ -116940,8 +116876,12 @@ vaycasinorehberi2026.com CNAME .
 *.vaycasinorehberi2026.com CNAME .
 vaycasinoresmi-giris.com CNAME .
 *.vaycasinoresmi-giris.com CNAME .
+vaycasinorg2025.com CNAME .
+*.vaycasinorg2025.com CNAME .
 vaycasinotrgiris.com CNAME .
 *.vaycasinotrgiris.com CNAME .
+vaycasinovipadres.com CNAME .
+*.vaycasinovipadres.com CNAME .
 vb88.com CNAME .
 *.vb88.com CNAME .
 vbet.com CNAME .
@@ -122390,6 +122330,16 @@ xparibet.com CNAME .
 *.xparibet.com CNAME .
 xparibet-login.com CNAME .
 *.xparibet-login.com CNAME .
+xparibet-online.com CNAME .
+*.xparibet-online.com CNAME .
+xparibet-play.com CNAME .
+*.xparibet-play.com CNAME .
+xparibet-sport.com CNAME .
+*.xparibet-sport.com CNAME .
+xparibetsport.com CNAME .
+*.xparibetsport.com CNAME .
+xparibetsports.com CNAME .
+*.xparibetsports.com CNAME .
 xprcasino.com CNAME .
 *.xprcasino.com CNAME .
 xq59k4n.com CNAME .
@@ -122452,6 +122402,8 @@ xx88-vnslot.com CNAME .
 *.xx88-vnslot.com CNAME .
 xx88casinos.com CNAME .
 *.xx88casinos.com CNAME .
+xx8casino.com CNAME .
+*.xx8casino.com CNAME .
 xx8casino1.com CNAME .
 *.xx8casino1.com CNAME .
 xxbet-app.com CNAME .
@@ -125046,8 +124998,6 @@ slot.day CNAME .
 *.888-livecasino.de CNAME .
 888-online-casino.de CNAME .
 *.888-online-casino.de CNAME .
-888casino-de.de CNAME .
-*.888casino-de.de CNAME .
 888casino-germany.de CNAME .
 *.888casino-germany.de CNAME .
 888casinogermany.de CNAME .
@@ -127380,6 +127330,8 @@ casinolylive.de CNAME .
 *.casinolylive.de CNAME .
 casinolys.de CNAME .
 *.casinolys.de CNAME .
+casinomalina.de CNAME .
+*.casinomalina.de CNAME .
 casinomann.de CNAME .
 *.casinomann.de CNAME .
 casinomansion.de CNAME .
@@ -129772,8 +129724,6 @@ livetvcasino.de CNAME .
 *.livetvcasino.de CNAME .
 lizenzfreiecasinos.de CNAME .
 *.lizenzfreiecasinos.de CNAME .
-locowincasino-de.de CNAME .
-*.locowincasino-de.de CNAME .
 loewen-online-casino.de CNAME .
 *.loewen-online-casino.de CNAME .
 loewen-onlinecasino.de CNAME .
@@ -130736,6 +130686,8 @@ onlinecasino888.de CNAME .
 *.onlinecasino888.de CNAME .
 onlinecasinoadvice.de CNAME .
 *.onlinecasinoadvice.de CNAME .
+onlinecasinoauszahlungohneverifizierung.de CNAME .
+*.onlinecasinoauszahlungohneverifizierung.de CNAME .
 onlinecasinobaden-baden.de CNAME .
 *.onlinecasinobaden-baden.de CNAME .
 onlinecasinobautzen.de CNAME .
@@ -131464,8 +131416,6 @@ slotmafiacasinos.de CNAME .
 *.slotmafiacasinos.de CNAME .
 slotmagie.de CNAME .
 *.slotmagie.de CNAME .
-slotmagiecasino-de.de CNAME .
-*.slotmagiecasino-de.de CNAME .
 slotmagiecasinos.de CNAME .
 *.slotmagiecasinos.de CNAME .
 slotonlinecasino.de CNAME .
@@ -131658,8 +131608,6 @@ spinanias-casinos.de CNAME .
 *.spinanias-casinos.de CNAME .
 spinbaracasinos.de CNAME .
 *.spinbaracasinos.de CNAME .
-spinbettercasino-de.de CNAME .
-*.spinbettercasino-de.de CNAME .
 spinbountycasinos.de CNAME .
 *.spinbountycasinos.de CNAME .
 spinch-casino1.de CNAME .
@@ -131806,8 +131754,6 @@ strikeitluckycasino.de CNAME .
 *.strikeitluckycasino.de CNAME .
 stscasino.de CNAME .
 *.stscasino.de CNAME .
-stupidcasino-de.de CNAME .
-*.stupidcasino-de.de CNAME .
 sturmplay-casino.de CNAME .
 *.sturmplay-casino.de CNAME .
 suche-casino.de CNAME .
@@ -131826,8 +131772,6 @@ sungamecasino.de CNAME .
 *.sungamecasino.de CNAME .
 sunmaker.de CNAME .
 *.sunmaker.de CNAME .
-sunmakercasino-de.de CNAME .
-*.sunmakercasino-de.de CNAME .
 sunnacasino.de CNAME .
 *.sunnacasino.de CNAME .
 sunnycasino.de CNAME .
@@ -132700,6 +132644,8 @@ lyty.dev CNAME .
 *.lyty.dev CNAME .
 m88-th-casino.dev CNAME .
 *.m88-th-casino.dev CNAME .
+mcwcasino.dev CNAME .
+*.mcwcasino.dev CNAME .
 nenektogel.dev CNAME .
 *.nenektogel.dev CNAME .
 nenektogel4d.dev CNAME .
@@ -133360,8 +133306,6 @@ acrismatic.es CNAME .
 *.acrismatic.es CNAME .
 admiralbet.es CNAME .
 *.admiralbet.es CNAME .
-aerobetcasinos.es CNAME .
-*.aerobetcasinos.es CNAME .
 apuestas-deportivas.es CNAME .
 *.apuestas-deportivas.es CNAME .
 apuestasdecasino.es CNAME .
@@ -139914,10 +139858,6 @@ me88.global CNAME .
 *.me88.global CNAME .
 megacasinoworld.global CNAME .
 *.megacasinoworld.global CNAME .
-poker365.global CNAME .
-*.poker365.global CNAME .
-pokerbr.global CNAME .
-*.pokerbr.global CNAME .
 queen-casino.global CNAME .
 *.queen-casino.global CNAME .
 theufabet.global CNAME .
@@ -140512,6 +140452,8 @@ royalcasino.guru CNAME .
 *.royalcasino.guru CNAME .
 rtpcasino.guru CNAME .
 *.rtpcasino.guru CNAME .
+rtpinfoplayslots88.guru CNAME .
+*.rtpinfoplayslots88.guru CNAME .
 runacasino.guru CNAME .
 *.runacasino.guru CNAME .
 spincasino.guru CNAME .
@@ -141494,6 +141436,8 @@ holiganbet-direk.icu CNAME .
 *.holiganbet-direk.icu CNAME .
 holiganbet-linkimiz.icu CNAME .
 *.holiganbet-linkimiz.icu CNAME .
+holiganbet-seri.icu CNAME .
+*.holiganbet-seri.icu CNAME .
 hongkongpools.icu CNAME .
 *.hongkongpools.icu CNAME .
 ilotbetcryptocasinoreviews.icu CNAME .
@@ -141790,8 +141734,6 @@ pulibet-gunceladreslerim.icu CNAME .
 *.pulibet-gunceladreslerim.icu CNAME .
 pulibet-online-casinosu.icu CNAME .
 *.pulibet-online-casinosu.icu CNAME .
-pulibet-realsite.icu CNAME .
-*.pulibet-realsite.icu CNAME .
 pulibet-trguncelsite.icu CNAME .
 *.pulibet-trguncelsite.icu CNAME .
 pulibetgiris-gunceladres.icu CNAME .
@@ -143932,6 +143874,8 @@ melbet-affiliates.info CNAME .
 *.melbet-affiliates.info CNAME .
 member4d.info CNAME .
 *.member4d.info CNAME .
+mgamingcasino.info CNAME .
+*.mgamingcasino.info CNAME .
 mgorod.info CNAME .
 *.mgorod.info CNAME .
 mibet.info CNAME .
@@ -144096,8 +144040,6 @@ pokergoetter.info CNAME .
 *.pokergoetter.info CNAME .
 pokerinternet.info CNAME .
 *.pokerinternet.info CNAME .
-pokerrover.info CNAME .
-*.pokerrover.info CNAME .
 pokieslab.info CNAME .
 *.pokieslab.info CNAME .
 pokiesonline.info CNAME .
@@ -144154,8 +144096,6 @@ rindurtp.info CNAME .
 *.rindurtp.info CNAME .
 risha.info CNAME .
 *.risha.info CNAME .
-rivercreebets.info CNAME .
-*.rivercreebets.info CNAME .
 rocketplay-casinos.info CNAME .
 *.rocketplay-casinos.info CNAME .
 rocketplaycasinos.info CNAME .
@@ -146560,6 +146500,8 @@ zoccercasino-italy.it CNAME .
 *.zoccercasino-italy.it CNAME .
 zonagioco.it CNAME .
 *.zonagioco.it CNAME .
+casino.jetzt CNAME .
+*.casino.jetzt CNAME .
 drift-casino.jetzt CNAME .
 *.drift-casino.jetzt CNAME .
 flercasino.jetzt CNAME .
@@ -148596,8 +148538,6 @@ jojobet7.live CNAME .
 *.jojobet7.live CNAME .
 jojobetamp.live CNAME .
 *.jojobetamp.live CNAME .
-jojobett328.live CNAME .
-*.jojobett328.live CNAME .
 joker777.live CNAME .
 *.joker777.live CNAME .
 jotaslotsss.live CNAME .
@@ -149070,6 +149010,8 @@ spassinocasino.live CNAME .
 *.spassinocasino.live CNAME .
 spinago-casino.live CNAME .
 *.spinago-casino.live CNAME .
+spinbetter.live CNAME .
+*.spinbetter.live CNAME .
 spinkongcasino.live CNAME .
 *.spinkongcasino.live CNAME .
 spiritcasino.live CNAME .
@@ -150312,6 +150254,8 @@ r7casino-reg.lol CNAME .
 *.r7casino-reg.lol CNAME .
 r7casino602.lol CNAME .
 *.r7casino602.lol CNAME .
+rainbet.lol CNAME .
+*.rainbet.lol CNAME .
 rajabandot175jp.lol CNAME .
 *.rajabandot175jp.lol CNAME .
 rajabandot185jp.lol CNAME .
@@ -155608,8 +155552,6 @@ jeetcity-casinocasino.net CNAME .
 *.jeetcity-casinocasino.net CNAME .
 jellyslot-winpro05.net CNAME .
 *.jellyslot-winpro05.net CNAME .
-jetbets.net CNAME .
-*.jetbets.net CNAME .
 jetonrougecasino-fr.net CNAME .
 *.jetonrougecasino-fr.net CNAME .
 jettoncasino.net CNAME .
@@ -156482,8 +156424,6 @@ mundo-win.net CNAME .
 *.mundo-win.net CNAME .
 murasakie.net CNAME .
 *.murasakie.net CNAME .
-musicha.net CNAME .
-*.musicha.net CNAME .
 mvpwin555-slot.net CNAME .
 *.mvpwin555-slot.net CNAME .
 mx-pinup-casino.net CNAME .
@@ -156566,6 +156506,8 @@ neptune-casino.net CNAME .
 *.neptune-casino.net CNAME .
 neptunecasinoofficial.net CNAME .
 *.neptunecasinoofficial.net CNAME .
+net88casino.net CNAME .
+*.net88casino.net CNAME .
 netellercasinos.net CNAME .
 *.netellercasinos.net CNAME .
 nettcasinoer.net CNAME .
@@ -157512,8 +157454,6 @@ rocket-casino.net CNAME .
 *.rocket-casino.net CNAME .
 rocketrichescasino-no.net CNAME .
 *.rocketrichescasino-no.net CNAME .
-rockezine.net CNAME .
-*.rockezine.net CNAME .
 rockwin-aussie.net CNAME .
 *.rockwin-aussie.net CNAME .
 rodeo-slot-casino.net CNAME .
@@ -161356,16 +161296,12 @@ betscorebet.online CNAME .
 *.betscorebet.online CNAME .
 betsirgiris.online CNAME .
 *.betsirgiris.online CNAME .
-betsmny.online CNAME .
-*.betsmny.online CNAME .
 betspree.online CNAME .
 *.betspree.online CNAME .
 betssonbet.online CNAME .
 *.betssonbet.online CNAME .
 betsuls.online CNAME .
 *.betsuls.online CNAME .
-betsways.online CNAME .
-*.betsways.online CNAME .
 betsycornell-massagetherapy.online CNAME .
 *.betsycornell-massagetherapy.online CNAME .
 bettejo-armacao.online CNAME .
@@ -162176,6 +162112,8 @@ jagobet777.online CNAME .
 *.jagobet777.online CNAME .
 jagoledakvegas.online CNAME .
 *.jagoledakvegas.online CNAME .
+jallacasino.online CNAME .
+*.jallacasino.online CNAME .
 jammycasino.online CNAME .
 *.jammycasino.online CNAME .
 jammyslots.online CNAME .
@@ -162728,8 +162666,6 @@ pokerbortp.online CNAME .
 *.pokerbortp.online CNAME .
 pokerbotarena.online CNAME .
 *.pokerbotarena.online CNAME .
-pokerbrasil.online CNAME .
-*.pokerbrasil.online CNAME .
 pokerbud.online CNAME .
 *.pokerbud.online CNAME .
 pokerdom-2026.online CNAME .
@@ -162748,8 +162684,6 @@ pokerpoker.online CNAME .
 *.pokerpoker.online CNAME .
 pokerroulette.online CNAME .
 *.pokerroulette.online CNAME .
-pokerrover.online CNAME .
-*.pokerrover.online CNAME .
 pokerskills.online CNAME .
 *.pokerskills.online CNAME .
 pokerstarsalternativen.online CNAME .
@@ -164708,6 +164642,8 @@ betdawg-casino.org CNAME .
 *.betdawg-casino.org CNAME .
 betdawgcasino.org CNAME .
 *.betdawgcasino.org CNAME .
+betebetdestek.org CNAME .
+*.betebetdestek.org CNAME .
 betflarecasinos.org CNAME .
 *.betflarecasinos.org CNAME .
 betflix-168.org CNAME .
@@ -168832,6 +168768,8 @@ stlcoin.org CNAME .
 *.stlcoin.org CNAME .
 stone-vegas-casino.org CNAME .
 *.stone-vegas-casino.org CNAME .
+stopbigbrothermd.org CNAME .
+*.stopbigbrothermd.org CNAME .
 strategicpoker.org CNAME .
 *.strategicpoker.org CNAME .
 streetwisepoker.org CNAME .
@@ -170782,8 +170720,6 @@ rabonascasino.pl CNAME .
 *.rabonascasino.pl CNAME .
 red-casino.pl CNAME .
 *.red-casino.pl CNAME .
-redracer-casino.pl CNAME .
-*.redracer-casino.pl CNAME .
 reelscasino.pl CNAME .
 *.reelscasino.pl CNAME .
 revolution-casino.pl CNAME .
@@ -176034,6 +175970,8 @@ c4g.poker CNAME .
 *.c4g.poker CNAME .
 c50.poker CNAME .
 *.c50.poker CNAME .
+c54.poker CNAME .
+*.c54.poker CNAME .
 c5421.poker CNAME .
 *.c5421.poker CNAME .
 c54222.poker CNAME .
@@ -176424,8 +176362,6 @@ come.poker CNAME .
 *.come.poker CNAME .
 conga6868.poker CNAME .
 *.conga6868.poker CNAME .
-coralcoast.poker CNAME .
-*.coralcoast.poker CNAME .
 cp1.poker CNAME .
 *.cp1.poker CNAME .
 cp3.poker CNAME .
@@ -177624,8 +177560,6 @@ fb3.poker CNAME .
 *.fb3.poker CNAME .
 fb555.poker CNAME .
 *.fb555.poker CNAME .
-fb68.poker CNAME .
-*.fb68.poker CNAME .
 fb68com.poker CNAME .
 *.fb68com.poker CNAME .
 fb68vn.poker CNAME .
@@ -180228,8 +180162,6 @@ ku9i.poker CNAME .
 *.ku9i.poker CNAME .
 kuapp.poker CNAME .
 *.kuapp.poker CNAME .
-kuber.poker CNAME .
-*.kuber.poker CNAME .
 kubet.poker CNAME .
 *.kubet.poker CNAME .
 kubet2026.poker CNAME .
@@ -181700,6 +181632,8 @@ ok89.poker CNAME .
 *.ok89.poker CNAME .
 ok898.poker CNAME .
 *.ok898.poker CNAME .
+ok9.poker CNAME .
+*.ok9.poker CNAME .
 ok910.poker CNAME .
 *.ok910.poker CNAME .
 ok92.poker CNAME .
@@ -182362,8 +182296,6 @@ pu88.poker CNAME .
 *.pu88.poker CNAME .
 pu888.poker CNAME .
 *.pu888.poker CNAME .
-pub.poker CNAME .
-*.pub.poker CNAME .
 pv66.poker CNAME .
 *.pv66.poker CNAME .
 pv888.poker CNAME .
@@ -185026,8 +184958,6 @@ win99.poker CNAME .
 *.win99.poker CNAME .
 win99club.poker CNAME .
 *.win99club.poker CNAME .
-winadda.poker CNAME .
-*.winadda.poker CNAME .
 winbaje.poker CNAME .
 *.winbaje.poker CNAME .
 winbd12.poker CNAME .
@@ -186204,14 +186134,6 @@ goldwin678-ertepe.pro CNAME .
 *.goldwin678-ertepe.pro CNAME .
 goodmancasino.pro CNAME .
 *.goodmancasino.pro CNAME .
-grandpashabet-2025.pro CNAME .
-*.grandpashabet-2025.pro CNAME .
-grandpashabet-derler.pro CNAME .
-*.grandpashabet-derler.pro CNAME .
-grandpashabet-gir.pro CNAME .
-*.grandpashabet-gir.pro CNAME .
-grandpashabet-link.pro CNAME .
-*.grandpashabet-link.pro CNAME .
 grandpashabet-resmi.pro CNAME .
 *.grandpashabet-resmi.pro CNAME .
 grandpashabet-tr.pro CNAME .
@@ -186786,6 +186708,8 @@ zimplercasinos.pro CNAME .
 *.zimplercasinos.pro CNAME .
 zoomacasino-vhod.pro CNAME .
 *.zoomacasino-vhod.pro CNAME .
+zoomecasino.pro CNAME .
+*.zoomecasino.pro CNAME .
 1131sport.promo CNAME .
 *.1131sport.promo CNAME .
 1xslots.promo CNAME .
@@ -186976,6 +186900,8 @@ finpecia.quest CNAME .
 *.finpecia.quest CNAME .
 go-medusa88.quest CNAME .
 *.go-medusa88.quest CNAME .
+gonzos.quest CNAME .
+*.gonzos.quest CNAME .
 jitutoto.quest CNAME .
 *.jitutoto.quest CNAME .
 komunitas-halobet.quest CNAME .
@@ -187296,6 +187222,8 @@ betseven.ro CNAME .
 *.betseven.ro CNAME .
 beturi.ro CNAME .
 *.beturi.ro CNAME .
+bilion.ro CNAME .
+*.bilion.ro CNAME .
 bogdancazino.ro CNAME .
 *.bogdancazino.ro CNAME .
 bonusuricasino.ro CNAME .
@@ -187316,6 +187244,8 @@ sportingbetcasino.com.ro CNAME .
 *.sportingbetcasino.com.ro CNAME .
 conticazino.ro CNAME .
 *.conticazino.ro CNAME .
+coolcasino.ro CNAME .
+*.coolcasino.ro CNAME .
 crown-shining.ro CNAME .
 *.crown-shining.ro CNAME .
 don.ro CNAME .
@@ -189136,6 +189066,8 @@ winwinbd.run CNAME .
 *.winwinbd.run CNAME .
 wowbet.run CNAME .
 *.wowbet.run CNAME .
+zbet.run CNAME .
+*.zbet.run CNAME .
 zbets.run CNAME .
 *.zbets.run CNAME .
 betpawa.rw CNAME .
@@ -189172,8 +189104,6 @@ ufabett.sale CNAME .
 *.1-win-oficial.sbs CNAME .
 10-euro-gratis-casino.sbs CNAME .
 *.10-euro-gratis-casino.sbs CNAME .
-1812casino.sbs CNAME .
-*.1812casino.sbs CNAME .
 1million-wins.sbs CNAME .
 *.1million-wins.sbs CNAME .
 1win-0jlr.sbs CNAME .
@@ -190154,8 +190084,6 @@ casino-19945.sbs CNAME .
 *.casino-19945.sbs CNAME .
 casino-2008gg.sbs CNAME .
 *.casino-2008gg.sbs CNAME .
-casino-2026-116.sbs CNAME .
-*.casino-2026-116.sbs CNAME .
 casino-2026-137.sbs CNAME .
 *.casino-2026-137.sbs CNAME .
 casino-2026-152.sbs CNAME .
@@ -195206,8 +195134,6 @@ british-top-slots.site CNAME .
 *.british-top-slots.site CNAME .
 britsinocasino.site CNAME .
 *.britsinocasino.site CNAME .
-brug-winsdal.site CNAME .
-*.brug-winsdal.site CNAME .
 brunospinscasino.site CNAME .
 *.brunospinscasino.site CNAME .
 buahmanggamuda.site CNAME .
@@ -195568,12 +195494,8 @@ grandbetting9.site CNAME .
 *.grandbetting9.site CNAME .
 grandbettinggir.site CNAME .
 *.grandbettinggir.site CNAME .
-grandpashabet01438.site CNAME .
-*.grandpashabet01438.site CNAME .
 grandpashabet2158.site CNAME .
 *.grandpashabet2158.site CNAME .
-grandpashabet2159.site CNAME .
-*.grandpashabet2159.site CNAME .
 grandpashabet2166.site CNAME .
 *.grandpashabet2166.site CNAME .
 grandpashabet2259.site CNAME .
@@ -196260,8 +196182,6 @@ pulibet-app.site CNAME .
 *.pulibet-app.site CNAME .
 pulibet-giris.site CNAME .
 *.pulibet-giris.site CNAME .
-pulibet-official.site CNAME .
-*.pulibet-official.site CNAME .
 putrisalju.site CNAME .
 *.putrisalju.site CNAME .
 puzzleslots.site CNAME .
@@ -197620,6 +197540,8 @@ betmgm-vipwins.store CNAME .
 *.betmgm-vipwins.store CNAME .
 betreuung-knobloch.store CNAME .
 *.betreuung-knobloch.store CNAME .
+bets10.store CNAME .
+*.bets10.store CNAME .
 betstream.store CNAME .
 *.betstream.store CNAME .
 better-future.store CNAME .
@@ -197638,8 +197560,6 @@ ca-slots.store CNAME .
 *.ca-slots.store CNAME .
 canada-casino-online.store CNAME .
 *.canada-casino-online.store CNAME .
-casino51.store CNAME .
-*.casino51.store CNAME .
 casinofreebonus.store CNAME .
 *.casinofreebonus.store CNAME .
 casinoparsian.store CNAME .
@@ -200124,6 +200044,8 @@ cacatoto.tools CNAME .
 *.1wincasinomaxi.top CNAME .
 1wincasinomy.top CNAME .
 *.1wincasinomy.top CNAME .
+1wincasinonem.top CNAME .
+*.1wincasinonem.top CNAME .
 1wincasinonme.top CNAME .
 *.1wincasinonme.top CNAME .
 1winmaxcasino.top CNAME .
@@ -200134,6 +200056,8 @@ cacatoto.tools CNAME .
 *.1winslots253.top CNAME .
 1wintop1casino.top CNAME .
 *.1wintop1casino.top CNAME .
+1wintopcasino.top CNAME .
+*.1wintopcasino.top CNAME .
 1x-casino8487.top CNAME .
 *.1x-casino8487.top CNAME .
 1x-casino8564.top CNAME .
@@ -200522,6 +200446,8 @@ cacatoto.tools CNAME .
 *.1xbet-bpua.top CNAME .
 1xbet-bqe71.top CNAME .
 *.1xbet-bqe71.top CNAME .
+1xbet-bsi3.top CNAME .
+*.1xbet-bsi3.top CNAME .
 1xbet-btev.top CNAME .
 *.1xbet-btev.top CNAME .
 1xbet-bth.top CNAME .
@@ -201672,6 +201598,8 @@ cacatoto.tools CNAME .
 *.1xbet-pkrg.top CNAME .
 1xbet-plls.top CNAME .
 *.1xbet-plls.top CNAME .
+1xbet-pnl.top CNAME .
+*.1xbet-pnl.top CNAME .
 1xbet-pozy.top CNAME .
 *.1xbet-pozy.top CNAME .
 1xbet-ppb67.top CNAME .
@@ -203266,6 +203194,8 @@ beef-casino9490.top CNAME .
 *.beef-casino9490.top CNAME .
 beefcasino043.top CNAME .
 *.beefcasino043.top CNAME .
+beefcasinoo2.top CNAME .
+*.beefcasinoo2.top CNAME .
 beer-casino-bjh.top CNAME .
 *.beer-casino-bjh.top CNAME .
 beer-casino-bsn.top CNAME .
@@ -203316,8 +203246,6 @@ bet-cio-trgiris.top CNAME .
 *.bet-cio-trgiris.top CNAME .
 bet-club47.top CNAME .
 *.bet-club47.top CNAME .
-bet-gunceli.top CNAME .
-*.bet-gunceli.top CNAME .
 bet-nacional.top CNAME .
 *.bet-nacional.top CNAME .
 bet-on-sport.top CNAME .
@@ -203352,8 +203280,6 @@ betci-guncelgirisi.top CNAME .
 *.betci-guncelgirisi.top CNAME .
 betcio-girisitek.top CNAME .
 *.betcio-girisitek.top CNAME .
-betcio-kazan.top CNAME .
-*.betcio-kazan.top CNAME .
 betcio-mobiladresi.top CNAME .
 *.betcio-mobiladresi.top CNAME .
 betcio-netgiris.top CNAME .
@@ -204108,8 +204034,6 @@ casino4w.top CNAME .
 *.casino4w.top CNAME .
 casino51.top CNAME .
 *.casino51.top CNAME .
-casino5697ww.top CNAME .
-*.casino5697ww.top CNAME .
 casino666gg.top CNAME .
 *.casino666gg.top CNAME .
 casino67l.top CNAME .
@@ -206472,8 +206396,6 @@ legrandcasinobitola.top CNAME .
 *.legrandcasinobitola.top CNAME .
 legzo-casino-it6.top CNAME .
 *.legzo-casino-it6.top CNAME .
-legzo-casino-sport17.top CNAME .
-*.legzo-casino-sport17.top CNAME .
 legzo-casino10.top CNAME .
 *.legzo-casino10.top CNAME .
 legzocasino-2054.top CNAME .
@@ -206818,6 +206740,8 @@ matbet-turkey.top CNAME .
 *.matbet-turkey.top CNAME .
 matic4d.top CNAME .
 *.matic4d.top CNAME .
+mavibetcasino-tr.top CNAME .
+*.mavibetcasino-tr.top CNAME .
 max-casino-afv.top CNAME .
 *.max-casino-afv.top CNAME .
 max-casino-cvp.top CNAME .
@@ -210264,8 +210188,6 @@ pulibet-newgiris.top CNAME .
 *.pulibet-newgiris.top CNAME .
 pulibet-onlinetelegram.top CNAME .
 *.pulibet-onlinetelegram.top CNAME .
-pulibet-resmi2.top CNAME .
-*.pulibet-resmi2.top CNAME .
 pulibet-resmiadres-girisi.top CNAME .
 *.pulibet-resmiadres-girisi.top CNAME .
 pulibet-resmigir.top CNAME .
@@ -215368,6 +215290,8 @@ playrainbet.us CNAME .
 *.playrainbet.us CNAME .
 poker88cuan.us CNAME .
 *.poker88cuan.us CNAME .
+pokerdom.us CNAME .
+*.pokerdom.us CNAME .
 rainbet.us CNAME .
 *.rainbet.us CNAME .
 rajabet-789.us CNAME .
@@ -216704,8 +216628,6 @@ jun15.vip CNAME .
 *.jun15.vip CNAME .
 k36518.vip CNAME .
 *.k36518.vip CNAME .
-k9443.vip CNAME .
-*.k9443.vip CNAME .
 k975.vip CNAME .
 *.k975.vip CNAME .
 kavbet-erisim.vip CNAME .
@@ -219576,8 +219498,6 @@ sun6.win CNAME .
 *.sun6.win CNAME .
 suncitycasino.win CNAME .
 *.suncitycasino.win CNAME .
-sunwin01.win CNAME .
-*.sunwin01.win CNAME .
 sykaaa-casino-vhod.win CNAME .
 *.sykaaa-casino-vhod.win CNAME .
 take-bet.win CNAME .
@@ -220502,8 +220422,6 @@ realpreman69.xn--q9jyb4c CNAME .
 *.1311grandpashabet.xyz CNAME .
 168win-wins.xyz CNAME .
 *.168win-wins.xyz CNAME .
-1967jojobet.xyz CNAME .
-*.1967jojobet.xyz CNAME .
 1969jojobet.xyz CNAME .
 *.1969jojobet.xyz CNAME .
 1as.xyz CNAME .
@@ -220558,6 +220476,8 @@ realpreman69.xn--q9jyb4c CNAME .
 *.1xbet-2z.xyz CNAME .
 1xbet-4157.xyz CNAME .
 *.1xbet-4157.xyz CNAME .
+1xbet-4t.xyz CNAME .
+*.1xbet-4t.xyz CNAME .
 1xbet-6rp.xyz CNAME .
 *.1xbet-6rp.xyz CNAME .
 1xbet-7o.xyz CNAME .
@@ -220698,6 +220618,8 @@ realpreman69.xn--q9jyb4c CNAME .
 *.88mega.xyz CNAME .
 8xbetslot.xyz CNAME .
 *.8xbetslot.xyz CNAME .
+99grouptogel.xyz CNAME .
+*.99grouptogel.xyz CNAME .
 9winghoki88.xyz CNAME .
 *.9winghoki88.xyz CNAME .
 a1barbar.xyz CNAME .
@@ -221608,6 +221530,8 @@ betsrollup.xyz CNAME .
 *.betsrollup.xyz CNAME .
 betsrouter.xyz CNAME .
 *.betsrouter.xyz CNAME .
+betstamppg.xyz CNAME .
+*.betstamppg.xyz CNAME .
 betstargate.xyz CNAME .
 *.betstargate.xyz CNAME .
 betstarknet.xyz CNAME .
@@ -221624,6 +221548,8 @@ betstpt.xyz CNAME .
 *.betstpt.xyz CNAME .
 betstrax.xyz CNAME .
 *.betstrax.xyz CNAME .
+betsubsocial.xyz CNAME .
+*.betsubsocial.xyz CNAME .
 betsui.xyz CNAME .
 *.betsui.xyz CNAME .
 betsun.xyz CNAME .
@@ -222010,8 +221936,6 @@ casino1top.xyz CNAME .
 *.casino1top.xyz CNAME .
 casino345.xyz CNAME .
 *.casino345.xyz CNAME .
-casino51.xyz CNAME .
-*.casino51.xyz CNAME .
 casinoads.xyz CNAME .
 *.casinoads.xyz CNAME .
 casinoaest.xyz CNAME .
@@ -222028,6 +221952,8 @@ casinoapi3.xyz CNAME .
 *.casinoapi3.xyz CNAME .
 casinoapt.xyz CNAME .
 *.casinoapt.xyz CNAME .
+casinoasi.xyz CNAME .
+*.casinoasi.xyz CNAME .
 casinoava.xyz CNAME .
 *.casinoava.xyz CNAME .
 casinoavalanche.xyz CNAME .
@@ -222068,6 +221994,8 @@ casinochampions.xyz CNAME .
 *.casinochampions.xyz CNAME .
 casinochip.xyz CNAME .
 *.casinochip.xyz CNAME .
+casinocompute.xyz CNAME .
+*.casinocompute.xyz CNAME .
 casinoconsensys.xyz CNAME .
 *.casinoconsensys.xyz CNAME .
 casinocosmos.xyz CNAME .
@@ -222160,6 +222088,8 @@ casinoiris.xyz CNAME .
 *.casinoiris.xyz CNAME .
 casinojoy.xyz CNAME .
 *.casinojoy.xyz CNAME .
+casinokava.xyz CNAME .
+*.casinokava.xyz CNAME .
 casinokeystone.xyz CNAME .
 *.casinokeystone.xyz CNAME .
 casinokonger.xyz CNAME .
@@ -222640,6 +222570,8 @@ d3w4pok3rwin.xyz CNAME .
 *.d3w4pok3rwin.xyz CNAME .
 d3w4pokerking.xyz CNAME .
 *.d3w4pokerking.xyz CNAME .
+dabets.xyz CNAME .
+*.dabets.xyz CNAME .
 daddy-slot.xyz CNAME .
 *.daddy-slot.xyz CNAME .
 daddy-slots.xyz CNAME .
@@ -222948,6 +222880,8 @@ duitharumku.xyz CNAME .
 *.duitharumku.xyz CNAME .
 dumpanalog.xyz CNAME .
 *.dumpanalog.xyz CNAME .
+dunecasino.xyz CNAME .
+*.dunecasino.xyz CNAME .
 dunia-bet.xyz CNAME .
 *.dunia-bet.xyz CNAME .
 duniaking.xyz CNAME .
@@ -223000,6 +222934,10 @@ edwinslot-amp.xyz CNAME .
 *.edwinslot-amp.xyz CNAME .
 efekjitu-ong.xyz CNAME .
 *.efekjitu-ong.xyz CNAME .
+egldbets.xyz CNAME .
+*.egldbets.xyz CNAME .
+egldcasino.xyz CNAME .
+*.egldcasino.xyz CNAME .
 egpbets.xyz CNAME .
 *.egpbets.xyz CNAME .
 egpcasino.xyz CNAME .
@@ -223162,8 +223100,6 @@ festinger.xyz CNAME .
 *.festinger.xyz CNAME .
 fetbets.xyz CNAME .
 *.fetbets.xyz CNAME .
-fetcasino.xyz CNAME .
-*.fetcasino.xyz CNAME .
 fhebets.xyz CNAME .
 *.fhebets.xyz CNAME .
 fhecasino.xyz CNAME .
@@ -223180,6 +223116,8 @@ fiestaemas.xyz CNAME .
 *.fiestaemas.xyz CNAME .
 filbets.xyz CNAME .
 *.filbets.xyz CNAME .
+filecoincasino.xyz CNAME .
+*.filecoincasino.xyz CNAME .
 findbets.xyz CNAME .
 *.findbets.xyz CNAME .
 fiobets.xyz CNAME .
@@ -223316,6 +223254,10 @@ fwufabet.xyz CNAME .
 *.fwufabet.xyz CNAME .
 fxbets.xyz CNAME .
 *.fxbets.xyz CNAME .
+fxsbets.xyz CNAME .
+*.fxsbets.xyz CNAME .
+fxscasino.xyz CNAME .
+*.fxscasino.xyz CNAME .
 g2g2k-bet.xyz CNAME .
 *.g2g2k-bet.xyz CNAME .
 gacoanbonyo.xyz CNAME .
@@ -223728,6 +223670,8 @@ holobets.xyz CNAME .
 *.holobets.xyz CNAME .
 holocasino.xyz CNAME .
 *.holocasino.xyz CNAME .
+holyslots88.xyz CNAME .
+*.holyslots88.xyz CNAME .
 homebets.xyz CNAME .
 *.homebets.xyz CNAME .
 hopbets.xyz CNAME .
@@ -224622,6 +224566,8 @@ lanista-casino.xyz CNAME .
 *.lanista-casino.xyz CNAME .
 lapakok.xyz CNAME .
 *.lapakok.xyz CNAME .
+largebets.xyz CNAME .
+*.largebets.xyz CNAME .
 larutmalam.xyz CNAME .
 *.larutmalam.xyz CNAME .
 laskarjus.xyz CNAME .
@@ -224802,6 +224748,8 @@ liveskorsuper.xyz CNAME .
 *.liveskorsuper.xyz CNAME .
 liveskortanda.xyz CNAME .
 *.liveskortanda.xyz CNAME .
+localbets.xyz CNAME .
+*.localbets.xyz CNAME .
 loginshopi.xyz CNAME .
 *.loginshopi.xyz CNAME .
 lokamanis.xyz CNAME .
@@ -225018,6 +224966,8 @@ mancingrezeki.xyz CNAME .
 *.mancingrezeki.xyz CNAME .
 mancingrupiah.xyz CNAME .
 *.mancingrupiah.xyz CNAME .
+mangabets.xyz CNAME .
+*.mangabets.xyz CNAME .
 manisanku.xyz CNAME .
 *.manisanku.xyz CNAME .
 mantabets.xyz CNAME .
@@ -225566,6 +225516,8 @@ novbets.xyz CNAME .
 *.novbets.xyz CNAME .
 novel-windpost.xyz CNAME .
 *.novel-windpost.xyz CNAME .
+nubets.xyz CNAME .
+*.nubets.xyz CNAME .
 nutbets.xyz CNAME .
 *.nutbets.xyz CNAME .
 nyamandiprs.xyz CNAME .
@@ -225692,6 +225644,8 @@ orangemimpi.xyz CNAME .
 *.orangemimpi.xyz CNAME .
 orawinwin.xyz CNAME .
 *.orawinwin.xyz CNAME .
+orcbets.xyz CNAME .
+*.orcbets.xyz CNAME .
 orebets.xyz CNAME .
 *.orebets.xyz CNAME .
 orientcasino.xyz CNAME .
@@ -226102,6 +226056,8 @@ pokercatalyst.xyz CNAME .
 *.pokercatalyst.xyz CNAME .
 pokerclub88dev.xyz CNAME .
 *.pokerclub88dev.xyz CNAME .
+pokerdapp.xyz CNAME .
+*.pokerdapp.xyz CNAME .
 pokerdom-cm7.xyz CNAME .
 *.pokerdom-cm7.xyz CNAME .
 pokerdombonus.xyz CNAME .
@@ -226138,6 +226094,8 @@ pokernet1.xyz CNAME .
 *.pokernet1.xyz CNAME .
 pokerpandora.xyz CNAME .
 *.pokerpandora.xyz CNAME .
+pokerplay.xyz CNAME .
+*.pokerplay.xyz CNAME .
 pokerpulsa388.xyz CNAME .
 *.pokerpulsa388.xyz CNAME .
 pokerpulsa77.xyz CNAME .
@@ -226392,6 +226350,8 @@ ramencasino-cbhz.xyz CNAME .
 *.ramencasino-cbhz.xyz CNAME .
 rank1astronot777.xyz CNAME .
 *.rank1astronot777.xyz CNAME .
+raricasino.xyz CNAME .
+*.raricasino.xyz CNAME .
 rateslotwinn.xyz CNAME .
 *.rateslotwinn.xyz CNAME .
 ratu77.xyz CNAME .
@@ -226524,6 +226484,8 @@ ro77pokerdom.xyz CNAME .
 *.ro77pokerdom.xyz CNAME .
 robbet.xyz CNAME .
 *.robbet.xyz CNAME .
+robonomicsbets.xyz CNAME .
+*.robonomicsbets.xyz CNAME .
 robotbets.xyz CNAME .
 *.robotbets.xyz CNAME .
 robotids.xyz CNAME .
@@ -227362,6 +227324,8 @@ staragain.xyz CNAME .
 *.staragain.xyz CNAME .
 stardacasino.xyz CNAME .
 *.stardacasino.xyz CNAME .
+stargatebets.xyz CNAME .
+*.stargatebets.xyz CNAME .
 starindahslot.xyz CNAME .
 *.starindahslot.xyz CNAME .
 starkbets.xyz CNAME .
@@ -227536,8 +227500,6 @@ talkbets.xyz CNAME .
 *.talkbets.xyz CNAME .
 tambangbudi.xyz CNAME .
 *.tambangbudi.xyz CNAME .
-tambetnetxyz.xyz CNAME .
-*.tambetnetxyz.xyz CNAME .
 tanggasgp.xyz CNAME .
 *.tanggasgp.xyz CNAME .
 tantenagajitu.xyz CNAME .
@@ -228442,6 +228404,8 @@ wavecasinos.xyz CNAME .
 *.wavecasinos.xyz CNAME .
 wavesbets.xyz CNAME .
 *.wavesbets.xyz CNAME .
+waveslots.xyz CNAME .
+*.waveslots.xyz CNAME .
 waxpbets.xyz CNAME .
 *.waxpbets.xyz CNAME .
 wazdanslots.xyz CNAME .
@@ -228576,6 +228540,8 @@ woobets.xyz CNAME .
 *.woobets.xyz CNAME .
 woodcasino.xyz CNAME .
 *.woodcasino.xyz CNAME .
+woonetworkbets.xyz CNAME .
+*.woonetworkbets.xyz CNAME .
 world-bet.xyz CNAME .
 *.world-bet.xyz CNAME .
 world-casino-3d.xyz CNAME .
@@ -228730,6 +228696,8 @@ zatvip.xyz CNAME .
 *.zatvip.xyz CNAME .
 zcashbets.xyz CNAME .
 *.zcashbets.xyz CNAME .
+zcashcasino.xyz CNAME .
+*.zcashcasino.xyz CNAME .
 zeancasino.xyz CNAME .
 *.zeancasino.xyz CNAME .
 zebrajp.xyz CNAME .
@@ -228756,6 +228724,10 @@ zghmnilmaa.xyz CNAME .
 *.zghmnilmaa.xyz CNAME .
 zigzagrtp.xyz CNAME .
 *.zigzagrtp.xyz CNAME .
+zilcasino.xyz CNAME .
+*.zilcasino.xyz CNAME .
+zinbets.xyz CNAME .
+*.zinbets.xyz CNAME .
 zipcasino.xyz CNAME .
 *.zipcasino.xyz CNAME .
 zkchannelbets.xyz CNAME .
