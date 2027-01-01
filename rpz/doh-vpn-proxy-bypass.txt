@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798672440 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798790700 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Encrypted DNS/VPN/Tor/Proxy Bypass - stop people from sneaking around your DNS!
@@ -10,10 +10,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 23:14 UTC
-; Version: 2026.1230.2314.29
+; Last modified: 01 Jan 2027 08:05 UTC
+; Version: 2027.0101.0805.52
 ; Syntax: RPZ
-; Number of entries: 30838
+; Number of entries: 30850
 ;
 bebra.ac CNAME .
 *.bebra.ac CNAME .
@@ -2129,6 +2129,8 @@ dns.beardic.cn CNAME .
 *.dns.beardic.cn CNAME .
 adguard.beliefanx.cn CNAME .
 *.adguard.beliefanx.cn CNAME .
+bmjwk.cn CNAME .
+*.bmjwk.cn CNAME .
 bmksmmb.cn CNAME .
 *.bmksmmb.cn CNAME .
 cofowhs.cn CNAME .
@@ -2207,6 +2209,10 @@ getmalus.cn CNAME .
 *.getmalus.cn CNAME .
 gzyabio.cn CNAME .
 *.gzyabio.cn CNAME .
+haidecihang.cn CNAME .
+*.haidecihang.cn CNAME .
+heala.cn CNAME .
+*.heala.cn CNAME .
 hndaocaorenly.cn CNAME .
 *.hndaocaorenly.cn CNAME .
 doh.hugang8.cn CNAME .
@@ -7107,8 +7113,6 @@ getssid.com CNAME .
 *.getssid.com CNAME .
 gettwifi.com CNAME .
 *.gettwifi.com CNAME .
-getusvpn.com CNAME .
-*.getusvpn.com CNAME .
 getvpngn.com CNAME .
 *.getvpngn.com CNAME .
 getvpnx.com CNAME .
@@ -8429,8 +8433,6 @@ justmysockss.com CNAME .
 *.justmysockss.com CNAME .
 justmysorks.com CNAME .
 *.justmysorks.com CNAME .
-jutblnlp.com CNAME .
-*.jutblnlp.com CNAME .
 juzi66.com CNAME .
 *.juzi66.com CNAME .
 juzi69.com CNAME .
@@ -8979,8 +8981,6 @@ kuailianvsvpn.com CNAME .
 *.kuailianvsvpn.com CNAME .
 kuailianvv.com CNAME .
 *.kuailianvv.com CNAME .
-kuailianx.com CNAME .
-*.kuailianx.com CNAME .
 kuailiian.com CNAME .
 *.kuailiian.com CNAME .
 kuailkian.com CNAME .
@@ -9941,6 +9941,8 @@ ndaccount.com CNAME .
 *.ndaccount.com CNAME .
 nebulaholding.com CNAME .
 *.nebulaholding.com CNAME .
+neelproxy.com CNAME .
+*.neelproxy.com CNAME .
 neiroproxy.com CNAME .
 *.neiroproxy.com CNAME .
 neodon-vpn.com CNAME .
@@ -11163,6 +11165,8 @@ robovpn.com CNAME .
 *.robovpn.com CNAME .
 rock1314.com CNAME .
 *.rock1314.com CNAME .
+rocketprox.com CNAME .
+*.rocketprox.com CNAME .
 rockwhisper.com CNAME .
 *.rockwhisper.com CNAME .
 dns.rogpurs.com CNAME .
@@ -12991,8 +12995,6 @@ vsbdgef.com CNAME .
 *.vsbdgef.com CNAME .
 vsphone.com CNAME .
 *.vsphone.com CNAME .
-vtbimdkh.com CNAME .
-*.vtbimdkh.com CNAME .
 vthiawvu.com CNAME .
 *.vthiawvu.com CNAME .
 vundekra.com CNAME .
@@ -13167,6 +13169,8 @@ witopia.com CNAME .
 *.witopia.com CNAME .
 witopiavpn.com CNAME .
 *.witopiavpn.com CNAME .
+wizardgain.com CNAME .
+*.wizardgain.com CNAME .
 wjpiwixm.com CNAME .
 *.wjpiwixm.com CNAME .
 wkor3yiac4.com CNAME .
@@ -13745,6 +13749,8 @@ zgcvpn.com CNAME .
 *.zgcvpn.com CNAME .
 zgproxy.com CNAME .
 *.zgproxy.com CNAME .
+asleep.zhangmuru.com CNAME .
+*.asleep.zhangmuru.com CNAME .
 httpdns.zhihu.com CNAME .
 *.httpdns.zhihu.com CNAME .
 zhudedafeiji.com CNAME .
@@ -15277,6 +15283,8 @@ pdns1.n00b.fr CNAME .
 *.pdns1.n00b.fr CNAME .
 vpn.nbvalente.fr CNAME .
 *.vpn.nbvalente.fr CNAME .
+dns.nicolas-dorriere.fr CNAME .
+*.dns.nicolas-dorriere.fr CNAME .
 doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr CNAME .
 *.doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr CNAME .
 nordvpn.fr CNAME .
@@ -16027,8 +16035,6 @@ unblocked.id CNAME .
 *.unblocked.id CNAME .
 dns.walker.id CNAME .
 *.dns.walker.id CNAME .
-dns6.web.id CNAME .
-*.dns6.web.id CNAME .
 dns.engineer.web.id CNAME .
 *.dns.engineer.web.id CNAME .
 dns.jsd.web.id CNAME .
@@ -16597,6 +16603,8 @@ gr.skrsteam.info CNAME .
 *.gr.skrsteam.info CNAME .
 skynetwork.info CNAME .
 *.skynetwork.info CNAME .
+sova-vpn.info CNAME .
+*.sova-vpn.info CNAME .
 speedcat.info CNAME .
 *.speedcat.info CNAME .
 speedstream.info CNAME .
@@ -16913,6 +16921,8 @@ getgrass.io CNAME .
 *.getgrass.io CNAME .
 getmdl.io CNAME .
 *.getmdl.io CNAME .
+ghproxy.io CNAME .
+*.ghproxy.io CNAME .
 shadowrocket-app.gitbook.io CNAME .
 *.shadowrocket-app.gitbook.io CNAME .
 batvpn.github.io CNAME .
@@ -18027,8 +18037,6 @@ latiao.lol CNAME .
 *.latiao.lol CNAME .
 lewsha.lol CNAME .
 *.lewsha.lol CNAME .
-mathisawesome.lol CNAME .
-*.mathisawesome.lol CNAME .
 void.mcfly.lol CNAME .
 *.void.mcfly.lol CNAME .
 mexi.lol CNAME .
@@ -18363,8 +18371,6 @@ khal33.me CNAME .
 *.khal33.me CNAME .
 rh.kindlytouch.me CNAME .
 *.rh.kindlytouch.me CNAME .
-kingdomhearts.me CNAME .
-*.kingdomhearts.me CNAME .
 dns.kostydenis.me CNAME .
 *.dns.kostydenis.me CNAME .
 dns1.kostydenis.me CNAME .
@@ -25171,6 +25177,8 @@ oldmillschool.org CNAME .
 *.oldmillschool.org CNAME .
 onlineproxy.org CNAME .
 *.onlineproxy.org CNAME .
+onlinevpn.org CNAME .
+*.onlinevpn.org CNAME .
 d.onlyjsmylord.org CNAME .
 *.d.onlyjsmylord.org CNAME .
 ooicat.org CNAME .
@@ -25299,6 +25307,8 @@ rpttechnologies.org CNAME .
 *.rpttechnologies.org CNAME .
 rumpelsepp.org CNAME .
 *.rumpelsepp.org CNAME .
+runvpn.org CNAME .
+*.runvpn.org CNAME .
 hi.ryuflowing.org CNAME .
 *.hi.ryuflowing.org CNAME .
 dns1.saferbfc.org CNAME .
@@ -27063,6 +27073,8 @@ bebra.sh CNAME .
 *.bebra.sh CNAME .
 frogs.sh CNAME .
 *.frogs.sh CNAME .
+ilikehomework.ftp.sh CNAME .
+*.ilikehomework.ftp.sh CNAME .
 schoolmath.hop.sh CNAME .
 *.schoolmath.hop.sh CNAME .
 dns.moog.sh CNAME .
@@ -27227,8 +27239,6 @@ auronsvr.site CNAME .
 *.auronsvr.site CNAME .
 auronvpn.site CNAME .
 *.auronvpn.site CNAME .
-avovpn.site CNAME .
-*.avovpn.site CNAME .
 c7484e359297.site CNAME .
 *.c7484e359297.site CNAME .
 callies-online.site CNAME .
@@ -27245,6 +27255,8 @@ cn-accelerator.site CNAME .
 *.cn-accelerator.site CNAME .
 cocoduck.site CNAME .
 *.cocoduck.site CNAME .
+cppcoding.site CNAME .
+*.cppcoding.site CNAME .
 customudp.site CNAME .
 *.customudp.site CNAME .
 adg.delton.site CNAME .

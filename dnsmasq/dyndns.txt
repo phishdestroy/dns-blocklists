@@ -5,12 +5,13 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 30 Dec 2026 15:19 UTC
-# Version: 2026.1230.1519.59
+# Last modified: 31 Dec 2026 08:07 UTC
+# Version: 2026.1231.0807.49
 # Syntax: DNSMasq v2.86 or newer
-# Number of entries: 1894
+# Number of entries: 1893
 #
 local=/dyn.addr.tools/
+local=/erke.biz.tr/
 local=/changeip.co.uk/
 local=/dynamicdns.co.uk/
 local=/gsp.co.id/
@@ -55,7 +56,6 @@ local=/cpia.org.ar/
 local=/d-n-s.org.uk/
 local=/dream.org.il/
 local=/dynamicdns.org.uk/
-local=/limit.org.uk/
 local=/oray.org.cn/
 local=/reason.org.nz/
 local=/tzafrir.org.il/
@@ -1311,7 +1311,6 @@ local=/netea.me/
 local=/netlord.de/
 local=/netmask.ca/
 local=/networkguru.com/
-local=/networkoutpost.com/
 local=/nevalain.ru/
 local=/nflfan.org/
 local=/nhlfan.net/

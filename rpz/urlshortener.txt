@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798670700 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798788960 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's URL Shortener - blocks link shorteners!
@@ -8,10 +8,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 22:45 UTC
-; Version: 2026.1230.2245.53
+; Last modified: 01 Jan 2027 07:36 UTC
+; Version: 2027.0101.0736.17
 ; Syntax: RPZ
-; Number of entries: 18710
+; Number of entries: 18706
 ;
 gma.abc CNAME .
 *.gma.abc CNAME .
@@ -1869,6 +1869,8 @@ kv.ci CNAME .
 *.kv.ci CNAME .
 vrd.ci CNAME .
 *.vrd.ci CNAME .
+boob.city CNAME .
+*.boob.city CNAME .
 bypass.city CNAME .
 *.bypass.city CNAME .
 rip.city CNAME .
@@ -1919,8 +1921,6 @@ isabi.click CNAME .
 *.isabi.click CNAME .
 linkapp.click CNAME .
 *.linkapp.click CNAME .
-linksc.click CNAME .
-*.linksc.click CNAME .
 lnkly.click CNAME .
 *.lnkly.click CNAME .
 macanplay.click CNAME .
@@ -4079,8 +4079,6 @@ fhurl.com CNAME .
 *.fhurl.com CNAME .
 fiercelinks.com CNAME .
 *.fiercelinks.com CNAME .
-linkko.fikydex.com CNAME .
-*.linkko.fikydex.com CNAME .
 fileuseful.com CNAME .
 *.fileuseful.com CNAME .
 fillboards.com CNAME .
@@ -6841,6 +6839,8 @@ urlcentre.com CNAME .
 *.urlcentre.com CNAME .
 urlcort.com CNAME .
 *.urlcort.com CNAME .
+urlcover.com CNAME .
+*.urlcover.com CNAME .
 urlcrop.com CNAME .
 *.urlcrop.com CNAME .
 urlday.com CNAME .
@@ -6857,8 +6857,6 @@ urlflea.com CNAME .
 *.urlflea.com CNAME .
 urlforyou.com CNAME .
 *.urlforyou.com CNAME .
-urlgit.com CNAME .
-*.urlgit.com CNAME .
 urlhum.com CNAME .
 *.urlhum.com CNAME .
 urlies.com CNAME .
@@ -7233,8 +7231,6 @@ xronia.com CNAME .
 *.xronia.com CNAME .
 xtglinks.com CNAME .
 *.xtglinks.com CNAME .
-xxxdwz.com CNAME .
-*.xxxdwz.com CNAME .
 yahbo.com CNAME .
 *.yahbo.com CNAME .
 yalepccsm.com CNAME .
@@ -8201,8 +8197,6 @@ l.webopt.eu CNAME .
 *.l.webopt.eu CNAME .
 x1a.eu CNAME .
 *.x1a.eu CNAME .
-x2c.eu CNAME .
-*.x2c.eu CNAME .
 xl8.eu CNAME .
 *.xl8.eu CNAME .
 xlnk.eu CNAME .
@@ -10459,8 +10453,6 @@ shct.io CNAME .
 *.shct.io CNAME .
 shlink.io CNAME .
 *.shlink.io CNAME .
-shln.io CNAME .
-*.shln.io CNAME .
 shme.io CNAME .
 *.shme.io CNAME .
 shoort.io CNAME .
@@ -11661,6 +11653,8 @@ e.lilly CNAME .
 *.4d2.link CNAME .
 7news.link CNAME .
 *.7news.link CNAME .
+88win.link CNAME .
+*.88win.link CNAME .
 93.link CNAME .
 *.93.link CNAME .
 abrir.link CNAME .
@@ -13135,6 +13129,8 @@ gef.me CNAME .
 *.gef.me CNAME .
 geml.me CNAME .
 *.geml.me CNAME .
+genlink.me CNAME .
+*.genlink.me CNAME .
 getbiolink.me CNAME .
 *.getbiolink.me CNAME .
 getblue.me CNAME .
@@ -13389,8 +13385,6 @@ mv2.me CNAME .
 *.mv2.me CNAME .
 mytat.me CNAME .
 *.mytat.me CNAME .
-n-short.me CNAME .
-*.n-short.me CNAME .
 n2l.me CNAME .
 *.n2l.me CNAME .
 links.nanoleaf.me CNAME .
@@ -17329,6 +17323,8 @@ readthis.to CNAME .
 *.readthis.to CNAME .
 reco.to CNAME .
 *.reco.to CNAME .
+reduced.to CNAME .
+*.reduced.to CNAME .
 rip.to CNAME .
 *.rip.to CNAME .
 roq.to CNAME .

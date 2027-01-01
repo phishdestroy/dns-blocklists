@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798657140 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798772160 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's Badware Hoster - guards against malicious hosting services!
@@ -11,10 +11,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 18:59 UTC
-; Version: 2026.1230.1859.50
+; Last modified: 01 Jan 2027 02:56 UTC
+; Version: 2027.0101.0256.27
 ; Syntax: RPZ
-; Number of entries: 2746
+; Number of entries: 2750
 ;
 come.ac CNAME .
 *.come.ac CNAME .
@@ -1680,6 +1680,8 @@ blogspot.in CNAME .
 *.blogspot.in CNAME .
 cloudns.in CNAME .
 *.cloudns.in CNAME .
+blogspot.co.in CNAME .
+*.blogspot.co.in CNAME .
 esel.in CNAME .
 *.esel.in CNAME .
 gilde.in CNAME .
@@ -2694,6 +2696,8 @@ all.co.uk CNAME .
 *.all.co.uk CNAME .
 atspace.co.uk CNAME .
 *.atspace.co.uk CNAME .
+blog.co.uk CNAME .
+*.blog.co.uk CNAME .
 blogspot.co.uk CNAME .
 *.blogspot.co.uk CNAME .
 infy.uk CNAME .

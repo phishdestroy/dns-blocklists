@@ -1,5 +1,5 @@
 $TTL 3600
-@ SOA localhost. root.localhost. 1798643940 28800 3600 259200 3600
+@ SOA localhost. root.localhost. 1798704420 28800 3600 259200 3600
   NS  localhost.
 ;
 ; Title: HaGeZi's DynDNS - guards against dynamic DNS abuse!
@@ -9,10 +9,10 @@ $TTL 3600
 ; Issues: https://github.com/hagezi/dns-blocklists/issues
 ; Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ; Expires: 8 hours
-; Last modified: 30 Dec 2026 15:19 UTC
-; Version: 2026.1230.1519.59
+; Last modified: 31 Dec 2026 08:07 UTC
+; Version: 2026.1231.0807.49
 ; Syntax: RPZ
-; Number of entries: 3788
+; Number of entries: 3786
 ;
 120v.ac CNAME .
 *.120v.ac CNAME .
@@ -1398,8 +1398,6 @@ netdorm.com CNAME .
 *.netdorm.com CNAME .
 networkguru.com CNAME .
 *.networkguru.com CNAME .
-networkoutpost.com CNAME .
-*.networkoutpost.com CNAME .
 no-ip.com CNAME .
 *.no-ip.com CNAME .
 noip.com CNAME .
@@ -3614,6 +3612,8 @@ dyn.addr.tools CNAME .
 *.dyn.addr.tools CNAME .
 myaddr.tools CNAME .
 *.myaddr.tools CNAME .
+erke.biz.tr CNAME .
+*.erke.biz.tr CNAME .
 e-data.com.tr CNAME .
 *.e-data.com.tr CNAME .
 pce-cihazlari.com.tr CNAME .
@@ -3684,8 +3684,6 @@ d-n-s.org.uk CNAME .
 *.d-n-s.org.uk CNAME .
 dynamicdns.org.uk CNAME .
 *.dynamicdns.org.uk CNAME .
-limit.org.uk CNAME .
-*.limit.org.uk CNAME .
 dyndns.uno CNAME .
 *.dyndns.uno CNAME .
 4twenty.us CNAME .
